@@ -6,12 +6,12 @@
   "lastStandFailedResolution": null,
   "fileVersion": "1.40",
   "fileName": "A Very Fond Farewell.jime",
-  "saveDate": "9/11/2025",
+  "saveDate": "12/2/2025",
   "projectType": 1,
   "scenarioName": "A Very Fond Farewell",
   "scenarioVersion": "1",
   "objectiveName": "Find the Dwarves",
-  "threatMax": 60,
+  "threatMax": 72,
   "threatNotUsed": false,
   "scenarioTypeJourney": true,
   "initialScout": 2,
@@ -82,6 +82,8 @@
           "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
           "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
           "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
           "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
         ],
         "triggerName": "None",
@@ -92,6 +94,8 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
           "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
           "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
           "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
@@ -109,6 +113,474 @@
       "threatReward": 0,
       "isReusable": false,
       "interactionType": 14
+    },
+    {
+      "choice1": "",
+      "choice2": "",
+      "choice3": "Follow the Sign",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "RevealBlockDale",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "You follow the path for a bit, when suddenly, coming over a rise, you spy the outskirts of Dale laid out below youin the valley. Men, Dwarves, Elves and their beasts of burden flow both ways along the path on errands to the Lonely Mountain, the ruined city of Dale, and the Elfhost's encampment.",
+      "isPersistent": true,
+      "persistentText": "A crude wooden sign with white chalk markings points the way Dale. It must have been recently erected. The path to the ruined city of Dale is already bustling with traffic. Men, dwarves, elves and their beasts of burden flow both ways on errands to and from the Lonely Mountain.",
+      "hasActivated": false,
+      "dataName": "WayToDale",
+      "GUID": "49815dfd-f0d4-4e60-b004-914f453db864",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "7417202c-4e8f-4735-9d1d-0927ca4f2fe8",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "A crude wooden sign with white chalk markings points the way Dale. It must have been recently erected."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "2634d026-7b12-4e7a-bd10-ebe6f5671bf1",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 9
+    },
+    {
+      "choice1": "",
+      "choice2": "",
+      "choice3": "Follow the Fingers",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "RevealBlockHighHalls",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "With reverence and some trepidation, you follow the dour statue's pointed fingers into the glorious heart of the Kingdom of Erebor.",
+      "isPersistent": true,
+      "persistentText": "A stone statue of a dwarven warrior holds a placard with Cirth runes that point the way to the High Halls.",
+      "hasActivated": false,
+      "dataName": "WayToHighHalls",
+      "GUID": "55d8f853-55e8-4d61-9aea-015cb7d7138d",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Copy of Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "7a1c11b0-7e5f-4847-bdad-d05b73a95556",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Copy of Default Text",
+        "pages": [
+          "A stone statue of a dwarven warrior holds a placard with Cirth runes that read, \"The High Halls.\" His oustretched hand and fingers point the way."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "6a55c1ef-e863-41ff-a45b-8ba8aae7d73a",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 9
+    },
+    {
+      "choice1": "",
+      "choice2": "",
+      "choice3": "Go In",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "RevealBlockKinHalls",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "The Dwarven woman's beard is artfully braided and woven through with silver threads and gemstones. Her bonnet and skirts are of the finest weave and gloriously colored. She is a handsome woman, but you quickly realize she will brook no nonsense. She barks out a few questions, and you answer her sincerely. Once she decides you aren't up to any mischief, she waves you through.",
+      "isPersistent": true,
+      "persistentText": "The Dwarf-matron peers at you suspiciously, but allows you to pass.",
+      "hasActivated": false,
+      "dataName": "WayToKinHalls",
+      "GUID": "260507b4-8281-4e10-8c6c-da09390f9e3e",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "Attempt to Pass",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 3,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Copy of Copy of Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "cac8de9f-4bdf-4001-913a-c8818eec81ca",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Copy of Copy of Default Text",
+        "pages": [
+          "A Dwarf woman with a broom in one hand and a cudgel in the other surveils all who pass into the Kin Halls of Erebor."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "4823a091-e275-4f15-8b81-9593ffebb663",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 9
+    },
+    {
+      "testAttribute": 4,
+      "altTestAttribute": 0,
+      "isCumulative": true,
+      "passFail": false,
+      "successValue": 4,
+      "successTrigger": "RevealBlockForgeHalls",
+      "failTrigger": "None",
+      "noAlternate": true,
+      "rewardLore": 1,
+      "rewardXP": 1,
+      "rewardThreat": 0,
+      "failThreat": 0,
+      "passBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "\"Aha! This is where we came in!\" you exclaim, tapping your finger on the stone map. \"Here are the High Halls. Oh! Here's the map table!\" You ponder the map for another minute. \"And this corridor leads to the Forge Halls. I don't think we've seen those yet. Let's go!\""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "e61267c2-f667-4c37-b26a-802a43bfbae6",
+        "isEmpty": false
+      },
+      "failBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          ""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "2a5dae26-4972-4d40-9dd3-1fcbeaa29054",
+        "isEmpty": false
+      },
+      "progressBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "\"It's hard to figure out which way is which on this map. Just give me another moment,\" you mutter gruffly."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "0c38a635-fe3a-47ba-b756-3205d618b184",
+        "isEmpty": false
+      },
+      "dataName": "WayToForgeHalls",
+      "GUID": "5f950d65-fc89-410a-9537-53b2edae6e40",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "Study the Map",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Inlaid within a solid stone table, a marvelous marquetry of colored stone reveals an intricate map of Erebor."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "4b468beb-6978-4ce3-991f-daefe4ed34cd",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "You study the map, and try to orient yourself to it. Perhaps if you can make sense of this map, you'll be better able to find your way around these majestic halls.\r\n\r\n(If you are a <b>Dwarf</b>, add one  <font=\"Icon\">s</font>.)"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "26b1efb5-50a8-4c38-9b85-1339061bb053",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 2
+    },
+    {
+      "testAttribute": 2,
+      "altTestAttribute": 4,
+      "isCumulative": true,
+      "passFail": false,
+      "successValue": 4,
+      "successTrigger": "RevealBlockKinHalls",
+      "failTrigger": "None",
+      "noAlternate": false,
+      "rewardLore": 0,
+      "rewardXP": 0,
+      "rewardThreat": 0,
+      "failThreat": 0,
+      "passBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Once she finally decides you aren't up to any mischief, she waves you through. You barely suppress a sigh of relief. And you don't fail to notice that her piercing eyes follow you intently as you make your way past her and into the Kin Halls."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "802722b2-758b-46d0-9a51-862b388e506e",
+        "isEmpty": false
+      },
+      "failBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Fail Text.\n\nThis text is shown if the player(s) Fail the test."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "801698fc-477d-4842-8916-50d1f24dc343",
+        "isEmpty": false
+      },
+      "progressBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "She doesn't seem convinced that you're telling the truth. You can't help but think of that time as a child when they caught you just as you were about to...\r\n\r\nThe Dwarfess snaps another probing question at you, bringing your wandering thoughts back to the rather uncomfortable present."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "99f16cff-c7b4-4b44-bef7-7999b6f674a2",
+        "isEmpty": false
+      },
+      "dataName": "WayToKinHalls2",
+      "GUID": "995d292c-28b2-4365-83cb-07767f889cce",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "Attempt to Pass",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 3,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "A Dwarf woman with a broom in one hand and a cudgel in the other surveils all who pass into the Kin Halls of Erebor."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "a3cce1c0-2e4b-4c51-b4eb-5501044b7de1",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "The Dwarven woman's beard is artfully braided and woven through with silver threads and gemstones. Her bonnet and skirts are of the finest weave and gloriously colored. She is a handsome woman, but you quickly realize she will brook no nonsense. She barks out a few questions, and you try to answer her sincerely."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "b8f60301-51de-40a4-81eb-4d1566030c06",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 2
+    },
+    {
+      "triggerList": [
+        "ExploredHighHalls",
+        "RevealBlockForgeHalls"
+      ],
+      "finishedTrigger": "RevealBlockSideDoor",
+      "triggersRequiredCount": 2,
+      "dataName": "ConditionalSideDoor",
+      "GUID": "1c21625c-b53c-4568-9766-eef0d5b7c0cb",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "630ecbbb-1b22-4d59-8230-a1bc591e4847",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "de167b46-4353-40b5-8701-96baa5c8fd78",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 8
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "Threat 9 o'clock",
+      "GUID": "fccccfac-f0f4-4c3c-a008-f5c5873c8b6e",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "cab0204a-0995-410a-a05d-2be624d5bdef",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Nine deep gonging peals echo through the halls, giving you quite a start!\r\n\r\nEach hero within the Dwarven halls suffers 1 <font=\"Icon\">F</font>; <font=\"Icon\">S </font> or <font=\"Icon\">W</font> negates.\r\n\r\n(If you are a <b>Dwarf</b>, add 1 <font=\"Icon\">s</font>.)\r\n\r\nOnly after the initial shock do you realize: It's 9 o'clock!"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "350255a5-4cce-4759-9c6a-7da230a8a42e",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "RavenTest GRP0",
+      "GUID": "73cba8ee-1823-4a1c-a407-696fca7a8fc1",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "A crow is hopping around on the ground."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "159cac1a-3ab6-4bd2-97dd-e40e1a412508",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "On closer inspection, it is a raven. It cocks its head at you and glares at you with one beady eye.\r\n\r\nThen it hops closer, and lets out a loud, \"Caw-caw.\""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "71933290-f063-4d3c-a08a-9cd775c54f04",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "Panorama GRP0",
+      "GUID": "9552b949-54da-44b6-bed4-e0cdca3caee4",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "From this raised position, you can actually see quite a long ways."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "e8bd48b1-c8fd-4377-88be-ebdb33903609",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Looking down from here, the lands roundabout spread out before you - the flanks of the Lonely Mountain, the ruined city of Dale, the Long Lake. Far off in the hazy distance wharves and homes of shattered Lake-Town are smoking still, and beyond that stretches a thin dark line that must be the eaves of Mirkwood.\r\n\r\n<b>Gain 1 inspiriation.</b>"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "62fab0ef-a77d-44fc-9bcb-56fb09e51460",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 1,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 0
     }
   ],
   "triggers": [
@@ -151,6 +623,78 @@
     {
       "dataName": "Objective Complete",
       "GUID": "715a42f8-20a5-49d7-90c0-3b34b3d50381",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "RevealBlockHighHalls",
+      "GUID": "826aeaac-2527-407e-8445-e1fa8e1a4e58",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "RevealBlockForgeHalls",
+      "GUID": "2f43d5ec-104a-4040-b501-da5e37fcefbb",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "RevealBlockKinHalls",
+      "GUID": "bdb76f75-6143-41a7-81b5-438438326042",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "RevealBlockSideDoor",
+      "GUID": "72173371-4559-4a8b-9740-55ac8c6e3c3a",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "RevealBlockWatchtower",
+      "GUID": "833a1e40-b8c9-446a-8c41-cd7248204f8a",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "RevealBlockDale",
+      "GUID": "7b856255-9d64-4d23-94f0-87e9b57497f7",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "ExploredHighHalls",
+      "GUID": "99e5097e-65d6-4a6c-abf6-cc6a1d959e37",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "ExploredBridge",
+      "GUID": "3c706cb7-2b25-446f-8d89-9d44c22e277b",
       "isEmpty": false,
       "triggerValue": false,
       "triggerName": null,
@@ -220,7 +764,7 @@
       "textBookData": {
         "dataName": "Default Name",
         "pages": [
-          "Bilbo's dwarven friends are already engrossed in the tasks of cleaning, cataloging, and beginning the work of restoring the Mountain Kingdom. You must help Bilbo find them in the depths of Erebor and gather them all together for one last farewell.\r\n\r\nBut you must complete your goodbyes before Thranduil's host marches out of the valley. Bilbo doesn't want to be left behind again!\r\n\r\n<b>Special Instructions</b>\r\n\r\n<b>Bilbo:</b> If no one is playing the Bilbo Hero, take a  <font=\"Icon\">h</font> Hobbit token and place it on one of your Hero cards. This represents Bilbo. Bilbo must be present at certain locations for some events to succeed. The <font=\"Icon\">h</font> Hobbit token may be passed to a nearby Hero once in each player's turn.\r\n\r\n<b>Dwarves:</b> One or more of your Heroes may be a Dwarf from Thorin's Company who has chosen to escort Bilbo back to the Shire. If there is a  <font=\"Icon\">K</font> Dwarf token on the map representing the same character as one of the Heroes, that Hero must be present on the same space as the <font=\"Icon\">K</font>  Dwarf token before you may  <font=\"Icon\">I</font> Interact with that token. (Balin and Dwalin, Dori, Nori and Ori, Oin and Gloin, Bifur, Bofur and Bombur)."
+          "Bilbo's dwarven friends are already engrossed in the tasks of cleaning, cataloging, and beginning the work of restoring the Mountain Kingdom. You must help Bilbo find them in the depths of Erebor and gather them all together for one last farewell.\r\n\r\nBut you must complete your goodbyes before Thranduil's host marches out of the valley. Bilbo doesn't want to be left behind again!\r\n\r\n<b>Special Instructions</b>\r\n\r\n<b>Bilbo:</b> If no one is playing the Bilbo Hero, take a  <font=\"Icon\">h</font> Hobbit token and place it on one of your Hero cards. This represents Bilbo. Bilbo must be present at certain locations for some events to succeed. The <font=\"Icon\">h</font> Hobbit token may be passed to a nearby Hero once in each player's turn.\r\n\r\n<b>Dwarves:</b> One or more of your Heroes may be a Dwarf from Thorin's Company who has chosen to escort Bilbo back to the Shire. If there is a  <font=\"Icon\">K</font> Dwarf token on the map representing the same character as one of the Heroes, that Hero must be present on the same space as the <font=\"Icon\">K</font>  Dwarf token before you may  <font=\"Icon\">I</font> Interact with that token. (Balin and Dwalin, Dori, Nori and Ori, Oin and Gloin, Bifur, Bofur and Bombur).\r\n\r\n<b>Missing Underground Connections?</b> Each new section of map that is revealed is intended to connect to the previous section of map. If an interior location is placed so that there are no arrows connecting it to the nearest section, use your best judgment to either reposition the tiles so at least one passageway is made, or place a token (like a small coin) to indicate where heroes should be allowed to pass from one tile to another."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -277,7 +821,15 @@
       "isEmpty": false
     }
   ],
-  "threats": [],
+  "threats": [
+    {
+      "dataName": "Threat",
+      "GUID": "5b6da09e-11b8-4dfa-a4cc-65e0f2d5e306",
+      "isEmpty": false,
+      "threshold": 8,
+      "triggerName": "Threat 9 o'clock"
+    }
+  ],
   "chapters": [
     {
       "dataName": "Start",
@@ -297,35 +849,11 @@
       },
       "triggeredBy": "None",
       "exploreTrigger": "None",
-      "exploredAllTilesTrigger": null,
+      "exploredAllTilesTrigger": "None",
       "isRandomTiles": false,
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,1",
-          "flavorBookData": {
-            "dataName": "",
-            "pages": [
-              ""
-            ],
-            "triggerName": "None",
-            "finalTriggerName": null,
-            "GUID": "8249af22-c2b6-4d0e-826b-2f28ecac4a7b",
-            "isEmpty": false
-          },
-          "angle": 60.0,
-          "idNumber": 227,
-          "tokenCount": 2,
-          "GUID": "522594b6-4403-47d1-859d-ff29bbfefe80",
-          "tileSide": "A",
-          "position": "480,27.7128128",
-          "tileType": 0,
-          "tokenList": [],
-          "isStartTile": false,
-          "triggerName": "None"
-        },
-        {
-          "color": 1,
           "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
@@ -337,19 +865,19 @@
             "GUID": "60dbe51c-4739-4a37-9eb3-a0f03610fe42",
             "isEmpty": false
           },
-          "angle": -60.0,
+          "angle": 300.0,
           "idNumber": 403,
           "tokenCount": 4,
           "GUID": "062e55f3-5170-4983-bb04-a2b9790982b5",
           "tileSide": "B",
-          "position": "384,415.692192",
+          "position": "384,498.8306304",
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
-          "triggerName": "None"
+          "triggerName": "RevealBlockWatchtower"
         },
         {
-          "color": 2,
+          "color": 1,
           "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
@@ -361,19 +889,19 @@
             "GUID": "893a53b6-110e-4449-a34c-414141caa473",
             "isEmpty": false
           },
-          "angle": -180.0,
+          "angle": 180.0,
           "idNumber": 226,
           "tokenCount": 2,
           "GUID": "49643168-b086-4966-b6d2-d9745893bfdd",
           "tileSide": "B",
-          "position": "432,277.128128",
+          "position": "432,360.2665664",
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
           "triggerName": "None"
         },
         {
-          "color": 3,
+          "color": 2,
           "pathRoot": "0,3",
           "flavorBookData": {
             "dataName": "",
@@ -390,7 +918,7 @@
           "tokenCount": 3,
           "GUID": "8141e0e8-6a75-47c5-8b18-cef0d9d06814",
           "tileSide": "A",
-          "position": "192,360.2665664",
+          "position": "192,443.4050048",
           "tileType": 0,
           "tokenList": [
             {
@@ -405,13 +933,26 @@
               "position": "200.6,270.6",
               "angle": 0.0,
               "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "e8bc2175-e7c6-40ff-bb75-c66ada787191",
+              "isEmpty": false,
+              "triggerName": "WayToDale",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "288.6,113.4",
+              "angle": 0.0,
+              "triggeredByName": "None"
             }
           ],
           "isStartTile": true,
           "triggerName": "None"
         },
         {
-          "color": 4,
+          "color": 3,
           "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
@@ -428,9 +969,61 @@
           "tokenCount": 3,
           "GUID": "281adda5-17eb-4210-a73a-90321b75117e",
           "tileSide": "B",
-          "position": "240,55.4256256",
+          "position": "240,138.564064",
           "tileType": 0,
-          "tokenList": [],
+          "tokenList": [
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "718caf4b-1f37-4559-902b-aa5ad8e522a2",
+              "isEmpty": false,
+              "triggerName": "WayToKinHalls2",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "115,149",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            }
+          ],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 4,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "8c207cf5-93ba-49e0-87c4-bfb4f52ae444",
+            "isEmpty": false
+          },
+          "angle": -120.0,
+          "idNumber": 318,
+          "tokenCount": 3,
+          "GUID": "312659b4-b2e8-4688-a932-ca134e1f12f8",
+          "tileSide": "B",
+          "position": "288,110.8512512",
+          "tileType": 0,
+          "tokenList": [
+            {
+              "dataName": "Search",
+              "GUID": "c494b476-5d56-43e0-883b-e9be304912f9",
+              "isEmpty": false,
+              "triggerName": "WayToHighHalls",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "54.6,291.8",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            }
+          ],
           "isStartTile": false,
           "triggerName": "None"
         }
@@ -444,45 +1037,630 @@
       "attachHint": "None",
       "attachTileHint": 0,
       "tileDensityPreference": 0
+    },
+    {
+      "dataName": "HighHalls",
+      "GUID": "5d788bc3-242d-434a-8d29-5bee59f7e67f",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": true,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "This optional text is shown when any Tile in this Chapter is first explored. It is only shown once."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "5ef905d1-f1ee-4a3a-840f-c1f39329c650",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockHighHalls",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": "ExploredHighHalls",
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "pathRoot": "0,0",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "fb6ce193-f13e-4c19-8481-129f3cc3abd4",
+            "isEmpty": false
+          },
+          "angle": -300.0,
+          "idNumber": 104,
+          "tokenCount": 1,
+          "GUID": "e52fc014-a58b-4fe7-a2a0-0fe9ad2d5711",
+          "tileSide": "B",
+          "position": "336,110.8512512",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 1,
+          "pathRoot": "0,0",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              "Behold, the Great Hall of Thráin, treasure vault of the King Under the Mountain!\r\n\r\nLamplight shines from all around, causing the heaps of gold and gems to glitter like a myriad of golden stars or like the leaves of Lorien in autumn sunset.\r\n\r\nDáin's warriors stand a watchful guard over the reclaimed Dwarven treasure. Lest your hand feel a twinge of greed, you remind yourself that Dwarf-smithed axes are <i>very</i> sharp.\r\n\r\n<b>Each nearby hero gains 1 inspiration! Then:</b>"
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "6f1e265b-c1f1-4627-b316-f8833c463ea5",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 402,
+          "tokenCount": 4,
+          "GUID": "c5e1f605-bf61-49d0-9222-7f155549df20",
+          "tileSide": "B",
+          "position": "384,249.4153152",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 2,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "f6ebaa6a-06fe-43a0-b9f6-0ef7fce1be47",
+            "isEmpty": false
+          },
+          "angle": -120.0,
+          "idNumber": 500,
+          "tokenCount": 5,
+          "GUID": "109ada1d-adf7-430b-a55b-975b5c6c1365",
+          "tileSide": "B",
+          "position": "240,526.5434432",
+          "tileType": 0,
+          "tokenList": [
+            {
+              "dataName": "Search",
+              "GUID": "c512bf67-0bc1-464a-bd0b-0f3ee987ebe5",
+              "isEmpty": false,
+              "triggerName": "WayToForgeHalls",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "339,383.8",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            }
+          ],
+          "isStartTile": false,
+          "triggerName": "None"
+        }
+      ],
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": false,
+      "isDynamic": false,
+      "attachHint": "Start",
+      "attachTileHint": 318,
+      "tileDensityPreference": 0
+    },
+    {
+      "dataName": "ForgeHalls",
+      "GUID": "82bfb3f0-ffbf-4034-b041-e473895c36eb",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": true,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "This optional text is shown when any Tile in this Chapter is first explored. It is only shown once."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "0b5da6b8-3852-47b5-bb52-9f6032217e6f",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockForgeHalls",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": "None",
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "f70aebae-6358-4685-8a7a-85a1b0d11556",
+            "isEmpty": false
+          },
+          "angle": 300.0,
+          "idNumber": 207,
+          "tokenCount": 2,
+          "GUID": "9afd1728-d2d8-498b-ad23-20f218c39654",
+          "tileSide": "B",
+          "position": "624,360.2665664",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 1,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "c408b077-7715-470b-af6c-e72f1f59acef",
+            "isEmpty": false
+          },
+          "angle": -60.0,
+          "idNumber": 208,
+          "tokenCount": 2,
+          "GUID": "5a9211be-af27-4c2b-b735-837cc0cbf7b8",
+          "tileSide": "B",
+          "position": "288,387.9793792",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 2,
+          "pathRoot": "0,2",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "0b39ca48-9ec9-4ef1-860b-bbcde1ac0cb1",
+            "isEmpty": false
+          },
+          "angle": 120.0,
+          "idNumber": 312,
+          "tokenCount": 3,
+          "GUID": "047c604d-ec82-4b44-acb0-3fb4af88264e",
+          "tileSide": "B",
+          "position": "576,249.4153152",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 3,
+          "pathRoot": "0,0",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "8af5f749-6898-440a-aaa8-2a451d7c6bde",
+            "isEmpty": false
+          },
+          "angle": 240.0,
+          "idNumber": 309,
+          "tokenCount": 3,
+          "GUID": "792a3620-f499-49c0-9083-e1e0f37f61c1",
+          "tileSide": "B",
+          "position": "720,221.7025024",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 4,
+          "pathRoot": "0,4",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "c34e098c-f9fc-4681-bdf2-f24a0ce5dcc7",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 225,
+          "tokenCount": 2,
+          "GUID": "5e053f1d-fd8e-4d8a-8c28-2f27b2820cdc",
+          "tileSide": "B",
+          "position": "480,138.564064",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        }
+      ],
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": false,
+      "isDynamic": false,
+      "attachHint": "HighHalls",
+      "attachTileHint": 0,
+      "tileDensityPreference": 0
+    },
+    {
+      "dataName": "KinHalls",
+      "GUID": "e2251a16-3f5c-44e5-9b1b-b373d5b3f747",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": false,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "These are the Kin Halls where dwarven families used to dwell in safety before the Dragon came. For now, they are dark and dusty, and the signs of the Dragon's wrath still lay heavy upon them.\r\n\r\nRuined beds and cradles, tapestries and tables, still litter the floors. Cobwebbed corpses and heartbreakingly tiny skeletons are still being carried by Dain's soldiers to the Mausoleum of Memory."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "fd992169-b5fd-4b04-8711-cadaddc35e76",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockKinHalls",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": null,
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "pathRoot": "0,0",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "ed73ad71-f048-4027-86a2-2735b3edde35",
+            "isEmpty": false
+          },
+          "angle": 180.0,
+          "idNumber": 215,
+          "tokenCount": 2,
+          "GUID": "67ac7445-caad-44ba-acd1-4c86dd70938b",
+          "tileSide": "B",
+          "position": "384,249.4153152",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 1,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "b516a72c-d5e4-41ca-8e66-b85f8a68833e",
+            "isEmpty": false
+          },
+          "angle": -120.0,
+          "idNumber": 216,
+          "tokenCount": 2,
+          "GUID": "ba701e72-4bbc-41cc-989c-a030771a00d3",
+          "tileSide": "B",
+          "position": "384,387.9793792",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "Objective Complete"
+        },
+        {
+          "color": 2,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "ffa5dd4c-55e5-4a57-82fe-8bf1264d17a3",
+            "isEmpty": false
+          },
+          "angle": -180.0,
+          "idNumber": 217,
+          "tokenCount": 2,
+          "GUID": "b8d45c3d-4e25-4f1d-aca9-6bbe10167bfc",
+          "tileSide": "B",
+          "position": "576,221.7025024",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "Objective Complete"
+        }
+      ],
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": false,
+      "isDynamic": false,
+      "attachHint": "Start",
+      "attachTileHint": 316,
+      "tileDensityPreference": 0
+    },
+    {
+      "dataName": "Dale",
+      "GUID": "908b7056-95a9-42f4-bdff-d7dcd540034a",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": true,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "This optional text is shown when any Tile in this Chapter is first explored. It is only shown once."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "1478ce98-23e5-4323-8d73-dea09b1d8031",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockDale",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": "None",
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "pathRoot": "0,0",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "35287b61-d36c-406b-aa3e-b5303427fcea",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 308,
+          "tokenCount": 3,
+          "GUID": "e6cb9882-f750-4810-a1c3-cbb9bd81276b",
+          "tileSide": "B",
+          "position": "384,415.692192",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 1,
+          "pathRoot": "0,1",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "14d8c33b-1371-4fbf-8106-913cab015425",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 203,
+          "tokenCount": 2,
+          "GUID": "38e2ef45-e0ef-4d9a-aa67-fdf7cc15cf7c",
+          "tileSide": "B",
+          "position": "336,193.9896896",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        },
+        {
+          "color": 2,
+          "pathRoot": "0,5",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "7f05730b-bd4c-42db-b799-5a78b58f1f99",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 320,
+          "tokenCount": 3,
+          "GUID": "6d7ed9b0-07ea-4eac-9897-aa88df7c92d6",
+          "tileSide": "A",
+          "position": "240,83.1384384",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        }
+      ],
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": false,
+      "isDynamic": false,
+      "attachHint": "Start",
+      "attachTileHint": 304,
+      "tileDensityPreference": 0
+    },
+    {
+      "dataName": "SideDoor",
+      "GUID": "46a72a6c-4e4e-4538-8716-143951371777",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": false,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "You hear a loud crashing and thundering of stone, and the floor seems to shake beneath you. A cloud of dust rises in the distance. Then you hear a bedlam of Dwarvish voices crying out. At first you are alarmed, but gradually you realize the shouts and cries are celebratory, not fearful.\r\n\r\nA young Dwarf comes running toward you, grinning broadly. He stops, pulls his hood from his head, and mops his face with it, removing a coating of stone dust. \"We've finally got through!\" he exclaims. \"The Side-door has been cleared! Although it will be a lot of work to get it back up to snuff, that's for sure. The Dragon sure did a number on it. But he got what was coming to him, he did!\" He smiles again, then rushes off to make his report elsewhere in the Mountain."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "b7431c26-c3dc-411d-b923-3586a4997264",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockSideDoor",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": null,
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "pathRoot": "0,2",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "98b02683-84fe-40ab-b9b1-cf336f9fe6cf",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 223,
+          "tokenCount": 2,
+          "GUID": "1954663c-3247-433c-94cf-7037bc742638",
+          "tileSide": "B",
+          "position": "384,249.4153152",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        }
+      ],
+      "randomInteractionGroup": "GRP0",
+      "randomInteractionGroupCount": 1,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": true,
+      "isDynamic": false,
+      "attachHint": "HighHalls",
+      "attachTileHint": 402,
+      "tileDensityPreference": 0
+    },
+    {
+      "dataName": "Watchtower",
+      "GUID": "6304e89d-b66e-4b61-953e-0aa2a30d3b1b",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": true,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "This optional text is shown when any Tile in this Chapter is first explored. It is only shown once."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "7714f09a-e21b-4974-bcf7-34b1a76cdf68",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockWatchtower",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": null,
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "pathRoot": "0,2",
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "98c4be3c-b6de-469e-b9ec-087ead5e8e9c",
+            "isEmpty": false
+          },
+          "angle": 0.0,
+          "idNumber": 315,
+          "tokenCount": 3,
+          "GUID": "5975e17b-012c-4ff0-8f1a-ad19ce9143dc",
+          "tileSide": "B",
+          "position": "336,249.4153152",
+          "tileType": 0,
+          "tokenList": [],
+          "isStartTile": false,
+          "triggerName": "None"
+        }
+      ],
+      "randomInteractionGroup": "GRP0",
+      "randomInteractionGroupCount": 1,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": true,
+      "isDynamic": false,
+      "attachHint": "Start",
+      "attachTileHint": 403,
+      "tileDensityPreference": 0
     }
   ],
   "collections": [
     1,
     3,
-    5
+    5,
+    2,
+    4,
+    6
   ],
   "globalTiles": [
     100,
     101,
     102,
     103,
-    104,
     200,
     201,
     202,
-    203,
     204,
     205,
     206,
-    207,
-    208,
     209,
     210,
     211,
     212,
     213,
     214,
-    215,
-    216,
-    217,
     218,
     219,
     220,
     221,
     222,
-    223,
     224,
-    225,
+    227,
     300,
     301,
     302,
@@ -490,23 +1668,15 @@
     305,
     306,
     307,
-    308,
-    309,
     310,
     311,
-    312,
     313,
     314,
-    315,
     317,
-    318,
     319,
-    320,
     400,
     401,
-    402,
     404,
-    500,
     998,
     999
   ],

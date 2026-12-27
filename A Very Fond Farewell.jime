@@ -6,7 +6,7 @@
   "lastStandFailedResolution": null,
   "fileVersion": "1.40",
   "fileName": "A Very Fond Farewell.jime",
-  "saveDate": "12/2/2025",
+  "saveDate": "12/27/2026",
   "projectType": 1,
   "scenarioName": "A Very Fond Farewell",
   "scenarioVersion": "1",
@@ -22,6 +22,7 @@
   "xpStartValue": 0,
   "shadowFear": 2,
   "useTileGraphics": true,
+  "ignoreTokenLimits": false,
   "interactions": [
     {
       "isPersistent": false,
@@ -77,13 +78,6 @@
       "textBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
-          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is.",
           "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
         ],
         "triggerName": "None",
@@ -94,13 +88,6 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
-          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc.",
           "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
         ],
         "triggerName": "None",
@@ -854,7 +841,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -874,11 +860,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "RevealBlockWatchtower"
         },
         {
           "color": 1,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -898,11 +884,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         },
         {
           "color": 2,
-          "pathRoot": "0,3",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -949,11 +935,11 @@
             }
           ],
           "isStartTile": true,
+          "pathRoot": "0,3",
           "triggerName": "None"
         },
         {
           "color": 3,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -987,11 +973,11 @@
             }
           ],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         },
         {
           "color": 4,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1025,6 +1011,7 @@
             }
           ],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         }
       ],
@@ -1061,7 +1048,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,0",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1081,11 +1067,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,0",
           "triggerName": "None"
         },
         {
           "color": 1,
-          "pathRoot": "0,0",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1105,11 +1091,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,0",
           "triggerName": "None"
         },
         {
           "color": 2,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1143,6 +1129,7 @@
             }
           ],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         }
       ],
@@ -1179,7 +1166,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1199,11 +1185,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         },
         {
           "color": 1,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1223,11 +1209,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         },
         {
           "color": 2,
-          "pathRoot": "0,2",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1247,11 +1233,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,2",
           "triggerName": "None"
         },
         {
           "color": 3,
-          "pathRoot": "0,0",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1271,11 +1257,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,0",
           "triggerName": "None"
         },
         {
           "color": 4,
-          "pathRoot": "0,4",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1295,6 +1281,7 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,4",
           "triggerName": "None"
         }
       ],
@@ -1331,7 +1318,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,0",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1351,11 +1337,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,0",
           "triggerName": "None"
         },
         {
           "color": 1,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1375,11 +1361,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "Objective Complete"
         },
         {
           "color": 2,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1399,6 +1385,7 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "Objective Complete"
         }
       ],
@@ -1435,7 +1422,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,0",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1455,11 +1441,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,0",
           "triggerName": "None"
         },
         {
           "color": 1,
-          "pathRoot": "0,1",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1479,11 +1465,11 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,1",
           "triggerName": "None"
         },
         {
           "color": 2,
-          "pathRoot": "0,5",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1503,6 +1489,7 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,5",
           "triggerName": "None"
         }
       ],
@@ -1539,7 +1526,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,2",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1559,6 +1545,7 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,2",
           "triggerName": "None"
         }
       ],
@@ -1595,7 +1582,6 @@
       "tileObserver": [
         {
           "color": 0,
-          "pathRoot": "0,2",
           "flavorBookData": {
             "dataName": "",
             "pages": [
@@ -1615,6 +1601,7 @@
           "tileType": 0,
           "tokenList": [],
           "isStartTile": false,
+          "pathRoot": "0,2",
           "triggerName": "None"
         }
       ],

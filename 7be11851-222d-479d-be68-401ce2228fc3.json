@@ -14,5 +14,78 @@
       "fileName": "A Very Fond Farewell.jime"
     }
   ],
-  "triggerCollection": []
+  "triggerCollection": [
+    {
+      "dataName": "saw the black hood [CMPN]",
+      "GUID": "bee48736-05f7-4b17-9f73-d322d9564603",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "got Handkerchief [CMPN]",
+      "GUID": "3a6bf61e-b949-4505-a55f-4910b71d08e3",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "got Helmet [CMPN]",
+      "GUID": "3d552ed5-8f84-4177-b3db-a261611a53ae",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "got Meadow Hart [CMPN]",
+      "GUID": "85df49f1-e2f9-4a87-8808-dbe0bf69ab82",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "got Treasure Seeker [CMPN]",
+      "GUID": "413a5109-c5ea-4efe-943b-80fc37ab48e1",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "got Dwarf-Friend [CMPN]",
+      "GUID": "960f1b12-5a6b-42ee-814f-2853d3db180c",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "has necklace [CMPN]",
+      "GUID": "4e6c3e80-5200-4c1e-8a13-ef6679c1d67b",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    },
+    {
+      "dataName": "raven friend [CMPN]",
+      "GUID": "5393d2e3-f928-433f-9cfb-1cde6f287afb",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": true
+    }
+  ]
 }

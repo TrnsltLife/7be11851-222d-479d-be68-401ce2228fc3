@@ -467,7 +467,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Looking down from here, the lands roundabout spread out before you - the flanks of the Lonely Mountain, the ruined city of Dale, the Long Lake. Far off in the hazy distance wharves and homes of shattered Lake-Town are smoking still, and beyond that stretches a thin dark line that must be the eaves of Mirkwood.\r\n\r\n<b>Gain 1 inspiriation.</b>"
+          "Looking down from here, the lands roundabout spread out before you - the flanks of the Lonely Mountain, the ruined city of Dale, the Long Lake. Far off in the hazy distance wharves and homes of shattered Lake-town are smoking still, and beyond that stretches a thin dark line that must be the eaves of Mirkwood.\r\n\r\n<b>Gain 1 inspiriation.</b>"
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -3175,7 +3175,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "End: Text: Necklace",
+      "dataName": "End: Text: Farewell 2",
       "GUID": "88f149c3-cd06-4e15-8a13-1f242c0d6979",
       "isEmpty": false,
       "triggerName": "None",
@@ -3198,7 +3198,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "King Dain steps forward and sets in Bilbo's hands a necklace of silver and pearls. \"Keep it, or give it where you owe a debt.\""
+          "King Dáin steps forward and sets in Bilbo's hands a necklace of silver and pearls. \"Keep it, or give it where you owe a debt.\""
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -3238,7 +3238,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "All the remaining Dwarves of Thorin’s Company have gathered once more to bid you farewell. Bard has come, too, with his captains. King Dáin, bedight in kingly splendor and surrounded by his honor guard, stands near Gandalf, and looks on.\n\nThere is much embracing and hand-clasping and forever-at-your-servicing as the Dwarves bid Bilbo farewell.\n\nThrough it all, Bard ponders the Dwarves sternly, and Bilbo thoughtfully. And just as Bilbo and Gandalf are at last turning to leave, Bard rumbles out, “I tell you the truth when I say I had little love for Dwarves before, and scarcely more now after these grim days. It did not please me to stand before your guarded gates, a beggar with my own home newly in ruins”"
+          "All the remaining Dwarves of Thorin’s Company have gathered once more to bid you farewell. Bard has come, too, with his captains. King Dáin, bedight in kingly splendor and surrounded by his honor guard, stands near Gandalf, and looks on.\n\nThere is much embracing and hand-clasping and forever-at-your-servicing as the Dwarves bid Bilbo farewell."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -3255,7 +3255,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "End: Text: Farewell 2",
+      "dataName": "End: Text: Farewell 4",
       "GUID": "84c97132-57d4-4425-a168-106c532caba2",
       "isEmpty": false,
       "triggerName": "None",
@@ -3295,7 +3295,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "End: Text: Farewell 3",
+      "dataName": "End: Text: Farewell 5",
       "GUID": "b5daf729-851d-4e53-a3d4-a3f6bf51ec46",
       "isEmpty": false,
       "triggerName": "None",
@@ -3418,7 +3418,7 @@
     },
     {
       "rewardLore": 0,
-      "rewardXP": 1,
+      "rewardXP": 2,
       "rewardThreat": 0,
       "dataName": "End: Reward: Four Families XP",
       "GUID": "e5a4e2d7-adb7-4669-961b-e018b8e66b12",
@@ -3443,7 +3443,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Not one of the Company is missing."
+          "All four families stand at the Gate. Not one of the Company is missing."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -3501,7 +3501,7 @@
     },
     {
       "triggerIsSet": "End: Reward: Four Families XP",
-      "triggerNotSet": "None",
+      "triggerNotSet": "End: Branch: If Three",
       "triggerTest": "gathered 4 families",
       "triggerIsSetTrigger": "None",
       "triggerNotSetTrigger": "None",
@@ -3587,13 +3587,13 @@
     },
     {
       "eventList": [
-        "End: Branch: If Three",
         "End: Branch: If Four",
         "End: Branch: If Four Title",
         "End: Text: Farewell 1",
         "End: Text: Farewell 2",
-        "End: Text: Necklace",
-        "End: Text: Farewell 3"
+        "End: Text: Farewell 3",
+        "End: Text: Farewell 4",
+        "End: Text: Farewell 5"
       ],
       "triggerList": [],
       "usingTriggers": false,
@@ -5504,6 +5504,46 @@
       "threatReward": 0,
       "isReusable": false,
       "interactionType": 10
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "End: Text: Farewell 3",
+      "GUID": "2ce0741d-9913-4689-a2da-2fe89404165e",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "ec5c9b41-cd89-4330-b0a2-9646fbf47499",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Through it all, Bard ponders the Dwarves sternly, and Bilbo thoughtfully. And just as Bilbo and Gandalf are at last turning to leave, Bard rumbles out, “I tell you the truth when I say I had little love for Dwarves before, and scarcely more now after these grim days. It did not please me to stand before your guarded gates, a beggar with my own home newly in ruins”"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "6d4bc59a-0b20-4d27-8f67-d09165797e85",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 0
     }
   ],
   "triggers": [
@@ -7618,7 +7658,7 @@
   "introBookData": {
     "dataName": "Default Introduction Text",
     "pages": [
-      "Ancient Dwarven statues flank the grass-choked cobblestone road, watching you pass with their stony gaze.\r\n\r\nThe Lonely Mountain rises before you, and from its bulk jut the magnificent outer walls, the arches, and the parapets of Erebor, the lost Kingdom of the Dwarves.\r\n\r\nTo the north, the Bridge of Erebor leads to the Great Gates, and several smaller doors now stand open to a steady stream of Men and Dwarves in this time of renewed peace.\r\n\r\nNot far down the Mountain, the town of Dale is likewise awash with new activity as the refugees of ill-fated Lake-Town work to build a new life for themselves in the ruins of their ancestral dwelling.\r\n\r\nBetween these two cities, the Elvenking's host is busily at work, dissassembling their splendid tents and pavillions, loading up their carts, saddling their horses and elken steeds, and preparing to decamp."
+      "Ancient Dwarven statues flank the grass-choked cobblestone road, watching you pass with their stony gaze.\r\n\r\nThe Lonely Mountain rises before you, and from its bulk jut the magnificent outer walls, the arches, and the parapets of Erebor, the lost Kingdom of the Dwarves.\r\n\r\nTo the north, the Bridge of Erebor leads to the Great Gates, and several smaller doors now stand open to a steady stream of Men and Dwarves in this time of renewed peace.\r\n\r\nNot far down the Mountain, the town of Dale is likewise awash with new activity as the refugees of ill-fated Lake-town work to build a new life for themselves in the ruins of their ancestral dwelling.\r\n\r\nBetween these two cities, the Elvenking's host is busily at work, dissassembling their splendid tents and pavillions, loading up their carts, saddling their horses and elken steeds, and preparing to decamp."
     ],
     "triggerName": "None",
     "finalTriggerName": null,

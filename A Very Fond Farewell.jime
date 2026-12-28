@@ -5645,7 +5645,7 @@
               "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "408.4,91.59999999999998",
+              "position": "408.4,90.79999999999997",
               "angle": 0.0,
               "triggeredByName": "None"
             }
@@ -5786,7 +5786,7 @@
           "tokenCount": 3,
           "GUID": "312659b4-b2e8-4688-a932-ca134e1f12f8",
           "tileSide": "B",
-          "position": "672,110.8512512",
+          "position": "576,0",
           "tileType": 0,
           "tokenList": [
             {
@@ -5894,7 +5894,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "76.6,389.40000000000003",
+              "position": "79.39999999999999,335.40000000000003",
               "angle": 0.0,
               "triggeredByName": "None"
             },
@@ -5933,7 +5933,7 @@
               "personType": 0,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "83.56200347010603,123.80000000000001",
+              "position": "82.36200347010603,124.20000000000005",
               "angle": 0.0,
               "triggeredByName": "None"
             }
@@ -5974,19 +5974,6 @@
               "position": "342.40000000000003,212.40000000000003",
               "angle": 0.0,
               "triggeredByName": "None"
-            },
-            {
-              "dataName": "Person: Human",
-              "GUID": "17fa92c2-e894-4b77-a9b3-1ca905ce3663",
-              "isEmpty": false,
-              "triggerName": "Thief's Tale",
-              "tokenType": 1,
-              "personType": 0,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "97.2,231.60000000000002",
-              "angle": 0.0,
-              "triggeredByName": "thieves beaten"
             }
           ],
           "isStartTile": false,
@@ -6024,7 +6011,7 @@
               "idNumber": 0,
               "position": "277.20000000000005,306.4",
               "angle": 0.0,
-              "triggeredByName": "None"
+              "triggeredByName": "war gear found"
             },
             {
               "dataName": "Person: Human",
@@ -6053,6 +6040,229 @@
       "isDynamic": false,
       "attachHint": "Start",
       "attachTileHint": 318,
+      "tileDensityPreference": 0
+    },
+    {
+      "dataName": "KinHalls",
+      "GUID": "e2251a16-3f5c-44e5-9b1b-b373d5b3f747",
+      "isEmpty": false,
+      "triggerName": "None",
+      "noFlavorText": false,
+      "flavorBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "These are the Kin Halls where dwarven families used to dwell in safety before the Dragon came. For now, they are dark and dusty, and the signs of the Dragon's wrath still lay heavy upon them.\r\n\r\nRuined beds and cradles, tapestries and tables, still litter the floors. Cobwebbed corpses and heartbreakingly tiny skeletons are still being carried by Dain's soldiers to the Mausoleum of Memory."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "fd992169-b5fd-4b04-8711-cadaddc35e76",
+        "isEmpty": false
+      },
+      "triggeredBy": "RevealBlockKinHalls",
+      "exploreTrigger": "None",
+      "exploredAllTilesTrigger": "None",
+      "isRandomTiles": false,
+      "tileObserver": [
+        {
+          "color": 0,
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "ed73ad71-f048-4027-86a2-2735b3edde35",
+            "isEmpty": false
+          },
+          "angle": 180.0,
+          "idNumber": 215,
+          "tokenCount": 2,
+          "GUID": "67ac7445-caad-44ba-acd1-4c86dd70938b",
+          "tileSide": "B",
+          "position": "432,554.256256",
+          "tileType": 0,
+          "tokenList": [
+            {
+              "dataName": "Search",
+              "GUID": "f58af277-0848-4816-ab6e-ae61a159c9d8",
+              "isEmpty": false,
+              "triggerName": "Snoring Larder",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "290.8769230769231,231",
+              "angle": 0.0,
+              "triggeredByName": "bombur sought"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "83d21623-91e4-495b-8a84-3925083627be",
+              "isEmpty": false,
+              "triggerName": "Empty Barrels",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "53.769230769230774,94.56769083076922",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            }
+          ],
+          "isStartTile": false,
+          "pathRoot": "0,0",
+          "triggerName": "None"
+        },
+        {
+          "color": 2,
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "ffa5dd4c-55e5-4a57-82fe-8bf1264d17a3",
+            "isEmpty": false
+          },
+          "angle": 300.0,
+          "idNumber": 217,
+          "tokenCount": 2,
+          "GUID": "b8d45c3d-4e25-4f1d-aca9-6bbe10167bfc",
+          "tileSide": "B",
+          "position": "624,526.5434432",
+          "tileType": 0,
+          "tokenList": [
+            {
+              "dataName": "Search",
+              "GUID": "504b2eba-f2f2-40a0-8dfb-6ff48bb39735",
+              "isEmpty": false,
+              "triggerName": "Guard Shield",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "172.32307692307694,231",
+              "angle": 0.0,
+              "triggeredByName": "armour sought"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "72a2e478-76a7-4684-9838-adabbf4dabeb",
+              "isEmpty": false,
+              "triggerName": "Return the Arms",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "401.20000000000005,331.6",
+              "angle": 0.0,
+              "triggeredByName": "armour found"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "226939d3-2149-46f2-b1a9-985bf5d47746",
+              "isEmpty": false,
+              "triggerName": "Guard Helm",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "411.2,110",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            }
+          ],
+          "isStartTile": false,
+          "pathRoot": "0,1",
+          "triggerName": "Objective Complete"
+        },
+        {
+          "color": 1,
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "12d0153e-b999-49e0-bbd4-b1a8b9d747ef",
+            "isEmpty": false
+          },
+          "angle": 180.0,
+          "idNumber": 104,
+          "tokenCount": 1,
+          "GUID": "2b6a603d-f5a3-4a7c-92ec-dd4344e1fcb2",
+          "tileSide": "B",
+          "position": "384,415.692192",
+          "tileType": 0,
+          "tokenList": [
+            {
+              "dataName": "Search",
+              "GUID": "ea625391-2c7d-4f95-aebe-a12b5519afa1",
+              "isEmpty": false,
+              "triggerName": "Library Nook",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "268.8,236",
+              "angle": 0.0,
+              "triggeredByName": "plans sought"
+            }
+          ],
+          "isStartTile": false,
+          "pathRoot": "0,0",
+          "triggerName": "None"
+        },
+        {
+          "color": 3,
+          "flavorBookData": {
+            "dataName": "",
+            "pages": [
+              ""
+            ],
+            "triggerName": "None",
+            "finalTriggerName": null,
+            "GUID": "b3edfde0-60bf-41af-a2cb-9018160a4c88",
+            "isEmpty": false
+          },
+          "angle": 180.0,
+          "idNumber": 500,
+          "tokenCount": 5,
+          "GUID": "79d56900-709a-400d-af63-07bbe93c1cea",
+          "tileSide": "B",
+          "position": "624,471.11781759999997",
+          "tileType": 0,
+          "tokenList": [
+            {
+              "dataName": "Person: Human",
+              "GUID": "1f277672-8b0a-4baf-8a7a-eb070b65ac84",
+              "isEmpty": false,
+              "triggerName": "Thief's Tale",
+              "tokenType": 1,
+              "personType": 0,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "341.2,380",
+              "angle": 0.0,
+              "triggeredByName": "thieves beaten"
+            }
+          ],
+          "isStartTile": false,
+          "pathRoot": "0,1",
+          "triggerName": "None"
+        }
+      ],
+      "randomInteractionGroup": "GRP1",
+      "randomInteractionGroupCount": 0,
+      "isStart": false,
+      "isPreExplored": false,
+      "usesRandomGroups": true,
+      "isDynamic": false,
+      "attachHint": "Start",
+      "attachTileHint": 226,
       "tileDensityPreference": 0
     },
     {
@@ -6238,215 +6448,6 @@
       "isDynamic": false,
       "attachHint": "Start",
       "attachTileHint": 0,
-      "tileDensityPreference": 0
-    },
-    {
-      "dataName": "KinHalls",
-      "GUID": "e2251a16-3f5c-44e5-9b1b-b373d5b3f747",
-      "isEmpty": false,
-      "triggerName": "None",
-      "noFlavorText": false,
-      "flavorBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "These are the Kin Halls where dwarven families used to dwell in safety before the Dragon came. For now, they are dark and dusty, and the signs of the Dragon's wrath still lay heavy upon them.\r\n\r\nRuined beds and cradles, tapestries and tables, still litter the floors. Cobwebbed corpses and heartbreakingly tiny skeletons are still being carried by Dain's soldiers to the Mausoleum of Memory."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "fd992169-b5fd-4b04-8711-cadaddc35e76",
-        "isEmpty": false
-      },
-      "triggeredBy": "RevealBlockKinHalls",
-      "exploreTrigger": "None",
-      "exploredAllTilesTrigger": "None",
-      "isRandomTiles": false,
-      "tileObserver": [
-        {
-          "color": 0,
-          "flavorBookData": {
-            "dataName": "",
-            "pages": [
-              ""
-            ],
-            "triggerName": "None",
-            "finalTriggerName": null,
-            "GUID": "ed73ad71-f048-4027-86a2-2735b3edde35",
-            "isEmpty": false
-          },
-          "angle": 180.0,
-          "idNumber": 215,
-          "tokenCount": 2,
-          "GUID": "67ac7445-caad-44ba-acd1-4c86dd70938b",
-          "tileSide": "B",
-          "position": "432,554.256256",
-          "tileType": 0,
-          "tokenList": [
-            {
-              "dataName": "Search",
-              "GUID": "f58af277-0848-4816-ab6e-ae61a159c9d8",
-              "isEmpty": false,
-              "triggerName": "Snoring Larder",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "290.8769230769231,231",
-              "angle": 0.0,
-              "triggeredByName": "bombur sought"
-            },
-            {
-              "dataName": "Search",
-              "GUID": "83d21623-91e4-495b-8a84-3925083627be",
-              "isEmpty": false,
-              "triggerName": "Empty Barrels",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "53.769230769230774,94.56769083076922",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            }
-          ],
-          "isStartTile": false,
-          "pathRoot": "0,0",
-          "triggerName": "None"
-        },
-        {
-          "color": 2,
-          "flavorBookData": {
-            "dataName": "",
-            "pages": [
-              ""
-            ],
-            "triggerName": "None",
-            "finalTriggerName": null,
-            "GUID": "ffa5dd4c-55e5-4a57-82fe-8bf1264d17a3",
-            "isEmpty": false
-          },
-          "angle": 300.0,
-          "idNumber": 217,
-          "tokenCount": 2,
-          "GUID": "b8d45c3d-4e25-4f1d-aca9-6bbe10167bfc",
-          "tileSide": "B",
-          "position": "624,526.5434432",
-          "tileType": 0,
-          "tokenList": [
-            {
-              "dataName": "Search",
-              "GUID": "504b2eba-f2f2-40a0-8dfb-6ff48bb39735",
-              "isEmpty": false,
-              "triggerName": "Guard Shield",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "171.92307692307693,231",
-              "angle": 0.0,
-              "triggeredByName": "armour sought"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "72a2e478-76a7-4684-9838-adabbf4dabeb",
-              "isEmpty": false,
-              "triggerName": "Return the Arms",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "401.20000000000005,331.6",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
-              "dataName": "Search",
-              "GUID": "226939d3-2149-46f2-b1a9-985bf5d47746",
-              "isEmpty": false,
-              "triggerName": "Guard Helm",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "411.2,110",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            }
-          ],
-          "isStartTile": false,
-          "pathRoot": "0,1",
-          "triggerName": "Objective Complete"
-        },
-        {
-          "color": 1,
-          "flavorBookData": {
-            "dataName": "",
-            "pages": [
-              ""
-            ],
-            "triggerName": "None",
-            "finalTriggerName": null,
-            "GUID": "12d0153e-b999-49e0-bbd4-b1a8b9d747ef",
-            "isEmpty": false
-          },
-          "angle": 180.0,
-          "idNumber": 104,
-          "tokenCount": 1,
-          "GUID": "2b6a603d-f5a3-4a7c-92ec-dd4344e1fcb2",
-          "tileSide": "B",
-          "position": "384,415.692192",
-          "tileType": 0,
-          "tokenList": [
-            {
-              "dataName": "Search",
-              "GUID": "ea625391-2c7d-4f95-aebe-a12b5519afa1",
-              "isEmpty": false,
-              "triggerName": "Library Nook",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "268.8,236",
-              "angle": 0.0,
-              "triggeredByName": "plans sought"
-            }
-          ],
-          "isStartTile": false,
-          "pathRoot": "0,0",
-          "triggerName": "None"
-        },
-        {
-          "color": 3,
-          "flavorBookData": {
-            "dataName": "",
-            "pages": [
-              ""
-            ],
-            "triggerName": "None",
-            "finalTriggerName": null,
-            "GUID": "b3edfde0-60bf-41af-a2cb-9018160a4c88",
-            "isEmpty": false
-          },
-          "angle": 180.0,
-          "idNumber": 500,
-          "tokenCount": 5,
-          "GUID": "79d56900-709a-400d-af63-07bbe93c1cea",
-          "tileSide": "B",
-          "position": "624,471.11781759999997",
-          "tileType": 0,
-          "tokenList": [],
-          "isStartTile": false,
-          "pathRoot": "0,1",
-          "triggerName": "None"
-        }
-      ],
-      "randomInteractionGroup": "GRP1",
-      "randomInteractionGroupCount": 0,
-      "isStart": false,
-      "isPreExplored": false,
-      "usesRandomGroups": true,
-      "isDynamic": false,
-      "attachHint": "Start",
-      "attachTileHint": 226,
       "tileDensityPreference": 0
     },
     {

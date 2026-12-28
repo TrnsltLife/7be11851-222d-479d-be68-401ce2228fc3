@@ -6033,7 +6033,7 @@
         }
       ],
       "randomInteractionGroup": "GRP2",
-      "randomInteractionGroupCount": 0,
+      "randomInteractionGroupCount": 1,
       "isStart": false,
       "isPreExplored": false,
       "usesRandomGroups": true,
@@ -6171,7 +6171,7 @@
               "idNumber": 0,
               "position": "411.2,110",
               "angle": 0.0,
-              "triggeredByName": "None"
+              "triggeredByName": "armour sought"
             }
           ],
           "isStartTile": false,
@@ -6256,7 +6256,7 @@
         }
       ],
       "randomInteractionGroup": "GRP1",
-      "randomInteractionGroupCount": 0,
+      "randomInteractionGroupCount": 1,
       "isStart": false,
       "isPreExplored": false,
       "usesRandomGroups": true,
@@ -6315,7 +6315,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "169.12307692307692,285.1080772923077",
+              "position": "169.12307692307692,284.3080772923077",
               "angle": 0.0,
               "triggeredByName": "pages sought"
             },
@@ -6330,7 +6330,7 @@
               "idNumber": 0,
               "position": "373.8307692307693,168.2757681230769",
               "angle": 0.0,
-              "triggeredByName": "None"
+              "triggeredByName": "armour sought"
             }
           ],
           "isStartTile": false,
@@ -6430,7 +6430,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "346.79999999999995,203.2",
+              "position": "346.79999999999995,202.8",
               "angle": 0.0,
               "triggeredByName": "forge asked"
             }

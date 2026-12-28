@@ -107,14 +107,14 @@
       "choice3": "Follow the Sign",
       "c1Trigger": "None",
       "c2Trigger": "None",
-      "c3Trigger": "RevealBlockDale",
+      "c3Trigger": "DF4: followed sign",
       "c1Text": "",
       "c2Text": "",
       "c3Text": "You follow the path for a bit, when suddenly, coming over a rise, you spy the outskirts of Dale laid out below youin the valley. Men, Dwarves, Elves and their beasts of burden flow both ways along the path on errands to the Lonely Mountain, the ruined city of Dale, and the Elfhost's encampment.",
       "isPersistent": true,
       "persistentText": "A crude wooden sign with white chalk markings points the way Dale. It must have been recently erected. The path to the ruined city of Dale is already bustling with traffic. Men, dwarves, elves and their beasts of burden flow both ways on errands to and from the Lonely Mountain.",
       "hasActivated": false,
-      "dataName": "WayToDale",
+      "dataName": "DF4: Dia: WayToDale",
       "GUID": "49815dfd-f0d4-4e60-b004-914f453db864",
       "isEmpty": false,
       "triggerName": "None",
@@ -156,14 +156,14 @@
       "choice3": "Follow the Fingers",
       "c1Trigger": "None",
       "c2Trigger": "None",
-      "c3Trigger": "RevealBlockHighHalls",
+      "c3Trigger": "DF2: followed statue",
       "c1Text": "",
       "c2Text": "",
       "c3Text": "With reverence and some trepidation, you follow the dour statue's pointed fingers into the glorious heart of the Kingdom of Erebor.",
       "isPersistent": true,
       "persistentText": "A stone statue of a dwarven warrior holds a placard with Cirth runes that point the way to the High Halls.",
       "hasActivated": false,
-      "dataName": "WayToHighHalls",
+      "dataName": "DF2: Dia: WayToHighHalls",
       "GUID": "55d8f853-55e8-4d61-9aea-015cb7d7138d",
       "isEmpty": false,
       "triggerName": "None",
@@ -205,7 +205,7 @@
       "isCumulative": true,
       "passFail": false,
       "successValue": 4,
-      "successTrigger": "RevealBlockForgeHalls",
+      "successTrigger": "DF3: map read",
       "failTrigger": "None",
       "noAlternate": true,
       "rewardLore": 1,
@@ -242,7 +242,7 @@
         "GUID": "0c38a635-fe3a-47ba-b756-3205d618b184",
         "isEmpty": false
       },
-      "dataName": "Stat: Map Table WayToForgeHalls",
+      "dataName": "DF3: Stat: Map Table WayToForgeHalls",
       "GUID": "5f950d65-fc89-410a-9537-53b2edae6e40",
       "isEmpty": false,
       "triggerName": "None",
@@ -284,7 +284,7 @@
       "isCumulative": true,
       "passFail": false,
       "successValue": 4,
-      "successTrigger": "RevealBlockKinHalls",
+      "successTrigger": "DF1: matron passed",
       "failTrigger": "None",
       "noAlternate": false,
       "rewardLore": 0,
@@ -321,7 +321,7 @@
         "GUID": "99f16cff-c7b4-4b44-bef7-7999b6f674a2",
         "isEmpty": false
       },
-      "dataName": "Stat: Matron WayToKinHalls",
+      "dataName": "DF1: Stat: Matron WayToKinHalls",
       "GUID": "995d292c-28b2-4365-83cb-07767f889cce",
       "isEmpty": false,
       "triggerName": "None",
@@ -481,14 +481,14 @@
       "interactionType": 0
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "\"Try the larder,\" says Bofur. \"Then come back and tell me you found him.\"",
       "hasActivated": false,
-      "dataName": "DF1B: Where Is Bombur GRP1",
+      "dataName": "DF1B: Text: Where Is Bombur",
       "GUID": "29b2a34f-e337-41b6-a216-4f0b64fb783c",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "bombur sought",
+      "triggerAfterName": "DF1B: bombur sought",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -526,7 +526,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "family gathered: bombur",
+      "successTrigger": "DF1B: bombur woken",
       "failTrigger": "None",
       "noAlternate": false,
       "rewardLore": 0,
@@ -563,7 +563,7 @@
         "GUID": "18ee61a6-9966-4a7c-a91e-48aedfef560f",
         "isEmpty": false
       },
-      "dataName": "Snoring Larder",
+      "dataName": "DF1B: Stat: Snoring Larder",
       "GUID": "8962b4b2-9c20-45a4-83db-726b5e87fb72",
       "isEmpty": false,
       "triggerName": "None",
@@ -600,14 +600,14 @@
       "interactionType": 2
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "Bifur waits by an empty arms-rack. Find the helm, shield, and axe of the King's guard, and bring them back here.",
       "hasActivated": false,
-      "dataName": "DF1A: Honour Guard GRP1",
+      "dataName": "DF1A: Text: Honour Guard",
       "GUID": "7af48f73-034e-473e-87db-940786fc8583",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "armour sought",
+      "triggerAfterName": "DF1A: armour sought",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -643,11 +643,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Guard Helm",
+      "dataName": "DF1A: Text: Guard Helm",
       "GUID": "af631c1b-3f9a-4207-b2db-07b024bfe183",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "helm found",
+      "triggerAfterName": "DF1A: helm found",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -683,11 +683,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Guard Shield",
+      "dataName": "DF1A: Text: Guard Shield",
       "GUID": "277d8ae0-eab9-45a8-8780-73b2bc2ea03c",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "shield found",
+      "triggerAfterName": "DF1A: shield found",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -723,11 +723,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Guard Axe",
+      "dataName": "DF1A: Text: Guard Axe",
       "GUID": "aca222d6-0a42-4454-b6b3-6f08a8118726",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "axe found",
+      "triggerAfterName": "DF1A: axe found",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -761,13 +761,13 @@
     },
     {
       "triggerList": [
-        "helm found",
-        "shield found",
-        "axe found"
+        "DF1A: helm found",
+        "DF1A: shield found",
+        "DF1A: axe found"
       ],
-      "finishedTrigger": "armour found",
-      "triggersRequiredCount": 1,
-      "dataName": "Cond: Armour Gathered",
+      "finishedTrigger": "DF1A: armour found",
+      "triggersRequiredCount": 3,
+      "dataName": "DF1A: Cond: Armour Gathered",
       "GUID": "029eaaeb-7aa1-4fd7-8a4f-36814e32d87c",
       "isEmpty": false,
       "triggerName": "None",
@@ -812,11 +812,11 @@
       "xpFallback": 0,
       "threatFallback": 0,
       "randomizedItemsCount": 1,
-      "dataName": "Return the Arms",
+      "dataName": "DF1A: Item: Return the Arms",
       "GUID": "55745877-1396-45a2-a517-113579cafd0d",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "armour returned",
+      "triggerAfterName": "DF1A: armour returned",
       "tokenInteractionText": "Give",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -852,14 +852,14 @@
       "eventList": [],
       "triggerList": [
         "got Helmet [CMPN]",
-        "family gathered: bombur"
+        "DF1: family gathered: bombur"
       ],
       "usingTriggers": true,
       "isSilent": true,
-      "dataName": "Arms Returned",
+      "dataName": "DF1A: Multi: Arms Returned",
       "GUID": "8baf8f7c-2ab4-4787-abcc-ceb06d88ee19",
       "isEmpty": false,
-      "triggerName": "armour returned",
+      "triggerName": "DF1A: armour returned",
       "triggerAfterName": "None",
       "tokenInteractionText": "",
       "isTokenInteraction": false,
@@ -893,14 +893,14 @@
       "interactionType": 6
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "\"Three pages,\" says Ori. \"Bring them back to me here.\"",
       "hasActivated": false,
-      "dataName": "DF2B: Scattered Pages GRP2",
+      "dataName": "DF2B: Text: Scattered Pages",
       "GUID": "7b9e96e5-b95e-4525-a4b9-003650fe69d9",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "pages sought",
+      "triggerAfterName": "DF2B: pages sought",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -936,11 +936,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Ori Page 1",
+      "dataName": "DF2B: Text: Ori Page 1",
       "GUID": "af1d1107-4f01-4a49-b308-91b32cd27e01",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "page 1 found",
+      "triggerAfterName": "DF2B: page 1 found",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -976,11 +976,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Ori Page 2",
+      "dataName": "DF2B: Text: Ori Page 2",
       "GUID": "d3d39376-7267-4aa6-bf1c-4e5effef1737",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "page 2 found",
+      "triggerAfterName": "DF2B: page 2 found",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -1016,11 +1016,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Ori Page 3",
+      "dataName": "DF2B: Text: Ori Page 3",
       "GUID": "317bdec2-51ac-4dbb-be5e-d7264c5f4ee1",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "page 3 found",
+      "triggerAfterName": "DF2B: page 3 found",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -1054,13 +1054,13 @@
     },
     {
       "triggerList": [
-        "page 1 found",
-        "page 2 found",
-        "page 3 found"
+        "DF2B: page 1 found",
+        "DF2B: page 2 found",
+        "DF2B: page 3 found"
       ],
-      "finishedTrigger": "pages found",
-      "triggersRequiredCount": 1,
-      "dataName": "Pages Gathered",
+      "finishedTrigger": "DF2B: pages found",
+      "triggersRequiredCount": 3,
+      "dataName": "DF2B: Cond: Pages Gathered",
       "GUID": "f2ba451b-fd63-40f0-9d4c-b7affc6fe373",
       "isEmpty": false,
       "triggerName": "None",
@@ -1100,11 +1100,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Give Ori the Pages",
+      "dataName": "DF2B: Text: Give Ori the Pages",
       "GUID": "ba069fe9-0320-462b-ac8e-12fbbd0d63d0",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "family gathered: ori",
+      "triggerAfterName": "DF2: family gathered: ori",
       "tokenInteractionText": "Give",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1137,14 +1137,14 @@
       "interactionType": 0
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "Nori is still under guard. \"Find who took the gold,\" he says, \"then come back.\"",
       "hasActivated": false,
-      "dataName": "DF2A: Not This Time GRP2",
+      "dataName": "DF2A: Text: Not This Time",
       "GUID": "6af8bcc4-3ec3-44c2-9ffa-f0a527a55e77",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "nori accused",
+      "triggerAfterName": "DF2A: nori accused",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1178,12 +1178,12 @@
     },
     {
       "triggerList": [
-        "nori accused",
-        "thieves beaten"
+        "DF2A: nori accused",
+        "SQ Thieves: thieves beaten"
       ],
-      "finishedTrigger": "nori cleared",
-      "triggersRequiredCount": 1,
-      "dataName": "Nori Cleared",
+      "finishedTrigger": "DF2A: nori cleared",
+      "triggersRequiredCount": 2,
+      "dataName": "DF2A: Cond: Nori Cleared",
       "GUID": "2835d7ed-4729-4945-9676-58c438d3982b",
       "isEmpty": false,
       "triggerName": "None",
@@ -1223,11 +1223,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Clear Nori's Name",
+      "dataName": "DF2A: Text: Clear Nori's Name",
       "GUID": "922f218f-3c99-4715-a14a-9efe5f9d1614",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "family gathered: ori",
+      "triggerAfterName": "DF2: family gathered: ori",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1260,14 +1260,14 @@
       "interactionType": 0
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "Gloin waits by the cold forge. He needs coal from the mine and leather from the Elves.",
       "hasActivated": false,
-      "dataName": "DF3A: Cold Forges GRP3",
+      "dataName": "DF3A: Text: Cold Forges",
       "GUID": "3df1b871-2017-46ec-a46c-343e5d4b70c4",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "forge asked",
+      "triggerAfterName": "DF3A: forge asked",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1305,7 +1305,7 @@
       "isCumulative": true,
       "passFail": false,
       "successValue": 4,
-      "successTrigger": "coal got",
+      "successTrigger": "DF3A: coal got",
       "failTrigger": "None",
       "noAlternate": true,
       "rewardLore": 0,
@@ -1342,7 +1342,7 @@
         "GUID": "ee91655d-48c7-4754-8e0b-e4e2bc849e1e",
         "isEmpty": false
       },
-      "dataName": "Mine Coal",
+      "dataName": "DF3A: Stat: Mine Coal",
       "GUID": "9fbd3b57-2f76-4a9c-bcec-2a680a5729f0",
       "isEmpty": false,
       "triggerName": "None",
@@ -1382,11 +1382,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Bellows Leather",
+      "dataName": "DF3A: Text: Bellows Leather",
       "GUID": "2af07766-60bc-4604-9451-7e60fb9aa3df",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "leather got",
+      "triggerAfterName": "DF3A: leather got",
       "tokenInteractionText": "Ask",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1420,12 +1420,12 @@
     },
     {
       "triggerList": [
-        "coal got",
-        "leather got"
+        "DF3A: coal got",
+        "DF3A: leather got"
       ],
-      "finishedTrigger": "forge supplied",
-      "triggersRequiredCount": 0,
-      "dataName": "Forge Supplied",
+      "finishedTrigger": "DF3A: forge supplied",
+      "triggersRequiredCount": 2,
+      "dataName": "DF3A: Cond: Forge Supplied",
       "GUID": "19bd271e-4f8c-4b93-8446-ab0e30ff6280",
       "isEmpty": false,
       "triggerName": "None",
@@ -1465,11 +1465,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Light the Forge",
+      "dataName": "DF3A: Text: Light the Forge",
       "GUID": "4a90f5f9-7858-4803-b207-d263553c32dd",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "family gathered: oin",
+      "triggerAfterName": "DF3: family gathered: oin",
       "tokenInteractionText": "Give",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1502,14 +1502,14 @@
       "interactionType": 0
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "Oin needs green leaves from outside and from down toward Dale. Bring them back here.",
       "hasActivated": false,
-      "dataName": "DF3B: The Wounded GRP3",
+      "dataName": "DF3B: Text: The Wounded",
       "GUID": "ca5eaa0b-c285-471c-ac49-a7ae19707dab",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "herbs sought",
+      "triggerAfterName": "DF3B: herbs sought",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1545,11 +1545,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Herbs by the Road",
+      "dataName": "DF3B: Text: Herbs by the Road",
       "GUID": "e498ca11-996b-4605-9fed-66de1a35c5ff",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "road herbs got",
+      "triggerAfterName": "DF3B: road herbs got",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -1585,11 +1585,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Herbs by Dale",
+      "dataName": "DF3B: Text: Herbs by Dale",
       "GUID": "5ec5cb35-f3fe-4d53-8f8a-55387b53e462",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "dale herbs got",
+      "triggerAfterName": "DF3B: dale herbs got",
       "tokenInteractionText": "",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -1623,12 +1623,12 @@
     },
     {
       "triggerList": [
-        "road herbs got",
-        "dale herbs got"
+        "DF3B: road herbs got",
+        "DF3B: dale herbs got"
       ],
-      "finishedTrigger": "herbs found",
-      "triggersRequiredCount": 1,
-      "dataName": "Herbs Gathered",
+      "finishedTrigger": "DF3B: herbs found",
+      "triggersRequiredCount": 2,
+      "dataName": "DF3B: Cond: Herbs Gathered",
       "GUID": "5dda75ce-7d6f-4abc-a886-43c4282381cb",
       "isEmpty": false,
       "triggerName": "None",
@@ -1668,11 +1668,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Give Oin the Herbs",
+      "dataName": "DF3B: Text: Give Oin the Herbs",
       "GUID": "cfb9f048-4cbe-477a-8044-1eeef9a46f59",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "family gathered: oin",
+      "triggerAfterName": "DF3: family gathered: oin",
       "tokenInteractionText": "Give",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1710,7 +1710,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "family gathered: balin",
+      "successTrigger": "DF4: family gathered: balin",
       "failTrigger": "None",
       "noAlternate": false,
       "rewardLore": 0,
@@ -1747,7 +1747,7 @@
         "GUID": "1ae6c535-3996-42cf-81c7-e6d4e0afd0f5",
         "isEmpty": false
       },
-      "dataName": "DF4A: Fair Shares GRP4",
+      "dataName": "DF4A: Stat: Fair Shares",
       "GUID": "84a1f495-a771-4b29-8e83-1eb46b3cc2b7",
       "isEmpty": false,
       "triggerName": "None",
@@ -1784,14 +1784,14 @@
       "interactionType": 2
     },
     {
-      "isPersistent": false,
-      "persistentText": "",
+      "isPersistent": true,
+      "persistentText": "\"Those drawings are in the Kin Halls somewhere,\" says Dwalin. \"Bring them here.\"",
       "hasActivated": false,
-      "dataName": "DF4B: The Old Plans GRP4",
+      "dataName": "DF4B: Text: The Old Plans",
       "GUID": "b03173da-d593-410c-80f5-b4d6fa08e109",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "plans sought",
+      "triggerAfterName": "DF4B: plans sought",
       "tokenInteractionText": "Talk",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1810,7 +1810,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "\"Don't stand there being sentimental. Balin has drawings of the western galleries somewhere in the High Halls. Fetch them.\""
+          "\"Don't stand there being sentimental. Balin has drawings of the western galleries somewhere in the Kin Halls. Fetch them.\""
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -1829,7 +1829,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "plans found",
+      "successTrigger": "DF4B: plans found",
       "failTrigger": "None",
       "noAlternate": true,
       "rewardLore": 0,
@@ -1866,7 +1866,7 @@
         "GUID": "93bf52be-d930-41ea-bd95-e862f20221d6",
         "isEmpty": false
       },
-      "dataName": "Library Nook",
+      "dataName": "DF4B: Stat: Library Nook",
       "GUID": "4e932e18-d151-44ca-b8a6-7fa3c3bfdb2b",
       "isEmpty": false,
       "triggerName": "None",
@@ -1906,11 +1906,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Give Dwalin the Plans",
+      "dataName": "DF4B: Text: Give Dwalin the Plans",
       "GUID": "cafa8a71-5e77-4181-91d1-aad3c51a0a1b",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "family gathered: balin",
+      "triggerAfterName": "DF4: family gathered: balin",
       "tokenInteractionText": "Give",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -1948,7 +1948,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "sign found",
+      "successTrigger": "SQ Thieves: sign found",
       "failTrigger": "None",
       "noAlternate": false,
       "rewardLore": 0,
@@ -1985,7 +1985,7 @@
         "GUID": "83762398-fc1e-4fd8-902c-8b5fc8227174",
         "isEmpty": false
       },
-      "dataName": "Scratched Door",
+      "dataName": "SQ Thieves: Stat: Scratched Door",
       "GUID": "b8ac5d7f-31b6-4598-9d3d-3b32c773225c",
       "isEmpty": false,
       "triggerName": "None",
@@ -2025,11 +2025,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Nervous Porter",
+      "dataName": "SQ Thieves: Text: Nervous Porter",
       "GUID": "814c8a65-bf9b-4bbc-8107-e3531ccc81ba",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "thieves found",
+      "triggerAfterName": "SQ Thieves: thieves found",
       "tokenInteractionText": "Question",
       "isTokenInteraction": true,
       "tokenType": 1,
@@ -2062,7 +2062,7 @@
       "interactionType": 0
     },
     {
-      "triggerDefeatedName": "thieves beaten",
+      "triggerDefeatedName": "SQ Thieves: thieves beaten",
       "basePoolPoints": 0,
       "includedEnemies": [
         false,
@@ -2195,10 +2195,10 @@
           "randomizedModifiersCount": 0
         }
       ],
-      "dataName": "Foe: Gold Thieves",
+      "dataName": "SQ Thieves: Foe: Gold Thieves",
       "GUID": "b682a448-1ef9-4c75-a20f-12efe1310a2b",
       "isEmpty": false,
-      "triggerName": "thieves found",
+      "triggerName": "SQ Thieves: thieves found",
       "triggerAfterName": "None",
       "tokenInteractionText": "",
       "isTokenInteraction": false,
@@ -2235,7 +2235,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Thief's Tale",
+      "dataName": "SQ Thieves: Text: Thief's Tale",
       "GUID": "93ea340f-fbab-4b4e-a25f-1576886c41eb",
       "isEmpty": false,
       "triggerName": "None",
@@ -2275,11 +2275,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Rent Armour",
+      "dataName": "SQ Tomb: Text: Rent Armour",
       "GUID": "8a0fa823-f8f3-4ac5-92cf-e87dced3fce7",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "war gear found",
+      "triggerAfterName": "SQ Tomb: war gear found",
       "tokenInteractionText": "Take Up",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -2320,7 +2320,7 @@
       "xpFallback": 0,
       "threatFallback": 0,
       "randomizedItemsCount": 0,
-      "dataName": "Thorin's Tomb",
+      "dataName": "SQ Tomb: Item: Thorin's Tomb",
       "GUID": "13e053ae-e7d5-4c1b-83b0-0f0913107d7b",
       "isEmpty": false,
       "triggerName": "None",
@@ -2360,11 +2360,11 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Two Small Chests",
+      "dataName": "SQ Chests: Text: Two Small Chests",
       "GUID": "17e9ac30-5180-4e18-bd83-fe39e169b83d",
       "isEmpty": false,
       "triggerName": "None",
-      "triggerAfterName": "chests filled",
+      "triggerAfterName": "SQ Chests: chests filled",
       "tokenInteractionText": "Fill Them",
       "isTokenInteraction": true,
       "tokenType": 0,
@@ -2400,7 +2400,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Baggage Pony",
+      "dataName": "SQ Chests: Text: Baggage Pony",
       "GUID": "6e8f1e96-bc89-423a-b0ce-6161896f235c",
       "isEmpty": false,
       "triggerName": "None",
@@ -2442,7 +2442,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "hart tracked",
+      "successTrigger": "SQ Hart: hart tracked",
       "failTrigger": "None",
       "noAlternate": true,
       "rewardLore": 0,
@@ -2479,7 +2479,7 @@
         "GUID": "88a3a18b-5ea8-487f-9920-e662742071a5",
         "isEmpty": false
       },
-      "dataName": "Hooves on Stone",
+      "dataName": "SQ Hart: Stat: Hooves on Stone",
       "GUID": "646e8de8-75dc-4026-8140-4fc007331e86",
       "isEmpty": false,
       "triggerName": "None",
@@ -2521,7 +2521,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 3,
-      "successTrigger": "hart tamed",
+      "successTrigger": "SQ Hart: hart tamed",
       "failTrigger": "None",
       "noAlternate": false,
       "rewardLore": 0,
@@ -2558,7 +2558,7 @@
         "GUID": "e1f1ff19-5c5b-4aaa-8b2d-e0e79ac714e2",
         "isEmpty": false
       },
-      "dataName": "Hart on the Crags",
+      "dataName": "SQ Hart: Stat: Hart on the Crags",
       "GUID": "27465f58-004b-4cb3-bf0d-1c4a62210c71",
       "isEmpty": false,
       "triggerName": "None",
@@ -2603,10 +2603,10 @@
       "xpFallback": 0,
       "threatFallback": 0,
       "randomizedItemsCount": 0,
-      "dataName": "Hart Joins You",
+      "dataName": "SQ Hart: Item: Hart Joins You",
       "GUID": "c27e9e00-1033-4967-8dcf-9c76a095a94c",
       "isEmpty": false,
-      "triggerName": "hart tamed",
+      "triggerName": "SQ Hart: hart tamed",
       "triggerAfterName": "got Meadow Hart [CMPN]",
       "tokenInteractionText": "",
       "isTokenInteraction": false,
@@ -2682,7 +2682,7 @@
         "GUID": "d645716a-7660-4865-860f-e63de0e949ee",
         "isEmpty": false
       },
-      "dataName": "Roac son of Carc",
+      "dataName": "SQ Raven: Stat: Roac son of Carc",
       "GUID": "2264e354-96a0-4272-8f0c-73b31fb5897c",
       "isEmpty": false,
       "triggerName": "None",
@@ -2724,7 +2724,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "harp played",
+      "successTrigger": "SQ Harp: harp played",
       "failTrigger": "None",
       "noAlternate": true,
       "rewardLore": 0,
@@ -2761,7 +2761,7 @@
         "GUID": "d1b56568-ef39-4ffd-80ca-2b59dbad0b9e",
         "isEmpty": false
       },
-      "dataName": "Silent Harp",
+      "dataName": "SQ Harp: Stat: Silent Harp",
       "GUID": "b28af82b-f704-4dbb-a2c1-4c82ee90333c",
       "isEmpty": false,
       "triggerName": "None",
@@ -2803,7 +2803,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "emeralds found",
+      "successTrigger": "SQ Treasure: emeralds found",
       "failTrigger": "None",
       "noAlternate": false,
       "rewardLore": 1,
@@ -2840,7 +2840,7 @@
         "GUID": "ad0e311d-b2ba-4729-988b-54131727d0cb",
         "isEmpty": false
       },
-      "dataName": "Emeralds of Girion",
+      "dataName": "SQ Treasure: Stat: Emeralds of Girion",
       "GUID": "ba7e2df8-2b79-4399-b9c6-35eba8f44d93",
       "isEmpty": false,
       "triggerName": "None",
@@ -2878,12 +2878,12 @@
     },
     {
       "triggerList": [
-        "emeralds found",
-        "thieves beaten"
+        "SQ Treasure: emeralds found",
+        "SQ Thieves: thieves beaten"
       ],
-      "finishedTrigger": "treasure earned",
-      "triggersRequiredCount": 0,
-      "dataName": "Treasure Deeds",
+      "finishedTrigger": "SQ Treasure: treasure earned",
+      "triggersRequiredCount": 2,
+      "dataName": "SQ Treasure: Cond: Treasure Deeds",
       "GUID": "e9a71cc9-104a-45dc-a290-ddec86f69ec1",
       "isEmpty": false,
       "triggerName": "None",
@@ -2928,10 +2928,10 @@
       "xpFallback": 0,
       "threatFallback": 0,
       "randomizedTitlesCount": 0,
-      "dataName": "Treasure Seeker Earned",
+      "dataName": "SQ Treasure: Title: Treasure Seeker Earned",
       "GUID": "a27b64db-a3e5-49fc-8fe9-f1955ac02903",
       "isEmpty": false,
-      "triggerName": "treasure earned",
+      "triggerName": "SQ Treasure: treasure earned",
       "triggerAfterName": "got Treasure Seeker [CMPN]",
       "tokenInteractionText": "",
       "isTokenInteraction": false,
@@ -2970,7 +2970,7 @@
       "isCumulative": true,
       "passFail": true,
       "successValue": 2,
-      "successTrigger": "barrels solved",
+      "successTrigger": "SQ Barrels: barrels solved",
       "failTrigger": "None",
       "noAlternate": true,
       "rewardLore": 0,
@@ -3007,7 +3007,7 @@
         "GUID": "ba3773f6-bfc7-4074-8e4b-a5ddbc9d2626",
         "isEmpty": false
       },
-      "dataName": "Empty Barrels",
+      "dataName": "SQ Barrels: Stat: Empty Barrels",
       "GUID": "8e0ae892-5ab6-4439-8f8f-9fdabb9985b6",
       "isEmpty": false,
       "triggerName": "None",
@@ -3135,7 +3135,7 @@
           "randomizedModifiersCount": 0
         }
       ],
-      "dataName": "Foe: Dragon-filth",
+      "dataName": "SQ Dragon: Foe: Dragon-filth",
       "GUID": "144c8a8f-1aaf-440f-a3f5-3311d811fde0",
       "isEmpty": false,
       "triggerName": "None",
@@ -3172,219 +3172,10 @@
       "interactionType": 1
     },
     {
-      "isPersistent": true,
-      "persistentText": "\"Good-bye and good luck, wherever you fare,\" says Balin. Dwalin only nods, and grips your shoulder.",
-      "hasActivated": false,
-      "dataName": "At the Gate: Balin and Dwalin",
-      "GUID": "c16daa4b-124d-4128-a6b1-100e44fd10b1",
-      "isEmpty": false,
-      "triggerName": "None",
-      "triggerAfterName": "None",
-      "tokenInteractionText": "Talk",
-      "isTokenInteraction": true,
-      "tokenType": 1,
-      "personType": 3,
-      "terrainType": 0,
-      "textBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Balin and Dwalin wait by the Gate."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "77713ac5-dfdc-40e4-99d1-ced7aacd22db",
-        "isEmpty": false
-      },
-      "eventBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "\"Good-bye and good luck, wherever you fare,\" says Balin. Dwalin only nods, and grips your shoulder."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "6ec39904-4ea2-484e-963c-f83dbbb2d049",
-        "isEmpty": false
-      },
-      "loreReward": 0,
-      "xpReward": 0,
-      "threatReward": 0,
-      "isReusable": false,
-      "interactionType": 0
-    },
-    {
-      "isPersistent": true,
-      "persistentText": "\"You've not eaten. I can tell,\" says Dori. Ori is already writing. Nori checks his own pockets.",
-      "hasActivated": false,
-      "dataName": "At the Gate: Dori, Nori, and Ori",
-      "GUID": "5993cac6-32a1-465d-b0f1-c80b3b4ded57",
-      "isEmpty": false,
-      "triggerName": "None",
-      "triggerAfterName": "None",
-      "tokenInteractionText": "Talk",
-      "isTokenInteraction": true,
-      "tokenType": 1,
-      "personType": 3,
-      "terrainType": 0,
-      "textBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Dori, Nori, and Ori wait by the Gate."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "7d749e08-75a3-4689-8b47-f0f04d3f84e4",
-        "isEmpty": false
-      },
-      "eventBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "\"You've not eaten. I can tell,\" says Dori. Ori is already writing. Nori checks his own pockets."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "060db3d5-e990-4612-81c3-b41865f4ac61",
-        "isEmpty": false
-      },
-      "loreReward": 0,
-      "xpReward": 0,
-      "threatReward": 0,
-      "isReusable": false,
-      "interactionType": 0
-    },
-    {
-      "isPersistent": true,
-      "persistentText": "\"I've since met grocers,\" says Gloin gruffly. \"You are not one.\"",
-      "hasActivated": false,
-      "dataName": "At the Gate: Oin and Gloin",
-      "GUID": "4481e8fd-dc72-4999-88f2-acaccc716d79",
-      "isEmpty": false,
-      "triggerName": "None",
-      "triggerAfterName": "None",
-      "tokenInteractionText": "Talk",
-      "isTokenInteraction": true,
-      "tokenType": 1,
-      "personType": 3,
-      "terrainType": 0,
-      "textBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Oin and Gloin wait by the Gate."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "02efa48f-4693-445d-99b4-48e3272b1b73",
-        "isEmpty": false
-      },
-      "eventBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "\"I've since met grocers,\" says Gloin gruffly. \"You are not one.\""
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "8405c3f4-9656-43d9-84e5-9f83c105725b",
-        "isEmpty": false
-      },
-      "loreReward": 0,
-      "xpReward": 0,
-      "threatReward": 0,
-      "isReusable": false,
-      "interactionType": 0
-    },
-    {
-      "isPersistent": true,
-      "persistentText": "Bofur gives you a toy that does nothing. \"That's what's restful about it.\" Bombur packed you something. He only ate a little of it.",
-      "hasActivated": false,
-      "dataName": "At the Gate: Bifur, Bofur, and Bombur",
-      "GUID": "e291dff7-29be-4ddf-835a-5707f2c5bdcf",
-      "isEmpty": false,
-      "triggerName": "None",
-      "triggerAfterName": "None",
-      "tokenInteractionText": "Talk",
-      "isTokenInteraction": true,
-      "tokenType": 1,
-      "personType": 3,
-      "terrainType": 0,
-      "textBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Bifur, Bofur, and Bombur wait by the Gate."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "1c918368-da7f-4ff2-be11-21f8c803336f",
-        "isEmpty": false
-      },
-      "eventBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Bofur gives you a toy that does nothing. \"That's what's restful about it.\" Bombur packed you something. He only ate a little of it."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "f553402b-bbd3-4744-9817-c5b118e1f222",
-        "isEmpty": false
-      },
-      "loreReward": 0,
-      "xpReward": 0,
-      "threatReward": 0,
-      "isReusable": false,
-      "interactionType": 0
-    },
-    {
-      "choice1": "Not yet",
-      "choice2": "",
-      "choice3": "Say farewell",
-      "c1Trigger": "None",
-      "c2Trigger": "None",
-      "c3Trigger": "begin farewell",
-      "c1Text": "\"Then be quick about it.\"",
-      "c2Text": "",
-      "c3Text": "\"Good. Gather round, all of you.\"",
-      "isPersistent": true,
-      "persistentText": "Gandalf waits for your word.",
-      "hasActivated": false,
-      "dataName": "Gandalf Waits",
-      "GUID": "18328be7-a700-4137-9051-7b5a87408d68",
-      "isEmpty": false,
-      "triggerName": "None",
-      "triggerAfterName": "None",
-      "tokenInteractionText": "Talk",
-      "isTokenInteraction": true,
-      "tokenType": 1,
-      "personType": 0,
-      "terrainType": 0,
-      "textBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Gandalf leans on his staff, watching the sun."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "1116fce4-3516-4bfc-8eab-a91d2454fa24",
-        "isEmpty": false
-      },
-      "eventBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "\"Well? Is it time to say your farewells?\""
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "0f691c03-7a1e-468c-adf0-e005e83530c4",
-        "isEmpty": false
-      },
-      "loreReward": 0,
-      "xpReward": 0,
-      "threatReward": 0,
-      "isReusable": false,
-      "interactionType": 9
-    },
-    {
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Necklace",
+      "dataName": "End: Text: Necklace",
       "GUID": "88f149c3-cd06-4e15-8a13-1f242c0d6979",
       "isEmpty": false,
       "triggerName": "None",
@@ -3424,7 +3215,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Farewell 1",
+      "dataName": "End: Text: Farewell 1",
       "GUID": "19ae2bbb-4875-41b3-a0f7-efb6ec130d6c",
       "isEmpty": false,
       "triggerName": "None",
@@ -3464,7 +3255,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Farewell 2",
+      "dataName": "End: Text: Farewell 2",
       "GUID": "84c97132-57d4-4425-a168-106c532caba2",
       "isEmpty": false,
       "triggerName": "None",
@@ -3504,7 +3295,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Farewell 3",
+      "dataName": "End: Text: Farewell 3",
       "GUID": "b5daf729-851d-4e53-a3d4-a3f6bf51ec46",
       "isEmpty": false,
       "triggerName": "None",
@@ -3549,7 +3340,7 @@
       "xpFallback": 0,
       "threatFallback": 0,
       "randomizedTitlesCount": 0,
-      "dataName": "Dwarf-friend",
+      "dataName": "End: Title: Dwarf-friend",
       "GUID": "65b8ec8f-80b8-449a-bf34-de370111b238",
       "isEmpty": false,
       "triggerName": "None",
@@ -3589,7 +3380,7 @@
       "rewardLore": 0,
       "rewardXP": 1,
       "rewardThreat": 0,
-      "dataName": "Three Families XP",
+      "dataName": "End: Reward: Three Families XP",
       "GUID": "3ea9cb34-2640-4971-a21f-04f81d703891",
       "isEmpty": false,
       "triggerName": "None",
@@ -3629,7 +3420,7 @@
       "rewardLore": 0,
       "rewardXP": 1,
       "rewardThreat": 0,
-      "dataName": "Four Families XP",
+      "dataName": "End: Reward: Four Families XP",
       "GUID": "e5a4e2d7-adb7-4669-961b-e018b8e66b12",
       "isEmpty": false,
       "triggerName": "None",
@@ -3666,13 +3457,13 @@
       "interactionType": 11
     },
     {
-      "triggerIsSet": "Three Families XP",
+      "triggerIsSet": "End: Reward: Three Families XP",
       "triggerNotSet": "None",
       "triggerTest": "gathered 3 families",
       "triggerIsSetTrigger": "None",
       "triggerNotSetTrigger": "None",
       "branchTestEvent": true,
-      "dataName": "If Three",
+      "dataName": "End: Branch: If Three",
       "GUID": "2246cb82-b49e-47b6-8971-7a90bf5a04b5",
       "isEmpty": false,
       "triggerName": "None",
@@ -3709,13 +3500,13 @@
       "interactionType": 4
     },
     {
-      "triggerIsSet": "Four Families XP",
+      "triggerIsSet": "End: Reward: Four Families XP",
       "triggerNotSet": "None",
       "triggerTest": "gathered 4 families",
       "triggerIsSetTrigger": "None",
       "triggerNotSetTrigger": "None",
       "branchTestEvent": true,
-      "dataName": "If Four",
+      "dataName": "End: Branch: If Four",
       "GUID": "e8f59e1d-a788-4e49-8ec1-4c628b8d1b6f",
       "isEmpty": false,
       "triggerName": "None",
@@ -3752,13 +3543,13 @@
       "interactionType": 4
     },
     {
-      "triggerIsSet": "Dwarf-friend",
+      "triggerIsSet": "End: Title: Dwarf-friend",
       "triggerNotSet": "None",
       "triggerTest": "gathered 4 families",
       "triggerIsSetTrigger": "None",
       "triggerNotSetTrigger": "None",
       "branchTestEvent": true,
-      "dataName": "If Four Title",
+      "dataName": "End: Branch: If Four Title",
       "GUID": "501b1818-2af1-4157-9c84-bd58dd1e85bc",
       "isEmpty": false,
       "triggerName": "None",
@@ -3796,18 +3587,18 @@
     },
     {
       "eventList": [
-        "If Three",
-        "If Four",
-        "If Four Title",
-        "Farewell 1",
-        "Farewell 2",
-        "Necklace",
-        "Farewell 3"
+        "End: Branch: If Three",
+        "End: Branch: If Four",
+        "End: Branch: If Four Title",
+        "End: Text: Farewell 1",
+        "End: Text: Farewell 2",
+        "End: Text: Necklace",
+        "End: Text: Farewell 3"
       ],
       "triggerList": [],
       "usingTriggers": false,
       "isSilent": true,
-      "dataName": "The Farewell",
+      "dataName": "End: Multi: The Farewell",
       "GUID": "96bfa2a2-d92e-4799-8b08-068cd0bc7463",
       "isEmpty": false,
       "triggerName": "begin farewell",
@@ -4250,7 +4041,7 @@
       "isPersistent": true,
       "persistentText": "The bridge Thorin had torn down during the siege has been hastily rebuilt.\r\n\r\nBilbo must come here to say farewell to the remaining Company before Thranduil's host sets forth this afternoon.",
       "hasActivated": true,
-      "dataName": "Gathering Place",
+      "dataName": "Gate: Text: Gathering Place",
       "GUID": "7991abfa-f961-4a52-b72b-57e56465cdc3",
       "isEmpty": false,
       "triggerName": "None",
@@ -4290,7 +4081,7 @@
       "isPersistent": true,
       "persistentText": "The bridge Thorin had torn down during the siege has been hastily rebuilt.\r\n\r\nBilbo must come here to say farewell to the remaining Company before Thranduil's host sets forth this afternoon.\r\n\r\nA few of the Dwarves have already gathered.",
       "hasActivated": true,
-      "dataName": "Gathering Place - A Few",
+      "dataName": "Gate: Text: Gathering Place - A Few",
       "GUID": "76be5f1b-0a63-47ba-afee-055c085ccce0",
       "isEmpty": false,
       "triggerName": "None",
@@ -4330,7 +4121,7 @@
       "isPersistent": true,
       "persistentText": "The bridge Thorin had torn down during the siege has been hastily rebuilt.\r\n\r\nBilbo must come here to say farewell to the remaining Company before Thranduil's host sets forth this afternoon.\r\n\r\nA handful of Dwarves have already gathered, standing in stony silence.",
       "hasActivated": true,
-      "dataName": "Gathering Place - A Handful",
+      "dataName": "Gate: Text: Gathering Place - A Handful",
       "GUID": "b99882cc-9ff1-482f-8cb3-7854074cf8d4",
       "isEmpty": false,
       "triggerName": "None",
@@ -4370,7 +4161,7 @@
       "isPersistent": true,
       "persistentText": "The bridge Thorin had torn down during the siege has been hastily rebuilt.\r\n\r\nBilbo must come here to say farewell to the remaining Company before Thranduil's host sets forth this afternoon.\r\n\r\nMost of the Dwarves are gathered now, milling around restlessly, and muttering occasional comments.",
       "hasActivated": true,
-      "dataName": "Gathering Place - Most",
+      "dataName": "Gate: Text: Gathering Place - Most",
       "GUID": "06675e7a-7155-4fc9-91a7-12016cdbaceb",
       "isEmpty": false,
       "triggerName": "None",
@@ -4410,7 +4201,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Gathering Place - All",
+      "dataName": "Gate: Text: Gathering Place - All",
       "GUID": "676a3d20-b598-4ee7-897d-afba24889775",
       "isEmpty": false,
       "triggerName": "None",
@@ -4448,14 +4239,14 @@
     },
     {
       "triggerList": [
-        "family gathered: balin",
-        "family gathered: bombur",
-        "family gathered: oin",
-        "family gathered: ori"
+        "DF4: family gathered: balin",
+        "DF1: family gathered: bombur",
+        "DF3: family gathered: oin",
+        "DF2: family gathered: ori"
       ],
       "finishedTrigger": "gathered 1 family",
       "triggersRequiredCount": 1,
-      "dataName": "Cond: Gathered 1 Family",
+      "dataName": "Gate: Cond: Gathered 1 Family",
       "GUID": "27163022-f1ec-47dc-b273-16c69ec88f96",
       "isEmpty": false,
       "triggerName": "None",
@@ -4493,14 +4284,14 @@
     },
     {
       "triggerList": [
-        "family gathered: balin",
-        "family gathered: bombur",
-        "family gathered: oin",
-        "family gathered: ori"
+        "DF4: family gathered: balin",
+        "DF1: family gathered: bombur",
+        "DF3: family gathered: oin",
+        "DF2: family gathered: ori"
       ],
       "finishedTrigger": "gathered 2 families",
       "triggersRequiredCount": 2,
-      "dataName": "Cond: Gathered 2 Families",
+      "dataName": "Gate: Cond: Gathered 2 Families",
       "GUID": "d7dc51dd-eed4-4fe0-9c9d-007845fe781c",
       "isEmpty": false,
       "triggerName": "None",
@@ -4538,14 +4329,14 @@
     },
     {
       "triggerList": [
-        "family gathered: balin",
-        "family gathered: bombur",
-        "family gathered: oin",
-        "family gathered: ori"
+        "DF4: family gathered: balin",
+        "DF1: family gathered: bombur",
+        "DF3: family gathered: oin",
+        "DF2: family gathered: ori"
       ],
       "finishedTrigger": "gathered 3 families",
       "triggersRequiredCount": 3,
-      "dataName": "Cond: Gathered 3 Families",
+      "dataName": "Gate: Cond: Gathered 3 Families",
       "GUID": "393fcbbd-bb92-4277-a2b7-f5f73bb7aa56",
       "isEmpty": false,
       "triggerName": "None",
@@ -4583,14 +4374,14 @@
     },
     {
       "triggerList": [
-        "family gathered: balin",
-        "family gathered: bombur",
-        "family gathered: oin",
-        "family gathered: ori"
+        "DF4: family gathered: balin",
+        "DF1: family gathered: bombur",
+        "DF3: family gathered: oin",
+        "DF2: family gathered: ori"
       ],
       "finishedTrigger": "gathered 4 families",
       "triggersRequiredCount": 4,
-      "dataName": "Cond: Gathered 4 Families",
+      "dataName": "Gate: Cond: Gathered 4 Families",
       "GUID": "4d302eee-4c43-45db-86d5-71fec4cad37a",
       "isEmpty": false,
       "triggerName": "None",
@@ -4627,11 +4418,11 @@
       "interactionType": 8
     },
     {
-      "eventToReplace": "Gathering Place",
-      "replaceWithEvent": "Gathering Place - A Few",
+      "eventToReplace": "Gate: Text: Gathering Place",
+      "replaceWithEvent": "Gate: Text: Gathering Place - A Few",
       "noText": true,
       "replaceWithGUID": "76be5f1b-0a63-47ba-afee-055c085ccce0",
-      "dataName": "Gathered Replace 1",
+      "dataName": "Gate: Replace: Gathered 1",
       "GUID": "50e78d84-fb87-4087-a0b1-6422a5d23339",
       "isEmpty": false,
       "triggerName": "gathered 1 family",
@@ -4668,11 +4459,11 @@
       "interactionType": 10
     },
     {
-      "eventToReplace": "Gathering Place - A Few",
-      "replaceWithEvent": "Gathering Place - A Handful",
+      "eventToReplace": "Gate: Text: Gathering Place - A Few",
+      "replaceWithEvent": "Gate: Text: Gathering Place - A Handful",
       "noText": true,
       "replaceWithGUID": "b99882cc-9ff1-482f-8cb3-7854074cf8d4",
-      "dataName": "Gathered Replace 2",
+      "dataName": "Gate: Replace: Gathered 2",
       "GUID": "5cc82c45-5402-4af6-a424-75695a42a13b",
       "isEmpty": false,
       "triggerName": "gathered 2 families",
@@ -4709,11 +4500,11 @@
       "interactionType": 10
     },
     {
-      "eventToReplace": "Gathering Place - A Handful",
-      "replaceWithEvent": "Gathering Place - Most",
+      "eventToReplace": "Gate: Text: Gathering Place - A Handful",
+      "replaceWithEvent": "Gate: Text: Gathering Place - Most",
       "noText": true,
       "replaceWithGUID": "06675e7a-7155-4fc9-91a7-12016cdbaceb",
-      "dataName": "Gathered Replace 3",
+      "dataName": "Gate: Replace: Gathered 3",
       "GUID": "c886cccd-ebef-4097-a535-99110a783da3",
       "isEmpty": false,
       "triggerName": "gathered 3 families",
@@ -4750,11 +4541,11 @@
       "interactionType": 10
     },
     {
-      "eventToReplace": "Gathering Place - Most",
-      "replaceWithEvent": "Gathering Place - All",
+      "eventToReplace": "Gate: Text: Gathering Place - Most",
+      "replaceWithEvent": "Gate: Text: Gathering Place - All",
       "noText": true,
       "replaceWithGUID": "676a3d20-b598-4ee7-897d-afba24889775",
-      "dataName": "Gathered Replace 4",
+      "dataName": "Gate: Replace: Gathered 4",
       "GUID": "2339aab0-da18-4c0d-a127-63a0971fe905",
       "isEmpty": false,
       "triggerName": "gathered 4 families",
@@ -4829,6 +4620,890 @@
       "threatReward": 0,
       "isReusable": false,
       "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "DF1B: Text: Bombur Found",
+      "GUID": "c79ba08c-7b52-40c4-8452-dd811de610d6",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "DF1: family gathered: bombur",
+      "tokenInteractionText": "Talk",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 3,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Bofur looks up from under a table."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "ed9a14dd-1a6b-4214-82a0-ddae821577fe",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "\"Found him? In the cheese, I'll wager. That saves me a search. To the Gate, then.\""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "13b05c2c-f008-4fcd-9c9d-898e8ccff920",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": true,
+      "persistentText": "The matron has let you pass, but her eyes have not left you.",
+      "hasActivated": true,
+      "dataName": "DF1: Text: Watchful Matron",
+      "GUID": "bb82e2bf-f407-4db2-96e9-27d3527bd729",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 3,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "The matron watches you."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "b4440d65-8b16-4b6d-9224-a0ebc8cb0105",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "The matron watches you."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "2809020e-6f79-4c4b-946c-6bf39a987f5d",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 0
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "RevealBlockKinHalls",
+        "DF1: matron stays",
+        "DF1: pick"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF1: Multi: Past the Matron",
+      "GUID": "ed4ce787-57f6-4615-8d74-9d04e6ba8eb5",
+      "isEmpty": false,
+      "triggerName": "DF1: matron passed",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "4258bad0-9f98-4348-957b-81343528da37",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "c60319d7-5378-4649-b82a-44b65424ed35",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "RevealBlockHighHalls",
+        "DF2: pick"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF2: Multi: Follow the Statue",
+      "GUID": "7e2ad3ea-a663-4a4e-a3fa-a88706a5d588",
+      "isEmpty": false,
+      "triggerName": "DF2: followed statue",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "d43190ca-7b02-4d55-8bef-1baabc173940",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "3eb6ff49-6693-4427-818c-1e8ee13c6431",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "RevealBlockForgeHalls",
+        "DF3: pick"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF3: Multi: Map Read",
+      "GUID": "6af089d8-9755-4b6f-a40f-edeb14986eab",
+      "isEmpty": false,
+      "triggerName": "DF3: map read",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "5e36ff7a-08d8-4e42-8bc1-b05e758dfab9",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "ecbc7db3-cca7-4fb0-99c0-78ee20b71225",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "RevealBlockDale",
+        "DF4: pick"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF4: Multi: Follow the Sign",
+      "GUID": "16819104-8528-4b20-aad3-181af930986f",
+      "isEmpty": false,
+      "triggerName": "DF4: followed sign",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "47bb6d8a-ef52-46d7-aacb-48381a8b670e",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "1642118f-71fd-4988-9f7c-7a59b32b8136",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "DF1A: begin"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF1A: Multi: Pick",
+      "GUID": "d9736409-9313-4382-89bf-1bbcfddd278b",
+      "isEmpty": false,
+      "triggerName": "DF1: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "bf8b7829-c338-4e2d-9472-c09caef604c6",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "40dc05b9-0411-49a1-a459-6f647869d9d5",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "DF1B: begin"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF1B: Multi: Pick",
+      "GUID": "7a1278b1-4862-4e09-b8b7-f59be0e6ce1a",
+      "isEmpty": false,
+      "triggerName": "DF1: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "2183797b-8b2d-456a-8ec0-4881cbc47187",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "bc62feeb-f991-43c2-ab58-27f8a9a123ae",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "DF2A: begin"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF2A: Multi: Pick",
+      "GUID": "b9d65f40-807c-4172-94a6-026020b47ec9",
+      "isEmpty": false,
+      "triggerName": "DF2: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "5e011ed0-11a8-4181-9948-e9688ce2b7bd",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "4e6b84c0-19e2-4c07-8a7d-dd60195bb7a0",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "DF2B: begin"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF2B: Multi: Pick",
+      "GUID": "ff1d9fdb-b80f-4dfa-907d-29ca55bb6d45",
+      "isEmpty": false,
+      "triggerName": "DF2: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "9687fb19-55ce-497e-92c8-5c8436d2f206",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "e4ea6e54-dbd7-4441-ab3d-cf2998ffd41c",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "DF3A: begin"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF3A: Multi: Pick",
+      "GUID": "f7735503-9a83-4652-bee0-3602c9f64450",
+      "isEmpty": false,
+      "triggerName": "DF3: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "85a73163-0ce0-409f-8fd7-41f8611c51f7",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "c280c140-4667-40dd-b2ab-13acec48da9b",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "DF3B: begin"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "DF3B: Multi: Pick",
+      "GUID": "1bfd0afc-451c-4e72-bc94-e06c29be8f52",
+      "isEmpty": false,
+      "triggerName": "DF3: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "572fd652-f2f4-42c7-84de-fbeafa2b1b9b",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "1d9e485b-fc5a-4b97-9205-8d85ff785091",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 6
+    },
+    {
+      "eventToReplace": "DF1A: Text: Honour Guard",
+      "replaceWithEvent": "DF1A: Item: Return the Arms",
+      "noText": true,
+      "replaceWithGUID": "55745877-1396-45a2-a517-113579cafd0d",
+      "dataName": "DF1A: Replace: Arms Found",
+      "GUID": "a37fc363-d64a-4d97-9f36-51bf5082392d",
+      "isEmpty": false,
+      "triggerName": "DF1A: armour found",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "d0edaccf-2e70-49e9-a9c6-1ae4c1ad3878",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "7aa4be3b-6a08-4723-abc4-b373901cc050",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF1B: Text: Where Is Bombur",
+      "replaceWithEvent": "DF1B: Text: Bombur Found",
+      "noText": true,
+      "replaceWithGUID": "c79ba08c-7b52-40c4-8452-dd811de610d6",
+      "dataName": "DF1B: Replace: Bombur Woken",
+      "GUID": "8e80cb2e-2117-4063-bb53-785b785a1f48",
+      "isEmpty": false,
+      "triggerName": "DF1B: bombur woken",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8ef42216-f60f-45f7-b488-3060334a5fe6",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8d32886d-0861-46b3-8b68-0561bca34a42",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF2A: Text: Not This Time",
+      "replaceWithEvent": "DF2A: Text: Clear Nori's Name",
+      "noText": true,
+      "replaceWithGUID": "922f218f-3c99-4715-a14a-9efe5f9d1614",
+      "dataName": "DF2A: Replace: Nori Cleared",
+      "GUID": "18ccd2d1-2ab0-467a-9691-98858b284afe",
+      "isEmpty": false,
+      "triggerName": "DF2A: nori cleared",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "ee66dbea-ce94-432f-8e13-20d8316f7edc",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "5280ee4f-ae07-46dc-88b7-30a0bb44fe03",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF2B: Text: Scattered Pages",
+      "replaceWithEvent": "DF2B: Text: Give Ori the Pages",
+      "noText": true,
+      "replaceWithGUID": "ba069fe9-0320-462b-ac8e-12fbbd0d63d0",
+      "dataName": "DF2B: Replace: Pages Found",
+      "GUID": "09f464f1-e38e-4e93-9852-16c0b87f0d2e",
+      "isEmpty": false,
+      "triggerName": "DF2B: pages found",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "81696962-eacd-4b07-b2ab-b50f0b15dabd",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "a4bf2fc0-2014-430f-83ad-13d9cb24b86c",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF3A: Text: Cold Forges",
+      "replaceWithEvent": "DF3A: Text: Light the Forge",
+      "noText": true,
+      "replaceWithGUID": "4a90f5f9-7858-4803-b207-d263553c32dd",
+      "dataName": "DF3A: Replace: Forge Supplied",
+      "GUID": "de2674c9-2347-4084-b8df-915a1a8a27a0",
+      "isEmpty": false,
+      "triggerName": "DF3A: forge supplied",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "f14bfc5b-1ecb-463e-8598-43e13eef811f",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8e7cb3b6-3c12-4f8c-a1c1-6b815597b530",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF3B: Text: The Wounded",
+      "replaceWithEvent": "DF3B: Text: Give Oin the Herbs",
+      "noText": true,
+      "replaceWithGUID": "cfb9f048-4cbe-477a-8044-1eeef9a46f59",
+      "dataName": "DF3B: Replace: Herbs Found",
+      "GUID": "b5d3b57a-c7af-40af-828b-d9d3f68f40f3",
+      "isEmpty": false,
+      "triggerName": "DF3B: herbs found",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "04aec480-65ee-4047-bf10-d5e9fd509e53",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "80054478-978d-46e7-921f-15b229d4508d",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF4B: Text: The Old Plans",
+      "replaceWithEvent": "DF4B: Text: Give Dwalin the Plans",
+      "noText": true,
+      "replaceWithGUID": "cafa8a71-5e77-4181-91d1-aad3c51a0a1b",
+      "dataName": "DF4B: Replace: Plans Found",
+      "GUID": "4e4579ca-c874-4f83-9642-876f8a96b002",
+      "isEmpty": false,
+      "triggerName": "DF4B: plans found",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "743ec31e-a840-4ae2-b9e2-63ba9f334cbc",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "0cf8d17d-623e-48ac-8a45-31b25b956a39",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF4: Dia: WayToDale",
+      "replaceWithEvent": "DF4A: Stat: Fair Shares",
+      "noText": true,
+      "replaceWithGUID": "84a1f495-a771-4b29-8e83-1eb46b3cc2b7",
+      "dataName": "DF4A: Replace: Signpost",
+      "GUID": "a7fcb5f1-5403-4017-8b91-e7fc0a6c47c6",
+      "isEmpty": false,
+      "triggerName": "DF4: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "9e2f6fc0-9280-4289-b8f9-1cee8effb529",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "10ce3790-5b77-4a94-9e10-0e6a4a9f0232",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
+    },
+    {
+      "eventToReplace": "DF4: Dia: WayToDale",
+      "replaceWithEvent": "DF4B: Text: The Old Plans",
+      "noText": true,
+      "replaceWithGUID": "b03173da-d593-410c-80f5-b4d6fa08e109",
+      "dataName": "DF4B: Replace: Signpost",
+      "GUID": "6545e22d-61f3-487f-91d1-d4fcd5d18080",
+      "isEmpty": false,
+      "triggerName": "DF4: pick",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "a62225e5-a083-458a-8ddd-47a63e9045a8",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "02cfd2ce-e0b2-4dfb-a5c3-020ec890868f",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "interactionType": 10
     }
   ],
   "triggers": [
@@ -4941,7 +5616,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "family gathered: balin",
+      "dataName": "DF4: family gathered: balin",
       "GUID": "1a2c2403-5925-43b6-935c-26e0d857089a",
       "isEmpty": false,
       "triggerValue": false,
@@ -4950,7 +5625,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "family gathered: ori",
+      "dataName": "DF2: family gathered: ori",
       "GUID": "a05036f3-dd1e-4a94-9289-20db333d12a5",
       "isEmpty": false,
       "triggerValue": false,
@@ -4959,7 +5634,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "family gathered: oin",
+      "dataName": "DF3: family gathered: oin",
       "GUID": "fd724683-0dbf-4dab-9723-c865e94e53df",
       "isEmpty": false,
       "triggerValue": false,
@@ -4968,7 +5643,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "family gathered: bombur",
+      "dataName": "DF1: family gathered: bombur",
       "GUID": "3e35a918-35a7-42a0-bbdc-563090bed3ae",
       "isEmpty": false,
       "triggerValue": false,
@@ -4977,7 +5652,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "thieves beaten",
+      "dataName": "SQ Thieves: thieves beaten",
       "GUID": "8f70b51e-6ddf-4b60-b976-5e90f511afe4",
       "isEmpty": false,
       "triggerValue": false,
@@ -4986,7 +5661,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "herbs sought",
+      "dataName": "DF3B: herbs sought",
       "GUID": "f91c1795-494e-4357-9455-b97458d687fd",
       "isEmpty": false,
       "triggerValue": false,
@@ -4995,7 +5670,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "pages sought",
+      "dataName": "DF2B: pages sought",
       "GUID": "fb342076-212a-429f-82cf-3dec55fb0f3e",
       "isEmpty": false,
       "triggerValue": false,
@@ -5004,7 +5679,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "forge asked",
+      "dataName": "DF3A: forge asked",
       "GUID": "b7982fb9-a0d9-47f4-9c79-5af2943700ab",
       "isEmpty": false,
       "triggerValue": false,
@@ -5013,7 +5688,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "armour sought",
+      "dataName": "DF1A: armour sought",
       "GUID": "9e8ba78c-311d-43d9-ad0f-54cccb6b3c55",
       "isEmpty": false,
       "triggerValue": false,
@@ -5022,7 +5697,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "bombur sought",
+      "dataName": "DF1B: bombur sought",
       "GUID": "b616720a-3a40-4900-8069-5e5d6b9a21de",
       "isEmpty": false,
       "triggerValue": false,
@@ -5031,7 +5706,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "helm found",
+      "dataName": "DF1A: helm found",
       "GUID": "3f482c8f-589e-4342-acc0-3ebd9627f8e0",
       "isEmpty": false,
       "triggerValue": false,
@@ -5040,7 +5715,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "shield found",
+      "dataName": "DF1A: shield found",
       "GUID": "719646ae-4d32-4176-948e-cc3fa4e4708e",
       "isEmpty": false,
       "triggerValue": false,
@@ -5049,7 +5724,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "axe found",
+      "dataName": "DF1A: axe found",
       "GUID": "fa53be08-9b83-43ef-8c05-7a4a9f16d667",
       "isEmpty": false,
       "triggerValue": false,
@@ -5058,7 +5733,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "armour found",
+      "dataName": "DF1A: armour found",
       "GUID": "6abdde7d-73d1-433a-8548-abed38c2f199",
       "isEmpty": false,
       "triggerValue": false,
@@ -5067,7 +5742,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "armour returned",
+      "dataName": "DF1A: armour returned",
       "GUID": "88ed671a-8d77-4120-b93f-8795346bd787",
       "isEmpty": false,
       "triggerValue": false,
@@ -5076,7 +5751,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "page 1 found",
+      "dataName": "DF2B: page 1 found",
       "GUID": "5faaf588-2e75-4daf-8027-9d7299ca7241",
       "isEmpty": false,
       "triggerValue": false,
@@ -5085,7 +5760,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "page 2 found",
+      "dataName": "DF2B: page 2 found",
       "GUID": "f294cde9-2ae7-4033-beba-52e94cb7b8a9",
       "isEmpty": false,
       "triggerValue": false,
@@ -5094,7 +5769,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "page 3 found",
+      "dataName": "DF2B: page 3 found",
       "GUID": "496521b9-5eb7-4ef4-a140-8e06824aa876",
       "isEmpty": false,
       "triggerValue": false,
@@ -5103,7 +5778,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "pages found",
+      "dataName": "DF2B: pages found",
       "GUID": "bb3fb628-61ca-4ca5-b52b-9ef46adb8e88",
       "isEmpty": false,
       "triggerValue": false,
@@ -5112,7 +5787,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "nori accused",
+      "dataName": "DF2A: nori accused",
       "GUID": "1856e858-2072-4735-b9e3-511cbe0bb4f0",
       "isEmpty": false,
       "triggerValue": false,
@@ -5121,7 +5796,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "nori cleared",
+      "dataName": "DF2A: nori cleared",
       "GUID": "4f78e82e-8a8b-415e-9363-20bfe5e2e4ea",
       "isEmpty": false,
       "triggerValue": false,
@@ -5130,7 +5805,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "coal got",
+      "dataName": "DF3A: coal got",
       "GUID": "92ef5b3b-84bc-4cd4-a6f1-4a9ab5310406",
       "isEmpty": false,
       "triggerValue": false,
@@ -5139,7 +5814,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "leather got",
+      "dataName": "DF3A: leather got",
       "GUID": "c36eea5c-1305-433e-a7d0-4e48581f87aa",
       "isEmpty": false,
       "triggerValue": false,
@@ -5148,7 +5823,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "forge supplied",
+      "dataName": "DF3A: forge supplied",
       "GUID": "daa391c0-5532-4f28-b96c-51d41223941b",
       "isEmpty": false,
       "triggerValue": false,
@@ -5157,7 +5832,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "road herbs got",
+      "dataName": "DF3B: road herbs got",
       "GUID": "a92e14c2-f5b7-4f60-86b0-f7f6e17fdaa1",
       "isEmpty": false,
       "triggerValue": false,
@@ -5166,7 +5841,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "dale herbs got",
+      "dataName": "DF3B: dale herbs got",
       "GUID": "77994694-210a-4932-9d27-db13cca739af",
       "isEmpty": false,
       "triggerValue": false,
@@ -5175,7 +5850,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "herbs found",
+      "dataName": "DF3B: herbs found",
       "GUID": "a5281227-97d2-41d4-a556-f4495b2f8459",
       "isEmpty": false,
       "triggerValue": false,
@@ -5184,7 +5859,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "plans sought",
+      "dataName": "DF4B: plans sought",
       "GUID": "fa61dd4e-6d76-4934-8a50-0a9da62cbd3f",
       "isEmpty": false,
       "triggerValue": false,
@@ -5193,7 +5868,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "plans found",
+      "dataName": "DF4B: plans found",
       "GUID": "5d6c88b1-b6c3-4331-9217-0d693cbd854f",
       "isEmpty": false,
       "triggerValue": false,
@@ -5202,7 +5877,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "sign found",
+      "dataName": "SQ Thieves: sign found",
       "GUID": "927e6e34-2020-4338-8a7c-7592d2942b77",
       "isEmpty": false,
       "triggerValue": false,
@@ -5211,7 +5886,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "thieves found",
+      "dataName": "SQ Thieves: thieves found",
       "GUID": "e5928744-b0f8-4cdf-a577-a1b61426ef7d",
       "isEmpty": false,
       "triggerValue": false,
@@ -5220,7 +5895,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "war gear found",
+      "dataName": "SQ Tomb: war gear found",
       "GUID": "6f58fb43-4e52-465d-b4dd-0ae9d367bbc6",
       "isEmpty": false,
       "triggerValue": false,
@@ -5229,7 +5904,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "chests filled",
+      "dataName": "SQ Chests: chests filled",
       "GUID": "bd42d33f-7ba7-4926-ac8f-0da4182ff55a",
       "isEmpty": false,
       "triggerValue": false,
@@ -5238,7 +5913,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "hart tracked",
+      "dataName": "SQ Hart: hart tracked",
       "GUID": "0fbae6e0-273d-4c1f-bf5b-e43efd80c153",
       "isEmpty": false,
       "triggerValue": false,
@@ -5247,7 +5922,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "hart tamed",
+      "dataName": "SQ Hart: hart tamed",
       "GUID": "b1b9cd09-3228-4aad-8b13-fdc19651e99d",
       "isEmpty": false,
       "triggerValue": false,
@@ -5256,7 +5931,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "harp played",
+      "dataName": "SQ Harp: harp played",
       "GUID": "e298a99e-66c4-4b38-aac5-51f89d9ebd5e",
       "isEmpty": false,
       "triggerValue": false,
@@ -5265,7 +5940,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "emeralds found",
+      "dataName": "SQ Treasure: emeralds found",
       "GUID": "3799caf2-19a7-4093-8ba6-53fe9603a72b",
       "isEmpty": false,
       "triggerValue": false,
@@ -5274,7 +5949,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "treasure earned",
+      "dataName": "SQ Treasure: treasure earned",
       "GUID": "4497c58d-3e5b-46b6-9d3e-ad43a14c399c",
       "isEmpty": false,
       "triggerValue": false,
@@ -5283,7 +5958,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "barrels solved",
+      "dataName": "SQ Barrels: barrels solved",
       "GUID": "26af26e1-d6d2-4a0b-a88b-991c4e54e2b2",
       "isEmpty": false,
       "triggerValue": false,
@@ -5343,6 +6018,150 @@
       "triggerValue": false,
       "triggerName": null,
       "isMultiTrigger": true,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF1: matron passed",
+      "GUID": "d6bf35ae-49bd-49b9-98be-a0643862bf9b",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF1: matron stays",
+      "GUID": "40f8987b-718b-4a73-9987-d63ed5fb885e",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF1: pick",
+      "GUID": "06bb4a41-b20a-4c21-8875-ecfba191282e",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF2: followed statue",
+      "GUID": "669415f9-7882-43d8-b501-83f8adda58c3",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF2: pick",
+      "GUID": "9dade7bd-8823-4742-9c97-09bebaecd007",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF3: map read",
+      "GUID": "23d9c967-480d-4ad0-bca3-638f5dae22af",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF3: pick",
+      "GUID": "c1b0ef6e-8334-4241-91f9-36a1def7e41f",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF4: followed sign",
+      "GUID": "ffeee916-f5e0-455b-8a5b-3d15ce33284c",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF4: pick",
+      "GUID": "a29ffbc8-b574-453b-9362-66a26b775638",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF1A: begin",
+      "GUID": "6a161d60-d378-402e-948d-2ec1c4620145",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF1B: begin",
+      "GUID": "cb9672d4-731d-4d65-8cd3-f7f2b96b6950",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF1B: bombur woken",
+      "GUID": "9b948751-f360-4624-8f01-e1a7edb51c30",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF2A: begin",
+      "GUID": "4a0cc0a5-b5b2-4b01-a4a7-21e368e9ce93",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF2B: begin",
+      "GUID": "0b06d922-2c69-4e45-a3d0-10aae640d6a2",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF3A: begin",
+      "GUID": "7bd0eeba-185e-4dd4-b9d3-670befa2130d",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "DF3B: begin",
+      "GUID": "72a2cfb3-8750-4f22-90c1-ab614f2b3d31",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
       "isCampaignTrigger": false
     }
   ],
@@ -5477,49 +6296,49 @@
       "dataName": "Threat 2",
       "GUID": "a682ea4e-5e04-4cdc-8645-356f3eadf18f",
       "isEmpty": false,
-      "threshold": 28,
+      "threshold": 27,
       "triggerName": "Bell 10"
     },
     {
       "dataName": "Threat 3",
       "GUID": "ff2f0e81-ca6f-4c9d-810b-1bb9c62a45e7",
       "isEmpty": false,
-      "threshold": 32,
+      "threshold": 40,
       "triggerName": "Bell 11"
     },
     {
       "dataName": "Threat 4",
       "GUID": "70933167-3c99-4d10-b575-389edbcfc19e",
       "isEmpty": false,
-      "threshold": 46,
+      "threshold": 53,
       "triggerName": "Bell 12"
     },
     {
       "dataName": "Threat 5",
       "GUID": "c3ee3a74-dbf0-4ae9-ab3e-bf23fe524e5a",
       "isEmpty": false,
-      "threshold": 60,
+      "threshold": 66,
       "triggerName": "Bell 01"
     },
     {
       "dataName": "Threat 6",
       "GUID": "fe5146e8-0158-40d8-a2b4-85af3cd4c14e",
       "isEmpty": false,
-      "threshold": 74,
+      "threshold": 79,
       "triggerName": "Bell 02"
     },
     {
       "dataName": "Threat 7",
       "GUID": "f9ba623c-2657-4781-9684-9bd68c54bb61",
       "isEmpty": false,
-      "threshold": 88,
+      "threshold": 92,
       "triggerName": "Bell 03"
     },
     {
       "dataName": "Threat 8",
       "GUID": "5aeee040-47e9-4302-b0d0-d433e8e1022f",
       "isEmpty": false,
-      "threshold": 102,
+      "threshold": 104,
       "triggerName": "Bell 04"
     },
     {
@@ -5576,7 +6395,7 @@
               "dataName": "Search",
               "GUID": "03be842c-48de-420e-aff8-b7f7bd916756",
               "isEmpty": false,
-              "triggerName": "Gathering Place",
+              "triggerName": "Gate: Text: Gathering Place",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5589,7 +6408,7 @@
               "dataName": "Search",
               "GUID": "a40fef8d-d5de-467b-8edf-84ba878a4b50",
               "isEmpty": false,
-              "triggerName": "Hooves on Stone",
+              "triggerName": "SQ Hart: Stat: Hooves on Stone",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5627,20 +6446,20 @@
               "dataName": "Search",
               "GUID": "7be8303a-d621-43ab-9ef7-fd5bd5ba3b0d",
               "isEmpty": false,
-              "triggerName": "Ori Page 1",
+              "triggerName": "DF2B: Text: Ori Page 1",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "83.60000000000004,202.40000000000003",
               "angle": 0.0,
-              "triggeredByName": "pages sought"
+              "triggeredByName": "DF2B: pages sought"
             },
             {
               "dataName": "Person: Dwarf",
               "GUID": "d2d1df7f-cc2c-4c1c-ba9d-a6f159412f0a",
               "isEmpty": false,
-              "triggerName": "Stat: Matron WayToKinHalls",
+              "triggerName": "DF1: Stat: Matron WayToKinHalls",
               "tokenType": 1,
               "personType": 3,
               "terrainType": 0,
@@ -5648,6 +6467,19 @@
               "position": "408.4,90.79999999999997",
               "angle": 0.0,
               "triggeredByName": "None"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "5cde1fae-e1e3-4aa3-b957-0e9a5138872e",
+              "isEmpty": false,
+              "triggerName": "DF1: Text: Watchful Matron",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "408.4,90.8",
+              "angle": 0.0,
+              "triggeredByName": "DF1: matron stays"
             }
           ],
           "isStartTile": false,
@@ -5691,7 +6523,7 @@
               "dataName": "Search",
               "GUID": "e8bc2175-e7c6-40ff-bb75-c66ada787191",
               "isEmpty": false,
-              "triggerName": "WayToDale",
+              "triggerName": "DF4: Dia: WayToDale",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5704,14 +6536,14 @@
               "dataName": "Search",
               "GUID": "7d27aaed-199b-497f-a211-6bc00ec29fbb",
               "isEmpty": false,
-              "triggerName": "Herbs by the Road",
+              "triggerName": "DF3B: Text: Herbs by the Road",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "282.6594991324735,152.19999999999993",
               "angle": 0.0,
-              "triggeredByName": "herbs sought"
+              "triggeredByName": "DF3B: herbs sought"
             }
           ],
           "isStartTile": true,
@@ -5739,23 +6571,10 @@
           "tileType": 0,
           "tokenList": [
             {
-              "dataName": "Person: Dwarf",
-              "GUID": "27098b0e-c4f8-4a10-af0e-ff16f86d9196",
-              "isEmpty": false,
-              "triggerName": "Clear Nori's Name",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "93.99833044157826,423.71111111111117",
-              "angle": 0.0,
-              "triggeredByName": "nori cleared"
-            },
-            {
               "dataName": "Search",
               "GUID": "2b2f8396-cdd4-4052-ba06-1c4875762ea5",
               "isEmpty": false,
-              "triggerName": "Stat: Map Table WayToForgeHalls",
+              "triggerName": "DF3: Stat: Map Table WayToForgeHalls",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5793,7 +6612,7 @@
               "dataName": "Search",
               "GUID": "c494b476-5d56-43e0-883b-e9be304912f9",
               "isEmpty": false,
-              "triggerName": "WayToHighHalls",
+              "triggerName": "DF2: Dia: WayToHighHalls",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5806,27 +6625,14 @@
               "dataName": "Search",
               "GUID": "cd03946b-2e3e-4e08-9737-f937321444b6",
               "isEmpty": false,
-              "triggerName": "Ori Page 2",
+              "triggerName": "DF2B: Text: Ori Page 2",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "64.60000000000001,276.3743744",
               "angle": 0.0,
-              "triggeredByName": "pages sought"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "bbd5a517-33a9-4914-a922-a5ee560e0c08",
-              "isEmpty": false,
-              "triggerName": "Give Ori the Pages",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "248.2,206.7743744",
-              "angle": 0.0,
-              "triggeredByName": "pages found"
+              "triggeredByName": "DF2B: pages sought"
             }
           ],
           "isStartTile": false,
@@ -5889,7 +6695,7 @@
               "dataName": "Search",
               "GUID": "d8d6c8cc-8178-42c5-b8db-8f3bcbfa9c80",
               "isEmpty": false,
-              "triggerName": "Scratched Door",
+              "triggerName": "SQ Thieves: Stat: Scratched Door",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5902,7 +6708,7 @@
               "dataName": "Search",
               "GUID": "62efb707-9d1b-4492-bc23-709daa0c7c8d",
               "isEmpty": false,
-              "triggerName": "Two Small Chests",
+              "triggerName": "SQ Chests: Text: Two Small Chests",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5915,7 +6721,7 @@
               "dataName": "Search",
               "GUID": "b2105a91-7f51-4972-9133-4109554d0a28",
               "isEmpty": false,
-              "triggerName": "Silent Harp",
+              "triggerName": "SQ Harp: Stat: Silent Harp",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -5928,7 +6734,7 @@
               "dataName": "Person: Human",
               "GUID": "9a139a49-a806-4e66-b06b-1d2993478a0c",
               "isEmpty": false,
-              "triggerName": "Emeralds of Girion",
+              "triggerName": "SQ Treasure: Stat: Emeralds of Girion",
               "tokenType": 1,
               "personType": 0,
               "terrainType": 0,
@@ -5966,7 +6772,7 @@
               "dataName": "Threat",
               "GUID": "d3e78d45-007b-4791-8c0c-6498dee6c2d4",
               "isEmpty": false,
-              "triggerName": "Foe: Dragon-filth",
+              "triggerName": "SQ Dragon: Foe: Dragon-filth",
               "tokenType": 2,
               "personType": 4,
               "terrainType": 0,
@@ -5974,6 +6780,32 @@
               "position": "342.40000000000003,212.40000000000003",
               "angle": 0.0,
               "triggeredByName": "None"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "68503de1-5858-4b1f-91ec-dcfa7b640c76",
+              "isEmpty": false,
+              "triggerName": "DF2A: Text: Not This Time",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "39,314.1384384",
+              "angle": 0.0,
+              "triggeredByName": "DF2A: begin"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "bd21e373-81bf-4135-ab86-097e3584b73a",
+              "isEmpty": false,
+              "triggerName": "DF2B: Text: Scattered Pages",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "39,314.1384384",
+              "angle": 0.0,
+              "triggeredByName": "DF2B: begin"
             }
           ],
           "isStartTile": false,
@@ -6004,27 +6836,27 @@
               "dataName": "Search",
               "GUID": "663bed5a-bb89-49c4-91d4-85419fc754bc",
               "isEmpty": false,
-              "triggerName": "Thorin's Tomb",
+              "triggerName": "SQ Tomb: Item: Thorin's Tomb",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "277.20000000000005,306.4",
               "angle": 0.0,
-              "triggeredByName": "war gear found"
+              "triggeredByName": "SQ Tomb: war gear found"
             },
             {
               "dataName": "Person: Human",
               "GUID": "38d2deca-6c2c-4a6d-b0a7-34144f7a7da6",
               "isEmpty": false,
-              "triggerName": "Nervous Porter",
+              "triggerName": "SQ Thieves: Text: Nervous Porter",
               "tokenType": 1,
               "personType": 0,
               "terrainType": 0,
               "idNumber": 0,
               "position": "71.20000000000002,313.99999999999994",
               "angle": 0.0,
-              "triggeredByName": "sign found"
+              "triggeredByName": "SQ Thieves: sign found"
             }
           ],
           "isStartTile": false,
@@ -6032,11 +6864,11 @@
           "triggerName": "None"
         }
       ],
-      "randomInteractionGroup": "GRP2",
-      "randomInteractionGroupCount": 1,
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
       "isStart": false,
       "isPreExplored": false,
-      "usesRandomGroups": true,
+      "usesRandomGroups": false,
       "isDynamic": false,
       "attachHint": "Start",
       "attachTileHint": 318,
@@ -6087,20 +6919,20 @@
               "dataName": "Search",
               "GUID": "f58af277-0848-4816-ab6e-ae61a159c9d8",
               "isEmpty": false,
-              "triggerName": "Snoring Larder",
+              "triggerName": "DF1B: Stat: Snoring Larder",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "290.8769230769231,231",
               "angle": 0.0,
-              "triggeredByName": "bombur sought"
+              "triggeredByName": "DF1B: bombur sought"
             },
             {
               "dataName": "Search",
               "GUID": "83d21623-91e4-495b-8a84-3925083627be",
               "isEmpty": false,
-              "triggerName": "Empty Barrels",
+              "triggerName": "SQ Barrels: Stat: Empty Barrels",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
@@ -6138,40 +6970,53 @@
               "dataName": "Search",
               "GUID": "504b2eba-f2f2-40a0-8dfb-6ff48bb39735",
               "isEmpty": false,
-              "triggerName": "Guard Shield",
+              "triggerName": "DF1A: Text: Guard Shield",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "172.32307692307694,231",
               "angle": 0.0,
-              "triggeredByName": "armour sought"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "72a2e478-76a7-4684-9838-adabbf4dabeb",
-              "isEmpty": false,
-              "triggerName": "Return the Arms",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "401.20000000000005,331.6",
-              "angle": 0.0,
-              "triggeredByName": "armour found"
+              "triggeredByName": "DF1A: armour sought"
             },
             {
               "dataName": "Search",
               "GUID": "226939d3-2149-46f2-b1a9-985bf5d47746",
               "isEmpty": false,
-              "triggerName": "Guard Helm",
+              "triggerName": "DF1A: Text: Guard Helm",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "411.2,110",
               "angle": 0.0,
-              "triggeredByName": "armour sought"
+              "triggeredByName": "DF1A: armour sought"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "65449ca0-b2b2-480c-8564-0eb6242dc4b7",
+              "isEmpty": false,
+              "triggerName": "DF1A: Text: Honour Guard",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "401.2,331.6",
+              "angle": 0.0,
+              "triggeredByName": "DF1A: begin"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "12aaa531-b592-4088-b47d-5aad6973314f",
+              "isEmpty": false,
+              "triggerName": "DF1B: Text: Where Is Bombur",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "401.2,331.6",
+              "angle": 0.0,
+              "triggeredByName": "DF1B: begin"
             }
           ],
           "isStartTile": false,
@@ -6202,14 +7047,14 @@
               "dataName": "Search",
               "GUID": "ea625391-2c7d-4f95-aebe-a12b5519afa1",
               "isEmpty": false,
-              "triggerName": "Library Nook",
+              "triggerName": "DF4B: Stat: Library Nook",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "268.8,236",
               "angle": 0.0,
-              "triggeredByName": "plans sought"
+              "triggeredByName": "DF4B: plans sought"
             }
           ],
           "isStartTile": false,
@@ -6240,14 +7085,14 @@
               "dataName": "Person: Human",
               "GUID": "1f277672-8b0a-4baf-8a7a-eb070b65ac84",
               "isEmpty": false,
-              "triggerName": "Thief's Tale",
+              "triggerName": "SQ Thieves: Text: Thief's Tale",
               "tokenType": 1,
               "personType": 0,
               "terrainType": 0,
               "idNumber": 0,
               "position": "341.2,380",
               "angle": 0.0,
-              "triggeredByName": "thieves beaten"
+              "triggeredByName": "SQ Thieves: thieves beaten"
             }
           ],
           "isStartTile": false,
@@ -6255,11 +7100,11 @@
           "triggerName": "None"
         }
       ],
-      "randomInteractionGroup": "GRP1",
-      "randomInteractionGroupCount": 1,
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
       "isStart": false,
       "isPreExplored": false,
-      "usesRandomGroups": true,
+      "usesRandomGroups": false,
       "isDynamic": false,
       "attachHint": "Start",
       "attachTileHint": 226,
@@ -6310,27 +7155,27 @@
               "dataName": "Search",
               "GUID": "5145b5c3-4a88-470b-87c9-1e7c86190c0a",
               "isEmpty": false,
-              "triggerName": "Ori Page 3",
+              "triggerName": "DF2B: Text: Ori Page 3",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "169.12307692307692,284.3080772923077",
               "angle": 0.0,
-              "triggeredByName": "pages sought"
+              "triggeredByName": "DF2B: pages sought"
             },
             {
               "dataName": "Search",
               "GUID": "97d8b8c1-93bc-40a7-8a9c-b9611a324dd2",
               "isEmpty": false,
-              "triggerName": "Rent Armour",
+              "triggerName": "SQ Tomb: Text: Rent Armour",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "373.8307692307693,168.2757681230769",
               "angle": 0.0,
-              "triggeredByName": "armour sought"
+              "triggeredByName": "None"
             }
           ],
           "isStartTile": false,
@@ -6359,29 +7204,29 @@
           "tokenList": [
             {
               "dataName": "Person: Dwarf",
-              "GUID": "5c11bfb3-d228-475a-a982-48e7366c5129",
+              "GUID": "adb1652f-7cbc-41b5-a342-31da7a2dc990",
               "isEmpty": false,
-              "triggerName": "Light the Forge",
+              "triggerName": "DF3A: Text: Cold Forges",
               "tokenType": 1,
               "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "301,193.17437440000003",
+              "position": "301,193.17",
               "angle": 0.0,
-              "triggeredByName": "forge supplied"
+              "triggeredByName": "DF3A: begin"
             },
             {
               "dataName": "Person: Dwarf",
-              "GUID": "183019e3-8644-4525-a9e2-c6f2bf9aad2e",
+              "GUID": "ebf007f8-9d4e-47ee-8874-b9b9575334e3",
               "isEmpty": false,
-              "triggerName": "Give Oin the Herbs",
+              "triggerName": "DF3B: Text: The Wounded",
               "tokenType": 1,
               "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "402.2,375.67687679999995",
+              "position": "301,193.17",
               "angle": 0.0,
-              "triggeredByName": "herbs found"
+              "triggeredByName": "DF3B: begin"
             }
           ],
           "isStartTile": false,
@@ -6412,27 +7257,27 @@
               "dataName": "Search",
               "GUID": "bd1c911a-aeaf-40d7-ad59-66d2893f6e7c",
               "isEmpty": false,
-              "triggerName": "Guard Axe",
+              "triggerName": "DF1A: Text: Guard Axe",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "166.6,200.08718719999996",
               "angle": 0.0,
-              "triggeredByName": "armour sought"
+              "triggeredByName": "DF1A: armour sought"
             },
             {
               "dataName": "Search",
               "GUID": "a9f498a4-6628-41db-9aef-7a7480e218e2",
               "isEmpty": false,
-              "triggerName": "Mine Coal",
+              "triggerName": "DF3A: Stat: Mine Coal",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "346.79999999999995,202.8",
               "angle": 0.0,
-              "triggeredByName": "forge asked"
+              "triggeredByName": "DF3A: forge asked"
             }
           ],
           "isStartTile": false,
@@ -6440,11 +7285,11 @@
           "triggerName": "None"
         }
       ],
-      "randomInteractionGroup": "GRP3",
-      "randomInteractionGroupCount": 1,
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
       "isStart": false,
       "isPreExplored": false,
-      "usesRandomGroups": true,
+      "usesRandomGroups": false,
       "isDynamic": false,
       "attachHint": "Start",
       "attachTileHint": 0,
@@ -6495,27 +7340,14 @@
               "dataName": "Person: Elf",
               "GUID": "bf9a139e-dec5-4285-855b-ac93b4a4f6d6",
               "isEmpty": false,
-              "triggerName": "Bellows Leather",
+              "triggerName": "DF3A: Text: Bellows Leather",
               "tokenType": 1,
               "personType": 1,
               "terrainType": 0,
               "idNumber": 0,
               "position": "245.86722318614056,333.0444444444445",
               "angle": 0.0,
-              "triggeredByName": "forge asked"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "2d738eb5-be12-4481-8422-8c25805f963b",
-              "isEmpty": false,
-              "triggerName": "Give Dwalin the Plans",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "157.99833044157825,136.6888888888889",
-              "angle": 0.0,
-              "triggeredByName": "plans found"
+              "triggeredByName": "DF3A: forge asked"
             }
           ],
           "isStartTile": false,
@@ -6546,27 +7378,27 @@
               "dataName": "Search",
               "GUID": "564e05b0-edfe-4795-9fc3-c535997ab810",
               "isEmpty": false,
-              "triggerName": "Herbs by Dale",
+              "triggerName": "DF3B: Text: Herbs by Dale",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "284.2,345.84444444444443",
               "angle": 0.0,
-              "triggeredByName": "herbs sought"
+              "triggeredByName": "DF3B: herbs sought"
             },
             {
               "dataName": "Search",
               "GUID": "1c1e3fa7-7f65-4dd3-8cdd-765001abe8fa",
               "isEmpty": false,
-              "triggerName": "Baggage Pony",
+              "triggerName": "SQ Chests: Text: Baggage Pony",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "215.4,143.0888888888889",
               "angle": 0.0,
-              "triggeredByName": "chests filled"
+              "triggeredByName": "SQ Chests: chests filled"
             }
           ],
           "isStartTile": false,
@@ -6574,11 +7406,11 @@
           "triggerName": "None"
         }
       ],
-      "randomInteractionGroup": "GRP4",
-      "randomInteractionGroupCount": 1,
+      "randomInteractionGroup": "None",
+      "randomInteractionGroupCount": 0,
       "isStart": false,
       "isPreExplored": false,
-      "usesRandomGroups": true,
+      "usesRandomGroups": false,
       "isDynamic": false,
       "attachHint": "Start",
       "attachTileHint": 304,
@@ -6685,20 +7517,20 @@
               "dataName": "Search",
               "GUID": "e4a17fb0-0c63-4b2a-aa9d-7bf5e5a21a72",
               "isEmpty": false,
-              "triggerName": "Hart on the Crags",
+              "triggerName": "SQ Hart: Stat: Hart on the Crags",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
               "position": "231,271.3095458909091",
               "angle": 0.0,
-              "triggeredByName": "hart tracked"
+              "triggeredByName": "SQ Hart: hart tracked"
             },
             {
               "dataName": "Search",
               "GUID": "e144af6a-258e-40f5-a3ed-0a491937f866",
               "isEmpty": false,
-              "triggerName": "Roac son of Carc",
+              "triggerName": "SQ Raven: Stat: Roac son of Carc",
               "tokenType": 0,
               "personType": 4,
               "terrainType": 0,

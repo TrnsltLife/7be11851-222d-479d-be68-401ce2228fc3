@@ -6296,7 +6296,7 @@
     {
       "dataName": "Default Success Resolution",
       "pages": [
-        "The bridge is behind you. The elf-host is on the march, and you with it, back again."
+        "The bridge is behind you. The elf-host is on the march, and you with it, beginning your journey back again."
       ],
       "triggerName": "Scenario Succeeded",
       "finalTriggerName": null,

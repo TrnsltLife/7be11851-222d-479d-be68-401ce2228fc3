@@ -1,12 +1,12 @@
 {
   "scenarioGUID": "b9a853be-17cf-49f9-a110-2b892a358a32",
   "campaignGUID": "7be11851-222d-479d-be68-401ce2228fc3",
-  "specialInstructions": "Leaving Thranduil's encampment, Bilbo returns once more to the Lonely Mountain, accompanied by his companions. Bilbo wants to bid one last farewell to his Dwarven friends, the ten who remain of Thorin's companions. And he would like to pay his respects at the tombs of Thorin, Fili, and Kili, his fallen comrades.\r\n\r\nBut Gandalf has urged him to, \"Be quick about it! Winter is drawing near. There is a long road home around the northern edge of Mirkwood. We must not tarry if we hope to make it safely to shelter in Beorn's homestead before the first snows fall.\"\r\n\r\nBeorn, who intends to accompany them, isn't worried in the slightests about winter and snow. \"That's all right for you,\" snorts Gandalf, 'You've got your great coat of fur when the need arises. My beard helps a little, but I'd much rather be seated by your hearth, puffing on my pipe when the great blizzards roar and howl.\"\r\n\r\n\"And all I've got for fur are the curls on my feet\", adds Bilbo, \"which doesn't help much when the snow's up to my teeth. I won't be long, Gandalf.\" And off he trots.",
+  "specialInstructions": "Leaving Thranduil's encampment, Bilbo returns once more to the Lonely Mountain, accompanied by his companions. Bilbo wants to bid one last farewell to his Dwarven friends, the ten who remain of Thorin's Company. And he would like to pay his respects at the tombs of Thorin, Fili, and Kili, his fallen comrades.\r\n\r\nBut Gandalf has urged him to, \"Be quick about it! Winter is drawing near. There is a long road home around the northern edge of Mirkwood. We must not tarry if we hope to make it safely to shelter in Beorn's homestead before the first snows fall.\"\r\n\r\nBeorn, who intends to accompany them, isn't worried in the slightests about winter and snow. \"That's all right for you,\" snorts Gandalf, 'You've got your great coat of fur when the need arises. My beard helps a little, but I'd much rather be seated by your hearth, puffing on my pipe when the great blizzards roar and howl.\"\r\n\r\n\"And all I've got for fur are the curls on my feet\", adds Bilbo, \"which doesn't help much when the snow's up to my teeth. I won't be long, Gandalf.\" And off he trots.",
   "coverImage": null,
   "lastStandFailedResolution": null,
   "fileVersion": "1.41",
   "fileName": "A Very Fond Farewell.jime",
-  "saveDate": "12/28/2026",
+  "saveDate": "12/29/2026",
   "projectType": 1,
   "scenarioName": "A Very Fond Farewell",
   "scenarioVersion": "1",
@@ -452,7 +452,7 @@
       "isPersistent": false,
       "persistentText": "",
       "hasActivated": false,
-      "dataName": "Panorama GRP0",
+      "dataName": "Panorama",
       "GUID": "9552b949-54da-44b6-bed4-e0cdca3caee4",
       "isEmpty": false,
       "triggerName": "None",
@@ -2501,7 +2501,7 @@
       "passBookData": {
         "dataName": "Default Text",
         "pages": [
-          "A hart! It watches you from a ledge near the old watch-post, then bounds higher."
+          "Wait, there, the hart! It watches you from a ledge, high above you on the mountain. But there's no hope of you reaching it from here.\r\n\r\nWhat a majestic creature, to climb so sure-footedly.\r\n\r\n<b>Gain 1 inspiration.</b>"
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2521,7 +2521,7 @@
       "progressBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Only echoes."
+          "You scan the mountainside, looking for any sign of movement. Still nothing."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2541,7 +2541,7 @@
       "textBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Hooves clatter somewhere above."
+          "You hear the sound of hooves clattering somewhere above."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2551,7 +2551,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Follow the sound across the mountainside."
+          "Up on the mountainside, a white hart bounds ever higher, gracefully mounting slopes that would defy even the most nimble Elf. Suddenly it disappears from sight."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2566,14 +2566,14 @@
       "interactionType": 2
     },
     {
-      "testAttribute": 1,
-      "altTestAttribute": 3,
+      "testAttribute": 3,
+      "altTestAttribute": 1,
       "isCumulative": true,
       "passFail": true,
       "successValue": 3,
       "successTrigger": "SQ Hart: hart tamed",
       "failTrigger": "None",
-      "noAlternate": false,
+      "noAlternate": true,
       "rewardLore": 0,
       "rewardXP": 0,
       "rewardThreat": 0,
@@ -2581,7 +2581,7 @@
       "passBookData": {
         "dataName": "Default Text",
         "pages": [
-          "The hart lowers its head and follows you down."
+          "You step confidently to the very edge of the small, grassy ledge, and gaze down. You can see the elves striking camp, the dwarves and men scurrying like ants about their labor. The wind whistles in your ears.\r\n\r\nGlancing to the side, you see the hart looking back at you. You reach out slowly and touch its tawny fur. It nuzzles your hand with its moist muzzle. Then, as you step carefully back, the hart lowers its head and follows you down."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2601,7 +2601,7 @@
       "progressBookData": {
         "dataName": "Default Text",
         "pages": [
-          "It steps back, wary."
+          "You approach the hart slowly, but you feel your head spin and your steps falter. The hart, skittish, steps back warily.\r\n\r\nSuffer 1 <font=\"Icon\">F</font>; <font=\"Icon\">A</font> negates."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2613,7 +2613,7 @@
       "isEmpty": false,
       "triggerName": "None",
       "triggerAfterName": "None",
-      "tokenInteractionText": "Climb",
+      "tokenInteractionText": "Approach",
       "isTokenInteraction": true,
       "tokenType": 0,
       "personType": 4,
@@ -2621,7 +2621,7 @@
       "textBookData": {
         "dataName": "Default Text",
         "pages": [
-          "The hart stands poised on the crag."
+          "The hart stands poised on edge of a precipice, gazing at you intently."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2631,7 +2631,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "Climb up and win its trust."
+          "It looks out over the sheer drop, then back at you, almost as if calling you to stand beside it.\r\n\r\nEven from where you stand, though, the drop seems dizzying."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -2649,11 +2649,11 @@
       "itemList": [
         209
       ],
-      "fallbackTrigger": null,
+      "fallbackTrigger": "None",
       "loreFallback": 1,
       "xpFallback": 0,
       "threatFallback": 0,
-      "randomizedItemsCount": 0,
+      "randomizedItemsCount": 1,
       "dataName": "SQ Hart: Item: Hart Joins You",
       "GUID": "c27e9e00-1033-4967-8dcf-9c76a095a94c",
       "isEmpty": false,
@@ -2677,7 +2677,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "One of you has a mount for the road."
+          "It appears you will have another companion for the road ahead."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -4809,8 +4809,7 @@
     {
       "eventList": [],
       "triggerList": [
-        "RevealBlockForgeHalls",
-        "DF3: pick"
+        "RevealBlockForgeHalls"
       ],
       "usingTriggers": true,
       "isSilent": true,
@@ -5606,7 +5605,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "\"Somewhere in all this lie the emeralds of Girion, which my lord has promised to the Elvenking. I have counted until my eyes swim. Will you search for them?\""
+          "\"Somewhere in all this lie the emeralds of Girion, which my lord has promised to the Elvenking. I have counted coins until my eyes swim. Will you search for them?\""
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -6142,6 +6141,663 @@
       "isReusable": false,
       "isAlwaysAdded": false,
       "interactionType": 10
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Start Waterwheel or Canal",
+      "GUID": "9ff0c2a4-1c09-49a4-8200-f6edcc5b49e2",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 2,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "cafbed22-7c93-4ccc-9c21-647b5fff7409",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "47d6ddc6-0ca9-426c-bacb-df786dd0980d",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Start Loch or Boats",
+      "GUID": "22e28b03-00d9-41dd-9081-4843ed437a63",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 2,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "66e47c98-95de-4518-915c-fa1874709e46",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "3c2efa6e-6ec2-44e2-bbbc-4af93848434e",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "choice1": "Choice 1",
+      "choice2": "Choice 2",
+      "choice3": "Choice 3",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "None",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "",
+      "isPersistent": true,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "Council: Dain",
+      "GUID": "68973a2f-6ce1-43a5-a2e1-86bb9f8f9f7a",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 3,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8271dc9d-b87e-416d-a612-3274c3d37208",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "9b0ba08d-85a3-4e99-b46f-3423e4426a1a",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 9
+    },
+    {
+      "choice1": "Choice 1",
+      "choice2": "Choice 2",
+      "choice3": "Choice 3",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "None",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "",
+      "isPersistent": true,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "Council: Balin or Dwalin",
+      "GUID": "3a3a31c9-d5da-4f08-a25a-d03a3e2f81a5",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 3,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "48337f10-30a8-490b-9d94-c266f2208dab",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "62407da0-825d-45dc-b8d8-1c70bad1c5ec",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 9
+    },
+    {
+      "choice1": "Choice 1",
+      "choice2": "Choice 2",
+      "choice3": "Choice 3",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "None",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "",
+      "isPersistent": true,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "Council: Bard",
+      "GUID": "462d1971-78bc-4bd3-8699-f849bab766bb",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 0,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "25cd6b5a-7edf-42fd-8034-5f28b8b51346",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "4397fa6c-bf7e-4d9e-ac21-ba8d7d097a42",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 9
+    },
+    {
+      "choice1": "Choice 1",
+      "choice2": "Choice 2",
+      "choice3": "Choice 3",
+      "c1Trigger": "None",
+      "c2Trigger": "None",
+      "c3Trigger": "None",
+      "c1Text": "",
+      "c2Text": "",
+      "c3Text": "",
+      "isPersistent": true,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "Council: Thranduil",
+      "GUID": "8d597f39-7ced-49df-b9ea-0b852d87013a",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 1,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "dba7a0e6-bb21-4904-80a8-b5384527e6ed",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "a306bdef-7660-40c6-b07e-cef4e2fedec4",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 9
+    },
+    {
+      "testAttribute": 0,
+      "altTestAttribute": 0,
+      "isCumulative": false,
+      "passFail": false,
+      "successValue": 0,
+      "successTrigger": "None",
+      "failTrigger": "None",
+      "noAlternate": true,
+      "rewardLore": 0,
+      "rewardXP": 0,
+      "rewardThreat": 0,
+      "failThreat": 0,
+      "passBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Pass Text.\n\nThis text is shown if the player(s) Pass the test."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "c81bee60-7394-44db-bd6e-f53cb7341256",
+        "isEmpty": false
+      },
+      "failBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Fail Text.\n\nThis text is shown if the player(s) Fail the test."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "ac52fbc1-3105-4e52-a6ce-850bb84c6d38",
+        "isEmpty": false
+      },
+      "progressBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Progress Text.\n\nThis text is shown if the Test is Cumulative and the current value is greater than 0 but less than the Success Value for completion. Use it as a way to indicate progress towards competing the Test."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "800a3e4a-c39c-4a89-9b2c-ebd5d9bb0323",
+        "isEmpty": false
+      },
+      "dataName": "Council: Plans 1",
+      "GUID": "da24a03b-67e4-4c3e-b8e9-564c7cc4be29",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8bb9e5da-5db8-4cae-82a4-8923123ecb60",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "730b0ee8-bc03-4206-8b78-5aa1230990d5",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 2
+    },
+    {
+      "triggerDefeatedName": "None",
+      "basePoolPoints": 10,
+      "includedEnemies": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "difficultyBias": 1,
+      "monsterCollection": [
+        {
+          "GUID": "4fd9c616-7f9d-4111-9eee-bf53c237813f",
+          "index": 1,
+          "id": 0,
+          "activationsId": 0,
+          "dataName": "Skulking Eavesdropper",
+          "isEmpty": false,
+          "triggerName": null,
+          "bonuses": "Wary, Guarded",
+          "health": 5,
+          "shieldValue": 0,
+          "sorceryValue": 0,
+          "moveA": 2,
+          "moveB": 4,
+          "moveSpecial": [],
+          "isRanged": false,
+          "groupLimit": 3,
+          "figureLimit": 6,
+          "cost": [
+            4,
+            7,
+            11
+          ],
+          "tag": [
+            "Goblin",
+            "Weak",
+            "Small"
+          ],
+          "damage": 2,
+          "isFearsome": false,
+          "special": [],
+          "isLarge": false,
+          "isBloodThirsty": false,
+          "isArmored": false,
+          "isElite": true,
+          "maxMovementValue": 0,
+          "movementValue": 2,
+          "loreReward": 0,
+          "defaultStats": true,
+          "isEasy": true,
+          "isNormal": true,
+          "isHard": true,
+          "specialAbility": "",
+          "negatedBy": 0,
+          "monsterType": 0,
+          "count": 1,
+          "modifierList": [
+            12,
+            4
+          ],
+          "randomizedModifiersCount": 1
+        }
+      ],
+      "dataName": "Skulking Eavesdropper",
+      "GUID": "1e8d057d-46b3-4c36-b2aa-71d7a29f1932",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "0fb9576c-6298-4fc5-835d-10c1690ca00f",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "5ba5fc8b-c240-47a9-a2c2-71e45b71355d",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 1
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Thrush",
+      "GUID": "63a5e617-de7a-4e76-af1e-fd4f40cbfc2a",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "SQ thrush stones",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "A thrush has ventured inside the tunnel and is pushing its beak into a pile of stones."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "87733aa2-3d3b-4cc6-a422-42b43449b3dc",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "As you approach, the thrush takes flight and darts out of the tunnel into the open sky. You bend down and pull some of the stones off of the pile."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "fa4cbbc9-7199-42a7-b4a4-96c48150b134",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Thrush Snail",
+      "GUID": "aac90b76-0e75-4778-b3ea-2086ed295e7a",
+      "isEmpty": false,
+      "triggerName": "SQ thrush stones",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "964fc897-5b08-433f-b17e-deffaa44b933",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "All you find are a couple of snails. Not even enough for a meal. You can see the shiny tracks where they  crawled across the stones."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "80425666-7313-43c8-9179-098eabf11906",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Thrush Key",
+      "GUID": "196cca13-d0b6-4154-9bdd-9c7ca9160723",
+      "isEmpty": false,
+      "triggerName": "SQ thrush stones",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Copy of Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "2302ec84-ec1f-4694-aa4f-dae3244377dd",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Copy of Default Text",
+        "pages": [
+          "Under the rocks, you glimpse a dull, metallic sheen. A key! This must be the key to the secret door, buried under rubble when Smaug smashed the entrance.\r\n\r\nSurely the Dwarves will be glad to have this keepsake of their adventure!"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "d718102b-6f5c-43c6-ac32-009a093a61b5",
+        "isEmpty": false
+      },
+      "loreReward": 1,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "RevealBlockWatchtower",
+        "DF3: pick"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "Multi: ExploreBridgeMultiEvent",
+      "GUID": "9e7f7a6e-1530-4bab-aa34-9f9a0c43d95e",
+      "isEmpty": false,
+      "triggerName": "ExploreBridgeMulti",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "7952dd96-c5ee-4845-b44e-cff0db13510e",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "aa660227-2c95-483e-bc2f-982ff9d41c36",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 6
     }
   ],
   "triggers": [
@@ -6918,6 +7574,24 @@
       "triggerName": null,
       "isMultiTrigger": false,
       "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ thrush stones",
+      "GUID": "57e74176-06b0-4d15-aeb6-e5c6af9aca29",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "ExploreBridgeMulti",
+      "GUID": "6a69845e-f414-4609-bac3-b07b62fe9676",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": true,
+      "isCampaignTrigger": false
     }
   ],
   "objectives": [
@@ -7168,14 +7842,27 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "339.6,172.40000000000003",
+              "position": "358.8,306.40000000000003",
               "angle": 0.0,
               "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "52e02885-271c-4b82-aee3-583736a9efad",
+              "isEmpty": false,
+              "triggerName": "SQ Chests: Text: Baggage Pony",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "346.80000000000007,159.19999999999993",
+              "angle": 0.0,
+              "triggeredByName": "SQ Chests: chests filled"
             }
           ],
           "isStartTile": false,
           "pathRoot": "0,1",
-          "triggerName": "RevealBlockWatchtower"
+          "triggerName": "ExploreBridgeMulti"
         },
         {
           "color": 1,
@@ -7197,19 +7884,6 @@
           "position": "288,277.128128",
           "tileType": 0,
           "tokenList": [
-            {
-              "dataName": "Search",
-              "GUID": "7be8303a-d621-43ab-9ef7-fd5bd5ba3b0d",
-              "isEmpty": false,
-              "triggerName": "DF2B: Text: Ori Page 1",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "83.60000000000004,202.40000000000003",
-              "angle": 0.0,
-              "triggeredByName": "DF2B: pages sought"
-            },
             {
               "dataName": "Person: Dwarf",
               "GUID": "d2d1df7f-cc2c-4c1c-ba9d-a6f159412f0a",
@@ -7235,6 +7909,32 @@
               "position": "408.4,90.8",
               "angle": 0.0,
               "triggeredByName": "DF1: matron stays"
+            },
+            {
+              "dataName": "Threat",
+              "GUID": "9f3698e7-71a7-4ceb-9d74-7632f18ae939",
+              "isEmpty": false,
+              "triggerName": "SQ Start Waterwheel or Canal",
+              "tokenType": 2,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "77.60000000000004,193.2",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "3840b3d4-e573-4e15-b173-168597e1b2c3",
+              "isEmpty": false,
+              "triggerName": "DF1B: Stat: Snoring Larder",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "326.00000000000006,234.40000000000003",
+              "angle": 0.0,
+              "triggeredByName": "DF1B: bombur sought"
             }
           ],
           "isStartTile": false,
@@ -7334,7 +8034,33 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "335.59999999999997,188.40000000000003",
+              "position": "97.59999999999998,128.8",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "b0cd6239-fc61-460f-9fe2-adb0e3ef23f6",
+              "isEmpty": false,
+              "triggerName": "DF2B: Text: Ori Page 1",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "101.6,332.40000000000003",
+              "angle": 0.0,
+              "triggeredByName": "DF2B: pages sought"
+            },
+            {
+              "dataName": "Threat",
+              "GUID": "03b57fcf-5133-43a6-9176-b88d0a08f633",
+              "isEmpty": false,
+              "triggerName": "SQ Start Loch or Boats",
+              "tokenType": 2,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "337.6,165.20000000000005",
               "angle": 0.0,
               "triggeredByName": "None"
             }
@@ -7377,17 +8103,30 @@
               "triggeredByName": "None"
             },
             {
-              "dataName": "Search",
-              "GUID": "cd03946b-2e3e-4e08-9737-f937321444b6",
+              "dataName": "Person: Dwarf",
+              "GUID": "bceafe21-632f-4370-adc5-cccd95d41101",
               "isEmpty": false,
-              "triggerName": "DF2B: Text: Ori Page 2",
-              "tokenType": 0,
-              "personType": 4,
+              "triggerName": "DF2A: Text: Not This Time",
+              "tokenType": 1,
+              "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
               "position": "64.60000000000001,276.3743744",
               "angle": 0.0,
-              "triggeredByName": "DF2B: pages sought"
+              "triggeredByName": "DF2A: begin"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "b38cd913-1578-4de1-9f08-07033cc66fb6",
+              "isEmpty": false,
+              "triggerName": "DF2B: Text: Scattered Pages",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "64.60000000000001,276.97437440000004",
+              "angle": 0.0,
+              "triggeredByName": "DF2B: begin"
             }
           ],
           "isStartTile": false,
@@ -7548,32 +8287,6 @@
               "position": "342.40000000000003,212.40000000000003",
               "angle": 0.0,
               "triggeredByName": "None"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "68503de1-5858-4b1f-91ec-dcfa7b640c76",
-              "isEmpty": false,
-              "triggerName": "DF2A: Text: Not This Time",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "39,314.1384384",
-              "angle": 0.0,
-              "triggeredByName": "DF2A: begin"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "bd21e373-81bf-4135-ab86-097e3584b73a",
-              "isEmpty": false,
-              "triggerName": "DF2B: Text: Scattered Pages",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "39,314.1384384",
-              "angle": 0.0,
-              "triggeredByName": "DF2B: begin"
             }
           ],
           "isStartTile": false,
@@ -7684,17 +8397,17 @@
           "tileType": 0,
           "tokenList": [
             {
-              "dataName": "Search",
+              "dataName": "Person: Dwarf",
               "GUID": "f58af277-0848-4816-ab6e-ae61a159c9d8",
               "isEmpty": false,
-              "triggerName": "DF1B: Stat: Snoring Larder",
-              "tokenType": 0,
-              "personType": 4,
+              "triggerName": "DF3B: Text: The Wounded",
+              "tokenType": 1,
+              "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
               "position": "290.8769230769231,231",
               "angle": 0.0,
-              "triggeredByName": "DF1B: bombur sought"
+              "triggeredByName": "DF3B: begin"
             },
             {
               "dataName": "Search",
@@ -7820,7 +8533,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "268.8,236",
+              "position": "253.60000000000002,231.59999999999997",
               "angle": 0.0,
               "triggeredByName": "DF4B: plans sought"
             }
@@ -7861,6 +8574,97 @@
               "position": "341.2,380",
               "angle": 0.0,
               "triggeredByName": "SQ Thieves: thieves beaten"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "0138a45b-95fd-467a-b228-edf29ad4f57e",
+              "isEmpty": false,
+              "triggerName": "DF2B: Text: Ori Page 2",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "266.40000000000003,105.2000000000001",
+              "angle": 0.0,
+              "triggeredByName": "DF2B: pages sought"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "d1a685e4-dfdc-420a-afa2-cc4652ae91e9",
+              "isEmpty": false,
+              "triggerName": "Council: Dain",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "298.8,224",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Person: Dwarf",
+              "GUID": "3d593232-b040-469f-8b35-32c978d5860d",
+              "isEmpty": false,
+              "triggerName": "Council: Balin or Dwalin",
+              "tokenType": 1,
+              "personType": 3,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "344.4,265.59999999999997",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Person: Human",
+              "GUID": "6b49522b-750f-4771-8f0f-eac4b8d5bf78",
+              "isEmpty": false,
+              "triggerName": "Council: Bard",
+              "tokenType": 1,
+              "personType": 0,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "277.20000000000005,302.4",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Person: Elf",
+              "GUID": "55527156-0c44-4f43-800c-c657488cb1ae",
+              "isEmpty": false,
+              "triggerName": "Council: Thranduil",
+              "tokenType": 1,
+              "personType": 1,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "237.2,245.59999999999997",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "3c76bc82-a0e0-43b0-8a36-d59604c23989",
+              "isEmpty": false,
+              "triggerName": "Council: Plans 1",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "182.39999999999998,250.8",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "None",
+              "GUID": "2e577e94-21c2-48a2-8d4e-7393235e0f84",
+              "isEmpty": false,
+              "triggerName": "None",
+              "tokenType": 7,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "43.20000000000006,95.60000000000001",
+              "angle": 0.0,
+              "triggeredByName": "None"
             }
           ],
           "isStartTile": false,
@@ -7941,7 +8745,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "373.8307692307693,168.2757681230769",
+              "position": "382.23076923076934,168.2757681230769",
               "angle": 0.0,
               "triggeredByName": "None"
             }
@@ -7982,19 +8786,6 @@
               "position": "301,193.17",
               "angle": 0.0,
               "triggeredByName": "DF3A: begin"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "ebf007f8-9d4e-47ee-8874-b9b9575334e3",
-              "isEmpty": false,
-              "triggerName": "DF3B: Text: The Wounded",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "301,193.17",
-              "angle": 0.0,
-              "triggeredByName": "DF3B: begin"
             }
           ],
           "isStartTile": false,
@@ -8030,7 +8821,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "166.6,200.08718719999996",
+              "position": "103.8,312.08718719999996",
               "angle": 0.0,
               "triggeredByName": "DF1A: armour sought"
             },
@@ -8151,22 +8942,9 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "284.2,345.84444444444443",
+              "position": "252.59999999999997,329.0444444444444",
               "angle": 0.0,
               "triggeredByName": "DF3B: herbs sought"
-            },
-            {
-              "dataName": "Search",
-              "GUID": "1c1e3fa7-7f65-4dd3-8cdd-765001abe8fa",
-              "isEmpty": false,
-              "triggerName": "SQ Chests: Text: Baggage Pony",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "215.4,143.0888888888889",
-              "angle": 0.0,
-              "triggeredByName": "SQ Chests: chests filled"
             }
           ],
           "isStartTile": false,
@@ -8206,27 +8984,54 @@
       "isRandomTiles": false,
       "tileObserver": [
         {
-          "color": 0,
+          "color": 1,
           "flavorBookData": {
             "dataName": "",
             "pages": [
-              "Ancient barrows lie undisturbed here, their stone walls still proof against wind and weather. Lords of a forgotten age rest within. Even the Dragon, it seems, did not think them worth the trouble."
+              ""
             ],
             "triggerName": "None",
             "finalTriggerName": null,
-            "GUID": "98b02683-84fe-40ab-b9b1-cf336f9fe6cf",
+            "GUID": "cdc51cf3-63f1-4277-ab36-2982e648c28d",
             "isEmpty": false
           },
-          "angle": 0.0,
-          "idNumber": 223,
+          "angle": 180.0,
+          "idNumber": 214,
           "tokenCount": 2,
-          "GUID": "1954663c-3247-433c-94cf-7037bc742638",
+          "GUID": "72c25a1b-b3df-4570-ac4b-ed01512b12b9",
           "tileSide": "B",
-          "position": "384,249.4153152",
+          "position": "624,277.128128",
           "tileType": 0,
-          "tokenList": [],
+          "tokenList": [
+            {
+              "dataName": "Search",
+              "GUID": "c4a5dc89-c7fb-47a4-ae48-445d7cc9464f",
+              "isEmpty": false,
+              "triggerName": "SQ Hart: Stat: Hart on the Crags",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "90.00000000000004,280",
+              "angle": 0.0,
+              "triggeredByName": "SQ Hart: hart tracked"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "a1f48f32-7fae-4312-b9a6-7af3b22db43f",
+              "isEmpty": false,
+              "triggerName": "SQ Thrush",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "314.00000000000006,139.60000000000002",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            }
+          ],
           "isStartTile": false,
-          "pathRoot": "0,2",
+          "pathRoot": "0,3",
           "triggerName": "None"
         }
       ],
@@ -8266,7 +9071,7 @@
           "flavorBookData": {
             "dataName": "",
             "pages": [
-              "A spur of rock runs out to the old watch-post on Ravenhill, where a beacon once burned. Several roads met here long ago, but their markers are now worn to shapeless stumps. From this height the whole valley lies open to you, all the way to the Long Lake."
+              "A spur of rock runs out to the old watch-post on Ravenhill, where a beacon once burned. Several roads met here long ago, but their markers are now worn to shapeless stumps."
             ],
             "triggerName": "None",
             "finalTriggerName": null,
@@ -8283,19 +9088,6 @@
           "tokenList": [
             {
               "dataName": "Search",
-              "GUID": "e4a17fb0-0c63-4b2a-aa9d-7bf5e5a21a72",
-              "isEmpty": false,
-              "triggerName": "SQ Hart: Stat: Hart on the Crags",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "231,271.3095458909091",
-              "angle": 0.0,
-              "triggeredByName": "SQ Hart: hart tracked"
-            },
-            {
-              "dataName": "Search",
               "GUID": "e144af6a-258e-40f5-a3ed-0a491937f866",
               "isEmpty": false,
               "triggerName": "SQ Raven: Stat: Roac son of Carc",
@@ -8303,7 +9095,20 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "440.4545454545455,231",
+              "position": "408.85454545454553,232.2",
+              "angle": 0.0,
+              "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "79301895-6d77-4dc2-b1f6-a335ba965874",
+              "isEmpty": false,
+              "triggerName": "Panorama",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "228,230",
               "angle": 0.0,
               "triggeredByName": "None"
             }
@@ -8349,12 +9154,12 @@
     211,
     212,
     213,
-    214,
     218,
     219,
     220,
     221,
     222,
+    223,
     227,
     300,
     301,

@@ -6549,7 +6549,7 @@
           "dataName": "Skulking Eavesdropper",
           "isEmpty": false,
           "triggerName": null,
-          "bonuses": "Wary, Guarded",
+          "bonuses": "Wary, Armored",
           "health": 5,
           "shieldValue": 0,
           "sorceryValue": 0,
@@ -6589,7 +6589,7 @@
           "count": 1,
           "modifierList": [
             12,
-            4
+            2
           ],
           "randomizedModifiersCount": 1
         }

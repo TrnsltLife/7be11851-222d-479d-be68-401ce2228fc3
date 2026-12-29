@@ -112,7 +112,7 @@
       "c3Trigger": "DF4: followed sign",
       "c1Text": "",
       "c2Text": "",
-      "c3Text": "You follow the path for a bit, when suddenly, coming over a rise, you spy the outskirts of Dale laid out below youin the valley. Men, Dwarves, Elves and their beasts of burden flow both ways along the path on errands to the Lonely Mountain, the ruined city of Dale, and the Elfhost's encampment.",
+      "c3Text": "You follow the path for a bit, when suddenly, coming over a rise, you spy the outskirts of Dale laid out below you in the valley. Men, Dwarves, Elves and their beasts of burden flow both ways along the path on errands to the Lonely Mountain, the ruined city of Dale, and the Elfhost's encampment.",
       "isPersistent": true,
       "persistentText": "A crude wooden sign with white chalk markings points the way Dale. It must have been recently erected. The path to the ruined city of Dale is already bustling with traffic. Men, dwarves, elves and their beasts of burden flow both ways on errands to and from the Lonely Mountain.",
       "hasActivated": false,
@@ -5663,7 +5663,7 @@
     },
     {
       "choice1": "The drift of coins",
-      "choice2": "The tumbled plate",
+      "choice2": "The tumbled plates",
       "choice3": "The fallen arms",
       "c1Trigger": "SQ Treasure: searched coins",
       "c2Trigger": "SQ Treasure: searched plate",
@@ -6046,7 +6046,7 @@
       "eventBookData": {
         "dataName": "Default Text",
         "pages": [
-          "You draw out a great drinking horn bound in gold. When you blow it, the note rolls through the halls and Dwarves far off answer with a cheer. <b>Each nearby hero gains 1 inspiration.</b>"
+          "You draw out a great feasting horn bound in gold. When you blow it, the note rolls through the halls and Dwarves far off answer with a cheer.\r\n\r\n<i>The feasting horn shall trumpet,\r\nThe banquet halls shall roar,\r\nAnd honey drench each crumpet\r\nIn golden Erebor.</i>\r\n\r\n<b>Each nearby hero gains 1 inspiration.</b>"
         ],
         "triggerName": "None",
         "finalTriggerName": null,

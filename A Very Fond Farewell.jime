@@ -4,7 +4,7 @@
   "specialInstructions": "Leaving Thranduil's encampment, Bilbo returns once more to the Lonely Mountain, accompanied by his companions. Bilbo wants to bid one last farewell to his Dwarven friends, the ten who remain of Thorin's companions. And he would like to pay his respects at the tombs of Thorin, Fili, and Kili, his fallen comrades.\r\n\r\nBut Gandalf has urged him to, \"Be quick about it! Winter is drawing near. There is a long road home around the northern edge of Mirkwood. We must not tarry if we hope to make it safely to shelter in Beorn's homestead before the first snows fall.\"\r\n\r\nBeorn, who intends to accompany them, isn't worried in the slightests about winter and snow. \"That's all right for you,\" snorts Gandalf, 'You've got your great coat of fur when the need arises. My beard helps a little, but I'd much rather be seated by your hearth, puffing on my pipe when the great blizzards roar and howl.\"\r\n\r\n\"And all I've got for fur are the curls on my feet\", adds Bilbo, \"which doesn't help much when the snow's up to my teeth. I won't be long, Gandalf.\" And off he trots.",
   "coverImage": null,
   "lastStandFailedResolution": null,
-  "fileVersion": "1.40",
+  "fileVersion": "1.41",
   "fileName": "A Very Fond Farewell.jime",
   "saveDate": "12/28/2026",
   "projectType": 1,
@@ -62,6 +62,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -99,6 +100,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 14
     },
     {
@@ -148,6 +150,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 9
     },
     {
@@ -197,6 +200,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 9
     },
     {
@@ -276,6 +280,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -355,6 +360,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -398,6 +404,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -438,6 +445,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -478,6 +486,7 @@
       "xpReward": 1,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -518,6 +527,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -597,6 +607,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -637,6 +648,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -677,6 +689,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -717,6 +730,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -757,6 +771,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -801,6 +816,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -846,6 +862,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 12
     },
     {
@@ -890,6 +907,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -930,6 +948,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -970,6 +989,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1010,6 +1030,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1050,6 +1071,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1094,6 +1116,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -1134,6 +1157,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1174,6 +1198,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1217,6 +1242,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -1257,6 +1283,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1297,6 +1324,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1376,6 +1404,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -1416,6 +1445,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1459,6 +1489,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -1499,6 +1530,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1539,6 +1571,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1579,6 +1612,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1619,6 +1653,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1662,6 +1697,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -1702,6 +1738,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1781,6 +1818,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -1821,6 +1859,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -1900,6 +1939,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -1940,6 +1980,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -2019,6 +2060,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -2059,6 +2101,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -2229,6 +2272,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 1
     },
     {
@@ -2269,6 +2313,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -2309,6 +2354,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -2354,6 +2400,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 12
     },
     {
@@ -2394,6 +2441,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -2434,6 +2482,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -2513,6 +2562,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -2592,6 +2642,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -2637,6 +2688,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 12
     },
     {
@@ -2716,6 +2768,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -2795,90 +2848,12 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
-      "interactionType": 2
-    },
-    {
-      "testAttribute": 2,
-      "altTestAttribute": 4,
-      "isCumulative": true,
-      "passFail": true,
-      "successValue": 2,
-      "successTrigger": "SQ Treasure: emeralds found",
-      "failTrigger": "None",
-      "noAlternate": false,
-      "rewardLore": 1,
-      "rewardXP": 0,
-      "rewardThreat": 0,
-      "failThreat": 0,
-      "passBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Green fire in your hands. The steward bows low."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "34b8ceb6-c397-49a8-bd4a-ea6ce36a938b",
-        "isEmpty": false
-      },
-      "failBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Default Fail Text.\n\nThis text is shown if the player(s) Fail the test."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "06085a98-13c0-4080-a8aa-efc067634c20",
-        "isEmpty": false
-      },
-      "progressBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Rubies, rubies, rubies."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "ad0e311d-b2ba-4729-988b-54131727d0cb",
-        "isEmpty": false
-      },
-      "dataName": "SQ Treasure: Stat: Emeralds of Girion",
-      "GUID": "ba7e2df8-2b79-4399-b9c6-35eba8f44d93",
-      "isEmpty": false,
-      "triggerName": "None",
-      "triggerAfterName": "None",
-      "tokenInteractionText": "Search",
-      "isTokenInteraction": true,
-      "tokenType": 1,
-      "personType": 0,
-      "terrainType": 0,
-      "textBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Bard's steward is frowning at the hoard."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "290b6512-2024-48a8-b626-e4d0a9f230b3",
-        "isEmpty": false
-      },
-      "eventBookData": {
-        "dataName": "Default Text",
-        "pages": [
-          "Help him find the emeralds of Girion, promised to the Elvenking."
-        ],
-        "triggerName": "None",
-        "finalTriggerName": null,
-        "GUID": "726835f7-3298-4d25-90be-b5a1dc293c74",
-        "isEmpty": false
-      },
-      "loreReward": 0,
-      "xpReward": 0,
-      "threatReward": 0,
-      "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
       "triggerList": [
-        "SQ Treasure: emeralds found",
+        "SQ Treasure: emeralds returned",
         "SQ Thieves: thieves beaten"
       ],
       "finishedTrigger": "SQ Treasure: treasure earned",
@@ -2917,6 +2892,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -2962,6 +2938,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 13
     },
     {
@@ -3041,6 +3018,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 2
     },
     {
@@ -3169,6 +3147,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 1
     },
     {
@@ -3209,6 +3188,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3249,6 +3229,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3289,6 +3270,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3329,6 +3311,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3374,6 +3357,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 13
     },
     {
@@ -3414,6 +3398,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 11
     },
     {
@@ -3454,6 +3439,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 11
     },
     {
@@ -3497,6 +3483,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 4
     },
     {
@@ -3540,6 +3527,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 4
     },
     {
@@ -3583,6 +3571,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 4
     },
     {
@@ -3632,6 +3621,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -3672,6 +3662,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3795,6 +3786,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 1
     },
     {
@@ -3835,6 +3827,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3875,6 +3868,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3915,6 +3909,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3955,6 +3950,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -3995,6 +3991,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4035,6 +4032,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4075,6 +4073,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4115,6 +4114,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4155,6 +4155,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4195,6 +4196,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4235,6 +4237,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4280,6 +4283,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -4325,6 +4329,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -4370,6 +4375,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -4415,6 +4421,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 8
     },
     {
@@ -4456,6 +4463,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -4497,6 +4505,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -4538,6 +4547,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -4579,6 +4589,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -4619,6 +4630,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4659,6 +4671,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4699,6 +4712,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
     },
     {
@@ -4744,6 +4758,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -4788,6 +4803,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -4832,6 +4848,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -4876,6 +4893,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -4919,6 +4937,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -4962,6 +4981,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -5005,6 +5025,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -5048,6 +5069,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -5091,6 +5113,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -5134,6 +5157,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 6
     },
     {
@@ -5175,6 +5199,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5216,6 +5241,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5257,6 +5283,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5298,6 +5325,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5339,6 +5367,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5380,6 +5409,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5421,6 +5451,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5462,6 +5493,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5503,6 +5535,7 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 10
     },
     {
@@ -5543,7 +5576,572 @@
       "xpReward": 0,
       "threatReward": 0,
       "isReusable": false,
+      "isAlwaysAdded": false,
       "interactionType": 0
+    },
+    {
+      "isPersistent": true,
+      "persistentText": "\"Five hundred emeralds, green as new grass. Search the heaps. They must be there.\"",
+      "hasActivated": false,
+      "dataName": "SQ Treasure: Text: Steward's Request",
+      "GUID": "b8a8d175-b727-48d4-ada8-d645c6f0fa3c",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "SQ Treasure: hide emeralds",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 0,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Bard's steward is frowning at the hoard."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "319374fe-0572-46db-aeff-d383e40e6bcf",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "\"Somewhere in all this lie the emeralds of Girion, which my lord has promised to the Elvenking. I have counted until my eyes swim. Will you search for them?\""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "25d84b35-719a-4e88-b564-9088e3a40c8c",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Treasure: Text: Emeralds Returned",
+      "GUID": "c5a51b42-f56e-4586-837a-6f0076293261",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "SQ Treasure: emeralds returned",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 1,
+      "personType": 0,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Bard's steward looks up hopefully."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "99df53aa-fa9d-4a31-97b5-81443bbb5c1a",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "The steward takes the necklace in both hands and for a long moment cannot speak. \"Girion's own,\" he says at last, and bows low. \"Dale will remember who found it.\""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "d3bea562-cef9-44f9-9450-3196cdf16eff",
+        "isEmpty": false
+      },
+      "loreReward": 1,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "choice1": "The drift of coins",
+      "choice2": "The tumbled plate",
+      "choice3": "The fallen arms",
+      "c1Trigger": "SQ Treasure: searched coins",
+      "c2Trigger": "SQ Treasure: searched plate",
+      "c3Trigger": "SQ Treasure: searched arms",
+      "c1Text": "You wade in to the knees and sift the gold by handfuls. Coins pour through your fingers, ringing, and slide back as fast as you can dig.",
+      "c2Text": "You lift aside dishes as broad as shields and goblets crusted with red stones, peering into each hollow while the whole stack creaks and shifts.",
+      "c3Text": "You drag out axes with jeweled hafts and coats of silver rings, running your hand carefully between the blades.",
+      "isPersistent": false,
+      "persistentText": "The heaps still glitter in the torchlight. Where will you search next?",
+      "hasActivated": false,
+      "dataName": "SQ Treasure: Dia: Three Heaps",
+      "GUID": "f0747298-955b-4e9b-9f6b-4f9fb690e8ca",
+      "isEmpty": false,
+      "triggerName": "None",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": true,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "b26d40a7-2d1e-4307-81c9-28b7a6589e71",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Treasure lies in drifts higher than your head. Gold coins slither underfoot. Goblets and great dishes are tumbled together, necklaces spill from split chests, and here and there a spear or a silver helm juts from the glittering mass. Where will you search?"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "dba3c4a8-37dc-4a36-b8ea-cf12a69c720b",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 9
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "SQ Treasure: emeralds in coins",
+        "SQ Treasure: hoard open"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "SQ Treasure: Multi: Hide in Coins",
+      "GUID": "f1cb478b-7f46-4a2c-96a6-8549d393b032",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: hide emeralds",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "bb474547-f4bd-4456-b03d-d09735f501c2",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "45b9ba68-f231-4c8f-98eb-8fd1d769a0c4",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 6
+    },
+    {
+      "triggerIsSet": "None",
+      "triggerNotSet": "None",
+      "triggerTest": "SQ Treasure: emeralds in coins",
+      "triggerIsSetTrigger": "SQ Treasure: emeralds located",
+      "triggerNotSetTrigger": "SQ Treasure: coin found",
+      "branchTestEvent": false,
+      "dataName": "SQ Treasure: Branch: Coins",
+      "GUID": "db841eeb-7fae-434f-bc25-a74e266c9017",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: searched coins",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "fa1c0733-8d9f-4d9e-a42d-e190d981576f",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          ""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "59275801-b68a-49b4-86fc-8ccfd1e795df",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 4
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "SQ Treasure: emeralds in plate",
+        "SQ Treasure: hoard open"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "SQ Treasure: Multi: Hide in Plate",
+      "GUID": "225befdb-5227-4538-82ec-6861784f8ccc",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: hide emeralds",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "33893de8-babb-42e5-ba97-c94158f342d2",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "c214ff7d-aa8b-45b6-b7bf-e6b97db4e20e",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 6
+    },
+    {
+      "triggerIsSet": "None",
+      "triggerNotSet": "None",
+      "triggerTest": "SQ Treasure: emeralds in plate",
+      "triggerIsSetTrigger": "SQ Treasure: emeralds located",
+      "triggerNotSetTrigger": "SQ Treasure: horn found",
+      "branchTestEvent": false,
+      "dataName": "SQ Treasure: Branch: Plate",
+      "GUID": "5bd08cf0-7b12-44c8-829b-74198280c8c2",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: searched plate",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8f31d8b9-bb0d-4999-b10e-f3654d78d786",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          ""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "3bbd525c-b591-41cd-93d9-04cb7144d3f3",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 4
+    },
+    {
+      "eventList": [],
+      "triggerList": [
+        "SQ Treasure: emeralds in arms",
+        "SQ Treasure: hoard open"
+      ],
+      "usingTriggers": true,
+      "isSilent": true,
+      "dataName": "SQ Treasure: Multi: Hide in Arms",
+      "GUID": "d6bbac89-27e2-4640-aca9-601e6f2021b0",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: hide emeralds",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "b1b4453f-8e36-42c2-9000-b44903992c96",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Event Text.\n\nThis text is shown after the Event is triggered. Use it to tell about the actual event that has been triggered Example: Describe an Enemy Threat, present a Test, describe a Decision, etc."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "91632ed6-96fa-4f67-a66d-816cf2e8e314",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 6
+    },
+    {
+      "triggerIsSet": "None",
+      "triggerNotSet": "None",
+      "triggerTest": "SQ Treasure: emeralds in arms",
+      "triggerIsSetTrigger": "SQ Treasure: emeralds located",
+      "triggerNotSetTrigger": "SQ Harp: uncovered",
+      "branchTestEvent": false,
+      "dataName": "SQ Treasure: Branch: Arms",
+      "GUID": "9e4415ad-412c-478d-a4e8-bdb06fa668d3",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: searched arms",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "d7d8d47a-c002-4e54-8aaa-97d17e3e9b16",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          ""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "056b978b-1799-44b0-8594-4b43b2cfa307",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 4
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Treasure: Text: Coin of Old Dale",
+      "GUID": "8c259747-3b96-414d-b969-66395c68390b",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: coin found",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "fb3f61c8-2236-45db-89b8-4aa48808b324",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Among the dwarf-gold lies one broad silver piece of another make. It bears a bell and the name of Dale, struck before ever the dragon came."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "ffdd49d1-d6fd-4b7f-baee-71bca9bc474e",
+        "isEmpty": false
+      },
+      "loreReward": 1,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Treasure: Text: Feasting Horn",
+      "GUID": "7d9aad5c-4fe0-484b-9dc2-a011ecfdae13",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: horn found",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "77073dbd-61bf-4a52-9f5e-531a214c2126",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "You draw out a great drinking horn bound in gold. When you blow it, the note rolls through the halls and Dwarves far off answer with a cheer. <b>Each nearby hero gains 1 inspiration.</b>"
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8f887a8c-5d10-4c98-be9e-c6877b63ef52",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "isPersistent": false,
+      "persistentText": "",
+      "hasActivated": false,
+      "dataName": "SQ Treasure: Text: Emeralds Uncovered",
+      "GUID": "43a545ec-c172-473f-97ac-56c33d43347e",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: emeralds located",
+      "triggerAfterName": "SQ Treasure: emeralds in hand",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "5bdc44d3-f602-40ae-a6a6-58280e2f419a",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Something green winks up at you. You pull, and it comes and keeps coming: a necklace of emeralds, green as new grass, heavy enough to fill both your hands. The emeralds of Girion! The steward will want to see these."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "652c08fe-354f-4309-a136-4184cf485b1d",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 0
+    },
+    {
+      "eventToReplace": "SQ Treasure: Text: Steward's Request",
+      "replaceWithEvent": "SQ Treasure: Text: Emeralds Returned",
+      "noText": true,
+      "replaceWithGUID": "c5a51b42-f56e-4586-837a-6f0076293261",
+      "dataName": "SQ Treasure: Replace: Emeralds Uncovered",
+      "GUID": "8025fa79-beae-4e43-a7dd-41a748736a02",
+      "isEmpty": false,
+      "triggerName": "SQ Treasure: emeralds in hand",
+      "triggerAfterName": "None",
+      "tokenInteractionText": "",
+      "isTokenInteraction": false,
+      "tokenType": 0,
+      "personType": 4,
+      "terrainType": 0,
+      "textBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          "Default Flavor Text\n\nUse this text to describe the Event situation and present choices, depending on the type of Event this is."
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "d8e4170d-449d-48e5-889f-77b9631322d6",
+        "isEmpty": false
+      },
+      "eventBookData": {
+        "dataName": "Default Text",
+        "pages": [
+          ""
+        ],
+        "triggerName": "None",
+        "finalTriggerName": null,
+        "GUID": "8dee59e0-4028-4973-a9b0-1642ca21b54b",
+        "isEmpty": false
+      },
+      "loreReward": 0,
+      "xpReward": 0,
+      "threatReward": 0,
+      "isReusable": false,
+      "isAlwaysAdded": false,
+      "interactionType": 10
     }
   ],
   "triggers": [
@@ -5980,7 +6578,7 @@
       "isCampaignTrigger": false
     },
     {
-      "dataName": "SQ Treasure: emeralds found",
+      "dataName": "SQ Treasure: emeralds returned",
       "GUID": "3799caf2-19a7-4093-8ba6-53fe9603a72b",
       "isEmpty": false,
       "triggerValue": false,
@@ -6198,6 +6796,123 @@
     {
       "dataName": "DF3B: begin",
       "GUID": "72a2cfb3-8750-4f22-90c1-ab614f2b3d31",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: hide emeralds",
+      "GUID": "711bc867-4adc-4e3f-bb77-8fc5a0a8ba66",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: hoard open",
+      "GUID": "95d7f30a-faed-43bd-acb8-37071680bb8e",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: emeralds located",
+      "GUID": "3b8af778-2e64-4d36-82f5-3a498e0ada2a",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: emeralds in hand",
+      "GUID": "6e1a40b6-36da-48d3-9f99-d4a74762f3e4",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: emeralds in coins",
+      "GUID": "2c398611-8032-4a70-8828-bb3895d1dd78",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: emeralds in plate",
+      "GUID": "0f94da97-729c-4b72-acfc-b9fb409d453d",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: emeralds in arms",
+      "GUID": "9bbc99eb-999b-4d33-bca8-23e87d5dacde",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: searched coins",
+      "GUID": "86d7bccb-5ab6-4822-9655-c8ff1df78bf6",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: searched plate",
+      "GUID": "29736cf8-a92b-47cf-b53b-3ef153dc9093",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: searched arms",
+      "GUID": "6af72493-6cc7-4094-b481-2a6407b359e7",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: coin found",
+      "GUID": "ac34ebb7-594b-4ae6-9490-3269a0bd9515",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Treasure: horn found",
+      "GUID": "96ea51f8-a81d-4a15-9b4c-f0b1061d2d89",
+      "isEmpty": false,
+      "triggerValue": false,
+      "triggerName": null,
+      "isMultiTrigger": false,
+      "isCampaignTrigger": false
+    },
+    {
+      "dataName": "SQ Harp: uncovered",
+      "GUID": "37e58f19-8b61-45a5-8c65-5f7d39eb7830",
       "isEmpty": false,
       "triggerValue": false,
       "triggerName": null,
@@ -6758,23 +7473,10 @@
               "triggeredByName": "None"
             },
             {
-              "dataName": "Search",
-              "GUID": "b2105a91-7f51-4972-9133-4109554d0a28",
-              "isEmpty": false,
-              "triggerName": "SQ Harp: Stat: Silent Harp",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "238.83799652989399,57.800000000000026",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
               "dataName": "Person: Human",
-              "GUID": "9a139a49-a806-4e66-b06b-1d2993478a0c",
+              "GUID": "4401c58c-f38f-4e49-8cd7-d2498a4f4c1b",
               "isEmpty": false,
-              "triggerName": "SQ Treasure: Stat: Emeralds of Girion",
+              "triggerName": "SQ Treasure: Text: Steward's Request",
               "tokenType": 1,
               "personType": 0,
               "terrainType": 0,
@@ -6782,6 +7484,32 @@
               "position": "82.36200347010603,124.20000000000005",
               "angle": 0.0,
               "triggeredByName": "None"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "6343d939-a918-4293-a8d6-cc871afafbe1",
+              "isEmpty": false,
+              "triggerName": "SQ Treasure: Dia: Three Heaps",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "238.83799652989399,57.800000000000026",
+              "angle": 0.0,
+              "triggeredByName": "SQ Treasure: hoard open"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "7e87b5b0-e6fb-4c38-8609-a1e8b82cf41a",
+              "isEmpty": false,
+              "triggerName": "SQ Harp: Stat: Silent Harp",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "408.36200347010606,128.6",
+              "angle": 0.0,
+              "triggeredByName": "SQ Harp: uncovered"
             }
           ],
           "isStartTile": false,

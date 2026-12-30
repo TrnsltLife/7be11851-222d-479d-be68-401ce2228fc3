@@ -7893,7 +7893,7 @@
               "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "408.4,90.79999999999997",
+              "position": "408.4,90.79999999999994",
               "angle": 0.0,
               "triggeredByName": "None"
             },
@@ -7953,12 +7953,12 @@
             "GUID": "ef08ed8c-23d8-4326-81df-a6ac4f557cc7",
             "isEmpty": false
           },
-          "angle": 0.0,
+          "angle": -60.0,
           "idNumber": 304,
           "tokenCount": 3,
           "GUID": "8141e0e8-6a75-47c5-8b18-cef0d9d06814",
           "tileSide": "A",
-          "position": "192,498.83063039999996",
+          "position": "288,554.256256",
           "tileType": 0,
           "tokenList": [
             {
@@ -8081,12 +8081,12 @@
             "GUID": "8c207cf5-93ba-49e0-87c4-bfb4f52ae444",
             "isEmpty": false
           },
-          "angle": 120.0,
+          "angle": 300.0,
           "idNumber": 318,
           "tokenCount": 3,
           "GUID": "312659b4-b2e8-4688-a932-ca134e1f12f8",
           "tileSide": "B",
-          "position": "576,0",
+          "position": "384,110.8512512",
           "tileType": 0,
           "tokenList": [
             {
@@ -8098,7 +8098,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "419.4,281.4",
+              "position": "52.20000000000002,189.39999999999998",
               "angle": 0.0,
               "triggeredByName": "None"
             },
@@ -8111,7 +8111,7 @@
               "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "64.60000000000001,276.3743744",
+              "position": "419.4,284.77437440000006",
               "angle": 0.0,
               "triggeredByName": "DF2A: begin"
             },
@@ -8124,9 +8124,35 @@
               "personType": 3,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "64.60000000000001,276.97437440000004",
+              "position": "419.8,284.57437440000007",
               "angle": 0.0,
               "triggeredByName": "DF2B: begin"
+            },
+            {
+              "dataName": "Person: Human",
+              "GUID": "d22ab9a5-efb2-47e3-8a29-f0551bec85d6",
+              "isEmpty": false,
+              "triggerName": "SQ Thieves: Text: Thief's Tale",
+              "tokenType": 1,
+              "personType": 0,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "421.20000000000005,179.60000000000002",
+              "angle": 0.0,
+              "triggeredByName": "SQ Thieves: thieves beaten"
+            },
+            {
+              "dataName": "Search",
+              "GUID": "e41ae173-c618-4957-956f-8414a48daf84",
+              "isEmpty": false,
+              "triggerName": "DF2B: Text: Ori Page 2",
+              "tokenType": 0,
+              "personType": 4,
+              "terrainType": 0,
+              "idNumber": 0,
+              "position": "248.39999999999998,213.2",
+              "angle": 0.0,
+              "triggeredByName": "DF2B: pages sought"
             }
           ],
           "isStartTile": false,
@@ -8364,7 +8390,7 @@
       "flavorBookData": {
         "dataName": "Default Text",
         "pages": [
-          "These are the Kin Halls where dwarven families used to dwell in safety before the Dragon came. For now, they are dark and dusty, and the signs of the Dragon's wrath still lay heavy upon them.\r\n\r\nRuined beds and cradles, tapestries and tables, still litter the floors. Cobwebbed corpses and heartbreakingly tiny skeletons are still being carried by Dain's soldiers to the Mausoleum of Memory."
+          "These are the Kin Halls where dwarven families used to dwell in safety before the Dragon came. For now, they are dark and dusty, and the signs of the Dragon's wrath still lay heavy upon them.\r\n\r\nRuined beds and cradles, tapestries and tables, still litter the floors. Cobwebbed corpses and heartbreakingly tiny skeletons are still being carried by Dain's soldiers to the Halls of Memory."
         ],
         "triggerName": "None",
         "finalTriggerName": null,
@@ -8393,7 +8419,7 @@
           "tokenCount": 2,
           "GUID": "67ac7445-caad-44ba-acd1-4c86dd70938b",
           "tileSide": "B",
-          "position": "432,554.256256",
+          "position": "528,526.5434432",
           "tileType": 0,
           "tokenList": [
             {
@@ -8444,7 +8470,7 @@
           "tokenCount": 2,
           "GUID": "b8d45c3d-4e25-4f1d-aca9-6bbe10167bfc",
           "tileSide": "B",
-          "position": "624,526.5434432",
+          "position": "288,415.692192",
           "tileType": 0,
           "tokenList": [
             {
@@ -8516,12 +8542,12 @@
             "GUID": "12d0153e-b999-49e0-bbd4-b1a8b9d747ef",
             "isEmpty": false
           },
-          "angle": 180.0,
+          "angle": -60.0,
           "idNumber": 104,
           "tokenCount": 1,
           "GUID": "2b6a603d-f5a3-4a7c-92ec-dd4344e1fcb2",
           "tileSide": "B",
-          "position": "384,415.692192",
+          "position": "528,581.9690688",
           "tileType": 0,
           "tokenList": [
             {
@@ -8533,7 +8559,7 @@
               "personType": 4,
               "terrainType": 0,
               "idNumber": 0,
-              "position": "253.60000000000002,231.59999999999997",
+              "position": "262.4,247.2",
               "angle": 0.0,
               "triggeredByName": "DF4B: plans sought"
             }
@@ -8547,128 +8573,23 @@
           "flavorBookData": {
             "dataName": "",
             "pages": [
-              "Each chamber here is finer than the last, with a great council room at the heart of them all. Stout doors and deep storerooms show that it was built to hold out in time of siege. It is just the sort of place where one might talk without being overheard."
+              ""
             ],
             "triggerName": "None",
             "finalTriggerName": null,
-            "GUID": "b3edfde0-60bf-41af-a2cb-9018160a4c88",
+            "GUID": "7df6aa33-7648-4749-a04c-f2545133d728",
             "isEmpty": false
           },
-          "angle": 180.0,
-          "idNumber": 500,
-          "tokenCount": 5,
-          "GUID": "79d56900-709a-400d-af63-07bbe93c1cea",
+          "angle": -60.0,
+          "idNumber": 223,
+          "tokenCount": 2,
+          "GUID": "232c94f3-e006-4b58-9b45-9792f06824d2",
           "tileSide": "B",
-          "position": "624,471.11781759999997",
+          "position": "480,332.5537536",
           "tileType": 0,
-          "tokenList": [
-            {
-              "dataName": "Person: Human",
-              "GUID": "1f277672-8b0a-4baf-8a7a-eb070b65ac84",
-              "isEmpty": false,
-              "triggerName": "SQ Thieves: Text: Thief's Tale",
-              "tokenType": 1,
-              "personType": 0,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "341.2,380",
-              "angle": 0.0,
-              "triggeredByName": "SQ Thieves: thieves beaten"
-            },
-            {
-              "dataName": "Search",
-              "GUID": "0138a45b-95fd-467a-b228-edf29ad4f57e",
-              "isEmpty": false,
-              "triggerName": "DF2B: Text: Ori Page 2",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "266.40000000000003,105.2000000000001",
-              "angle": 0.0,
-              "triggeredByName": "DF2B: pages sought"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "d1a685e4-dfdc-420a-afa2-cc4652ae91e9",
-              "isEmpty": false,
-              "triggerName": "Council: Dain",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "298.8,224",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
-              "dataName": "Person: Dwarf",
-              "GUID": "3d593232-b040-469f-8b35-32c978d5860d",
-              "isEmpty": false,
-              "triggerName": "Council: Balin or Dwalin",
-              "tokenType": 1,
-              "personType": 3,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "344.4,265.59999999999997",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
-              "dataName": "Person: Human",
-              "GUID": "6b49522b-750f-4771-8f0f-eac4b8d5bf78",
-              "isEmpty": false,
-              "triggerName": "Council: Bard",
-              "tokenType": 1,
-              "personType": 0,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "277.20000000000005,302.4",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
-              "dataName": "Person: Elf",
-              "GUID": "55527156-0c44-4f43-800c-c657488cb1ae",
-              "isEmpty": false,
-              "triggerName": "Council: Thranduil",
-              "tokenType": 1,
-              "personType": 1,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "237.2,245.59999999999997",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
-              "dataName": "Search",
-              "GUID": "3c76bc82-a0e0-43b0-8a36-d59604c23989",
-              "isEmpty": false,
-              "triggerName": "Council: Plans 1",
-              "tokenType": 0,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "182.39999999999998,250.8",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            },
-            {
-              "dataName": "None",
-              "GUID": "2e577e94-21c2-48a2-8d4e-7393235e0f84",
-              "isEmpty": false,
-              "triggerName": "None",
-              "tokenType": 7,
-              "personType": 4,
-              "terrainType": 0,
-              "idNumber": 0,
-              "position": "43.20000000000006,95.60000000000001",
-              "angle": 0.0,
-              "triggeredByName": "None"
-            }
-          ],
+          "tokenList": [],
           "isStartTile": false,
-          "pathRoot": "0,1",
+          "pathRoot": "0,2",
           "triggerName": "None"
         }
       ],
@@ -8887,12 +8808,12 @@
             "GUID": "35287b61-d36c-406b-aa3e-b5303427fcea",
             "isEmpty": false
           },
-          "angle": 0.0,
+          "angle": 60.0,
           "idNumber": 308,
           "tokenCount": 3,
           "GUID": "e6cb9882-f750-4810-a1c3-cbb9bd81276b",
           "tileSide": "B",
-          "position": "432,221.7025024",
+          "position": "480,360.2665664",
           "tileType": 0,
           "tokenList": [
             {
@@ -8925,12 +8846,12 @@
             "GUID": "14d8c33b-1371-4fbf-8106-913cab015425",
             "isEmpty": false
           },
-          "angle": 0.0,
+          "angle": 60.0,
           "idNumber": 203,
           "tokenCount": 2,
           "GUID": "38e2ef45-e0ef-4d9a-aa67-fdf7cc15cf7c",
           "tileSide": "B",
-          "position": "336,193.9896896",
+          "position": "432,249.41531519999998",
           "tileType": 0,
           "tokenList": [
             {
@@ -9159,7 +9080,6 @@
     220,
     221,
     222,
-    223,
     227,
     300,
     301,
@@ -9179,6 +9099,7 @@
     400,
     401,
     404,
+    500,
     998,
     999
   ],
